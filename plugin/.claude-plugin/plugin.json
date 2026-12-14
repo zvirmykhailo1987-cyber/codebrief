@@ -1,0 +1,10 @@
+{
+  "name": "codebrief",
+  "version": "0.1.0",
+  "description": "Code graph for Claude Code: impact before an edit, the tests to run, a cited context pack under a token budget. Local only, read-only.",
+  "author": { "name": "Mykhailo Zvir" },
+  "license": "MIT",
+  "keywords": ["code-graph", "impact-analysis", "mcp", "context", "refactoring"],
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json"
+}

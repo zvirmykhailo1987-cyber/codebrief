@@ -1,0 +1,3046 @@
+{
+ "holdout": "external blind set v2: marshmallow 4.4.0 (MIT) + mistune 3.4.0 (BSD-3-Clause), 225 questions, independent author",
+ "note": "scored once, before any change to codebrief made after seeing these results; codebrief code unchanged since holdout v1 rescoring",
+ "questions": 225,
+ "by_kind": {
+  "definition": {
+   "questions": 52,
+   "recall": {
+    "k": 52,
+    "n": 52,
+    "value": 1.0,
+    "ci95": [
+     0.9312,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 52,
+    "n": 52,
+    "value": 1.0,
+    "ci95": [
+     0.9312,
+     1.0
+    ]
+   },
+   "exact": {
+    "k": 52,
+    "n": 52,
+    "value": 1.0,
+    "ci95": [
+     0.9312,
+     1.0
+    ]
+   },
+   "symbol_not_found": 0
+  },
+  "callers": {
+   "questions": 62,
+   "recall": {
+    "k": 166,
+    "n": 204,
+    "value": 0.8137,
+    "ci95": [
+     0.7547,
+     0.8612
+    ]
+   },
+   "precision": {
+    "k": 166,
+    "n": 178,
+    "value": 0.9326,
+    "ci95": [
+     0.8859,
+     0.961
+    ]
+   },
+   "exact": {
+    "k": 41,
+    "n": 62,
+    "value": 0.6613,
+    "ci95": [
+     0.5372,
+     0.7666
+    ]
+   },
+   "symbol_not_found": 0
+  },
+  "callees": {
+   "questions": 61,
+   "recall": {
+    "k": 120,
+    "n": 288,
+    "value": 0.4167,
+    "ci95": [
+     0.3612,
+     0.4743
+    ]
+   },
+   "precision": {
+    "k": 120,
+    "n": 145,
+    "value": 0.8276,
+    "ci95": [
+     0.7579,
+     0.8804
+    ]
+   },
+   "exact": {
+    "k": 31,
+    "n": 61,
+    "value": 0.5082,
+    "ci95": [
+     0.386,
+     0.6294
+    ]
+   },
+   "symbol_not_found": 0
+  },
+  "tests": {
+   "questions": 50,
+   "recall": {
+    "k": 255,
+    "n": 901,
+    "value": 0.283,
+    "ci95": [
+     0.2546,
+     0.3133
+    ]
+   },
+   "precision": {
+    "k": 255,
+    "n": 2830,
+    "value": 0.0901,
+    "ci95": [
+     0.0801,
+     0.1012
+    ]
+   },
+   "exact": {
+    "k": 5,
+    "n": 50,
+    "value": 0.1,
+    "ci95": [
+     0.0435,
+     0.2136
+    ]
+   },
+   "symbol_not_found": 0
+  }
+ },
+ "per_question": [
+  {
+   "id": "ma-def-01",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-02",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-03",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-04",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-05",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-06",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-07",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-08",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-09",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-10",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-12",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-13",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-14",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-15",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-16",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-18",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-19",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-20",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-21",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-22",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-23",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-24",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-25",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-def-26",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-01",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-02",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 4,
+   "expected": 4,
+   "missed": [
+    "src/marshmallow/fields.py::List._serialize"
+   ],
+   "extra": [
+    "src/marshmallow/fields.py::Mapping._serialize"
+   ]
+  },
+  {
+   "id": "ma-cr-03",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-04",
+   "found_symbol": true,
+   "tp": 22,
+   "predicted": 22,
+   "expected": 22,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-05",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 13,
+   "missed": [
+    "tests/test_fields.py::TestDictNested.test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested",
+    "tests/test_fields.py::TestListNested.test_list_nested_instance_only_and_exclude_merged_with_nested",
+    "tests/test_fields.py::TestListNested.test_list_nested_lambda_only_and_exclude_merged_with_nested",
+    "tests/test_fields.py::TestListNested.test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested",
+    "tests/test_fields.py::TestTupleNested.test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested",
+    "tests/test_schema.py::test_nested_instance_many",
+    "tests/test_schema.py::test_nested_many_should_override_schema_many_case1",
+    "tests/test_schema.py::test_nested_many_should_override_schema_many_case2",
+    "tests/test_schema.py::test_nested_on_bind_field_hook"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-06",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 4,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-07",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-08",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-09",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-10",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-12",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-13",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 5,
+   "expected": 6,
+   "missed": [
+    "src/marshmallow/fields.py::Field.get_value"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-14",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-15",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 6,
+   "expected": 6,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-16",
+   "found_symbol": true,
+   "tp": 29,
+   "predicted": 29,
+   "expected": 30,
+   "missed": [
+    "src/marshmallow/error_store.py::merge_errors"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-18",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "src/marshmallow/schema.py::Schema._invoke_processors"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-19",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "src/marshmallow/schema.py::Schema._invoke_processors"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-20",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "src/marshmallow/utils.py::_get_value_for_key"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-21",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-22",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 3,
+   "missed": [
+    "src/marshmallow/utils.py::set_value"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-23",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-24",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-25",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-26",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-27",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-28",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "src/marshmallow/fields.py::_TemporalField._serialize"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-29",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 3,
+   "missed": [
+    "src/marshmallow/fields.py::Enum._deserialize",
+    "src/marshmallow/fields.py::Field.deserialize",
+    "tests/test_context.py::TestContext.test_context_load_dump.<locals>.ContextField._deserialize"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-30",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-31",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-cr-32",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-01",
+   "found_symbol": true,
+   "tp": 8,
+   "predicted": 8,
+   "expected": 8,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-02",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-03",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 7,
+   "expected": 6,
+   "missed": [
+    "src/marshmallow/schema.py::Schema._deserialize"
+   ],
+   "extra": [
+    "src/marshmallow/experimental/context.py::Context.get",
+    "src/marshmallow/schema.py::Schema._deserialize.<locals>.getter"
+   ]
+  },
+  {
+   "id": "ma-ce-04",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-05",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 4,
+   "expected": 4,
+   "missed": [
+    "src/marshmallow/schema.py::SchemaOpts.__init__"
+   ],
+   "extra": [
+    "src/marshmallow/experimental/context.py::Context.get"
+   ]
+  },
+  {
+   "id": "ma-ce-06",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "src/marshmallow/schema.py::SchemaMeta.__init__",
+    "src/marshmallow/schema.py::SchemaMeta.__new__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-07",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "src/marshmallow/schema.py::Schema.get_attribute",
+    "src/marshmallow/utils.py::get_value",
+    "tests/test_schema.py::TestGetAttribute.test_get_attribute_is_used.<locals>.UserDictSchema.get_attribute",
+    "tests/test_schema.py::TestGetAttribute.test_get_attribute_with_many.<locals>.UserDictSchema.get_attribute"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-08",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 21,
+   "missed": [
+    "src/marshmallow/fields.py::Constant._serialize",
+    "src/marshmallow/fields.py::Enum._serialize",
+    "src/marshmallow/fields.py::Function._serialize",
+    "src/marshmallow/fields.py::IP._serialize",
+    "src/marshmallow/fields.py::IPInterface._serialize",
+    "src/marshmallow/fields.py::List._serialize",
+    "src/marshmallow/fields.py::Mapping._serialize",
+    "src/marshmallow/fields.py::Method._serialize",
+    "src/marshmallow/fields.py::Nested._serialize",
+    "src/marshmallow/fields.py::Number._serialize",
+    "src/marshmallow/fields.py::Pluck._serialize",
+    "src/marshmallow/fields.py::String._serialize",
+    "src/marshmallow/fields.py::TimeDelta._serialize",
+    "src/marshmallow/fields.py::Tuple._serialize",
+    "src/marshmallow/fields.py::UUID._serialize",
+    "src/marshmallow/fields.py::_TemporalField._serialize",
+    "tests/base.py::Uppercased._serialize",
+    "tests/test_context.py::TestContext.test_context_load_dump.<locals>.ContextField._serialize",
+    "tests/test_fields.py::TestField.test_custom_field_follows_data_key_if_set.<locals>.MyField._serialize"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-09",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-10",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 7,
+   "missed": [
+    "src/marshmallow/fields.py::Field.__init__",
+    "src/marshmallow/orderedset.py::OrderedSet.__init__",
+    "src/marshmallow/schema.py::Schema.__init__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-11",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 4,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-12",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "src/marshmallow/fields.py::Number.__init__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-13",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 3,
+   "missed": [
+    "src/marshmallow/fields.py::Decimal._format_num"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-14",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 4,
+   "expected": 3,
+   "missed": [],
+   "extra": [
+    "src/marshmallow/fields.py::Mapping.mapping_type"
+   ]
+  },
+  {
+   "id": "ma-ce-15",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 3,
+   "missed": [
+    "tests/base.py::UserSchema.get_is_old",
+    "tests/test_context.py::UserContextSchema.get_is_owner",
+    "tests/test_serialization.py::TestFieldSerialization.test_method_field_does_not_swallow_attribute_error.<locals>.MySchema.raise_error"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-16",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 3,
+   "missed": [
+    "src/marshmallow/validate.py::URL.RegexMemoizer.__call__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 24,
+   "missed": [
+    "src/marshmallow/validate.py::And.__call__",
+    "src/marshmallow/validate.py::Email.__call__",
+    "src/marshmallow/validate.py::Equal.__call__",
+    "src/marshmallow/validate.py::Length.__call__",
+    "src/marshmallow/validate.py::OneOf.__call__",
+    "src/marshmallow/validate.py::Range.__call__",
+    "src/marshmallow/validate.py::Regexp.__call__",
+    "src/marshmallow/validate.py::URL.__call__",
+    "tests/base.py::predicate.<locals>.validate",
+    "tests/test_deserialization.py::TestFieldDeserialization.test_field_deserialization_with_user_validator_that_raises_error_with_list.<locals>.validator",
+    "tests/test_deserialization.py::TestFieldDeserialization.test_field_deserialization_with_validator_with_nonascii_input.<locals>.validate",
+    "tests/test_deserialization.py::TestSchemaDeserialization.test_multiple_errors_can_be_stored_for_a_field.<locals>.validate1",
+    "tests/test_deserialization.py::TestSchemaDeserialization.test_multiple_errors_can_be_stored_for_a_field.<locals>.validate2",
+    "tests/test_deserialization.py::TestSchemaDeserialization.test_multiple_errors_can_be_stored_for_a_url_field.<locals>.validator",
+    "tests/test_deserialization.py::TestSchemaDeserialization.test_multiple_errors_can_be_stored_for_an_email_field.<locals>.validate",
+    "tests/test_deserialization.py::TestSchemaDeserialization.test_validation_errors_are_stored.<locals>.validate_field",
+    "tests/test_schema.py::TestFieldValidation.test_errors_are_cleared_after_loading_collection.<locals>.always_fail",
+    "tests/test_schema.py::TestFieldValidation.test_raises_error_with_dict.<locals>.validator",
+    "tests/test_schema.py::TestFieldValidation.test_raises_error_with_list.<locals>.validator",
+    "tests/test_schema.py::test_deserialization_with_required_field_and_custom_validator.<locals>.validator"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-18",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-19",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-20",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-21",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-22",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-23",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-24",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 1,
+   "expected": 39,
+   "missed": [
+    "tests/base.py::UserSchema.make_user",
+    "tests/test_context.py::TestContext.test_decorated_processors_with_context.<locals>.MySchema.multiply_f_1",
+    "tests/test_context.py::TestContext.test_decorated_processors_with_context.<locals>.MySchema.multiply_f_2",
+    "tests/test_context.py::TestContext.test_decorated_processors_with_context.<locals>.MySchema.multiply_f_3",
+    "tests/test_context.py::TestContext.test_decorated_processors_with_context.<locals>.MySchema.multiply_f_4",
+    "tests/test_decorators.py::TestPassOriginal.test_pass_original_many.<locals>.MySchema.post_dump",
+    "tests/test_decorators.py::TestPassOriginal.test_pass_original_many.<locals>.MySchema.post_load",
+    "tests/test_decorators.py::TestPassOriginal.test_pass_original_single.<locals>.MySchema.post_dump",
+    "tests/test_decorators.py::TestPassOriginal.test_pass_original_single.<locals>.MySchema.post_load",
+    "tests/test_decorators.py::test_decorated_processor_inheritance.<locals>.ChildSchema.overridden",
+    "tests/test_decorators.py::test_decorated_processor_inheritance.<locals>.ParentSchema.deleted",
+    "tests/test_decorators.py::test_decorated_processor_inheritance.<locals>.ParentSchema.inherited",
+    "tests/test_decorators.py::test_decorated_processor_inheritance.<locals>.ParentSchema.overridden",
+    "tests/test_decorators.py::test_decorated_processor_returning_none.<locals>.PostSchema.dump_none",
+    "tests/test_decorators.py::test_decorated_processor_returning_none.<locals>.PostSchema.load_none",
+    "tests/test_decorators.py::test_decorated_processor_returning_none.<locals>.PreSchema.dump_none",
+    "tests/test_decorators.py::test_decorated_processor_returning_none.<locals>.PreSchema.load_none",
+    "tests/test_decorators.py::test_decorated_processors.<locals>.ExampleSchema.add_envelope",
+    "tests/test_decorators.py::test_decorated_processors.<locals>.ExampleSchema.add_tag",
+    "tests/test_decorators.py::test_decorated_processors.<locals>.ExampleSchema.decrement_value"
+   ],
+   "extra": [
+    "src/marshmallow/experimental/context.py::Context.get"
+   ]
+  },
+  {
+   "id": "ma-ce-25",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-26",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-27",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-28",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-29",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "src/marshmallow/fields.py::Number.__init__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-30",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ce-31",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-01",
+   "found_symbol": true,
+   "tp": 44,
+   "predicted": 286,
+   "expected": 44,
+   "missed": [],
+   "extra": [
+    "tests/test_context.py::TestContext::test_context_load_dump",
+    "tests/test_context.py::TestContext::test_decorated_processors_with_context",
+    "tests/test_context.py::TestContext::test_function_field_deserialization_with_context",
+    "tests/test_context.py::TestContext::test_validates_schema_with_context",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_many",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_single",
+    "tests/test_decorators.py::TestValidatesDecorator::test_field_not_present",
+    "tests/test_decorators.py::TestValidatesDecorator::test_precedence",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_accepts_multiple_fields",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_decorator",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_attribute",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_data_key",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_arbitrary_field_names_in_error",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_data_key_is_used_in_errors_dict",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_decorated_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_passing_original_data",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_skip_on_field_errors",
+    "tests/test_decorators.py::test_decorated_processor_returning_none"
+   ]
+  },
+  {
+   "id": "ma-ts-02",
+   "found_symbol": true,
+   "tp": 49,
+   "predicted": 318,
+   "expected": 49,
+   "missed": [],
+   "extra": [
+    "tests/test_context.py::TestContext::test_context_function",
+    "tests/test_context.py::TestContext::test_context_load_dump",
+    "tests/test_context.py::TestContext::test_context_method",
+    "tests/test_context.py::TestContext::test_decorated_processors_with_context",
+    "tests/test_context.py::TestContext::test_function_field_deserialization_with_context",
+    "tests/test_context.py::TestContext::test_function_field_handles_bound_serializer",
+    "tests/test_context.py::TestContext::test_function_field_passed_serialize_with_context",
+    "tests/test_context.py::TestContext::test_nested_dict_fields_inherit_context",
+    "tests/test_context.py::TestContext::test_nested_field_with_unpicklable_object_in_context",
+    "tests/test_context.py::TestContext::test_nested_fields_inherit_context",
+    "tests/test_context.py::TestContext::test_nested_list_fields_inherit_context",
+    "tests/test_context.py::TestContext::test_validates_schema_with_context",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_many",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_single",
+    "tests/test_decorators.py::TestValidatesDecorator::test_field_not_present",
+    "tests/test_decorators.py::TestValidatesDecorator::test_precedence",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_accepts_multiple_fields",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_decorator",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_attribute"
+   ]
+  },
+  {
+   "id": "ma-ts-03",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "tests/test_deserialization.py::TestFieldDeserialization::test_relative_url_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_url_field_deserialization",
+    "tests/test_schema.py::TestLoadOnly::test_url_field_requre_tld_false",
+    "tests/test_validate.py::test_url_relative_only_valid"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-04",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 7,
+   "missed": [
+    "tests/test_deserialization.py::TestSchemaDeserialization::test_nested_only_basestring",
+    "tests/test_deserialization.py::TestSchemaDeserialization::test_nested_only_basestring_with_list_data",
+    "tests/test_fields.py::TestPluckFiekd::test_pluck_empty_data_key",
+    "tests/test_schema.py::TestPluckSchema::test_pluck",
+    "tests/test_schema.py::TestPluckSchema::test_pluck_none",
+    "tests/test_schema.py::TestPluckSchema::test_pluck_with_data_key",
+    "tests/test_schema.py::TestSelfReference::test_multiple_pluck_self_lambda"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-05",
+   "found_symbol": true,
+   "tp": 10,
+   "predicted": 494,
+   "expected": 10,
+   "missed": [],
+   "extra": [
+    "tests/test_context.py::TestContext::test_function_field_handles_bound_serializer",
+    "tests/test_context.py::TestContext::test_nested_field_with_unpicklable_object_in_context",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_many",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_single",
+    "tests/test_decorators.py::TestValidatesDecorator::test_field_not_present",
+    "tests/test_decorators.py::TestValidatesDecorator::test_precedence",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_accepts_multiple_fields",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_decorator",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_attribute",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_data_key",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_arbitrary_field_names_in_error",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_reporting_field_errors_in_schema_validator",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_data_key_is_used_in_errors_dict",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_decorated_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators_merge_dict_errors",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_passing_original_data",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_skip_on_field_errors",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_validator_nested_many_field_error"
+   ]
+  },
+  {
+   "id": "ma-ts-06",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 13,
+   "missed": [
+    "tests/test_context.py::TestContext::test_validates_schema_with_context",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_arbitrary_field_names_in_error",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_reporting_field_errors_in_schema_validator",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_data_key_is_used_in_errors_dict",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_decorated_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators_merge_dict_errors",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_passing_original_data",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_skip_on_field_errors",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_validator_nested_many_field_error",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_validator_nested_many_pass_original_and_pass_collection",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_validator_nested_many_schema_error",
+    "tests/test_decorators.py::test_load_processors_receive_unknown"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-07",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 5,
+   "missed": [
+    "tests/test_deserialization.py::TestFieldDeserialization::test_aware_datetime_default_timezone",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_custom_date_format_datetime_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_iso_datetime_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_rfc_datetime_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_timestamp_field_deserialization"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-08",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-09",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "tests/test_serialization.py::TestFieldSerialization::test_all_fields_serialize_none_to_none",
+    "tests/test_serialization.py::TestFieldSerialization::test_ip_interface_field",
+    "tests/test_serialization.py::TestFieldSerialization::test_ipv4_interface_field",
+    "tests/test_serialization.py::TestFieldSerialization::test_ipv6_interface_field"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-10",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 43,
+   "missed": [
+    "tests/test_options.py::TestFieldOrdering::test_declared_field_order_is_maintained_on_load",
+    "tests/test_schema.py::TestNestedSchema::test_exclude",
+    "tests/test_schema.py::TestNestedSchema::test_list_field",
+    "tests/test_schema.py::TestNestedSchema::test_nested",
+    "tests/test_schema.py::TestNestedSchema::test_nested_function_field",
+    "tests/test_schema.py::TestNestedSchema::test_nested_many_fields",
+    "tests/test_schema.py::TestNestedSchema::test_nested_method_field",
+    "tests/test_schema.py::TestNestedSchema::test_nested_only",
+    "tests/test_schema.py::test_as_string",
+    "tests/test_schema.py::test_can_serialize_time",
+    "tests/test_schema.py::test_can_serialize_uuid",
+    "tests/test_schema.py::test_class_variable",
+    "tests/test_schema.py::test_custom_field",
+    "tests/test_schema.py::test_datetime_formatted_field",
+    "tests/test_schema.py::test_datetime_iso_field",
+    "tests/test_schema.py::test_dump_many",
+    "tests/test_schema.py::test_dump_returns_a_dict",
+    "tests/test_schema.py::test_dumping_single_object_with_collection_schema",
+    "tests/test_schema.py::test_dumps_many",
+    "tests/test_schema.py::test_dumps_returns_a_string"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-12",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 3,
+   "missed": [
+    "tests/test_deserialization.py::TestFieldDeserialization::test_fields_accept_internal_types",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_invalid_timedelta_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_timedelta_field_deserialization"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-13",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 286,
+   "expected": 0,
+   "missed": [],
+   "extra": [
+    "tests/test_context.py::TestContext::test_context_load_dump",
+    "tests/test_context.py::TestContext::test_decorated_processors_with_context",
+    "tests/test_context.py::TestContext::test_function_field_deserialization_with_context",
+    "tests/test_context.py::TestContext::test_nested_dict_fields_inherit_context",
+    "tests/test_context.py::TestContext::test_nested_list_fields_inherit_context",
+    "tests/test_context.py::TestContext::test_validates_schema_with_context",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_many",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_single",
+    "tests/test_decorators.py::TestValidatesDecorator::test_field_not_present",
+    "tests/test_decorators.py::TestValidatesDecorator::test_precedence",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_accepts_multiple_fields",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_decorator",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_attribute",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_data_key",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_arbitrary_field_names_in_error",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_reporting_field_errors_in_schema_validator",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_data_key_is_used_in_errors_dict",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_decorated_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators"
+   ]
+  },
+  {
+   "id": "ma-ts-14",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 12,
+   "missed": [
+    "tests/test_deserialization.py::TestFieldDeserialization::test_list_field_deserialize_multiple_invalid_items",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_tuple_field_deserialize_multiple_invalid_items",
+    "tests/test_deserialization.py::TestSchemaDeserialization::test_deserialization_many_raises_errors",
+    "tests/test_deserialization.py::TestSchemaDeserialization::test_deserialization_raises_with_errors",
+    "tests/test_deserialization.py::TestSchemaDeserialization::test_deserialization_raises_with_errors_with_multiple_validators",
+    "tests/test_deserialization.py::TestValidation::test_integer_with_validator",
+    "tests/test_deserialization.py::TestValidation::test_nested_data_is_stored_when_validation_fails",
+    "tests/test_schema.py::test_multiple_errors_can_be_stored_for_a_given_index",
+    "tests/test_validate.py::test_and",
+    "tests/test_validate.py::test_range_max",
+    "tests/test_validate.py::test_range_min"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-15",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-16",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 4,
+   "missed": [
+    "tests/test_deserialization.py::TestFieldDeserialization::test_structured_dict_key_value_deserialization",
+    "tests/test_validate.py::test_regexp_compile",
+    "tests/test_validate.py::test_regexp_str"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-17",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 55,
+   "missed": [
+    "tests/test_deserialization.py::TestDeserializingNone::test_fields_allow_none_deserialize_to_none",
+    "tests/test_deserialization.py::TestDeserializingNone::test_fields_dont_allow_none_by_default",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_aware_datetime_default_timezone",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_boolean_timestamp_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_custom_date_format_datetime_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_custom_time_format_time_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_date_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_datetime_int_tuple_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_datetime_list_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_enum_field_by_value_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_enum_field_by_value_field_invalid_value",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_enum_field_by_value_field_wrong_type",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_field_toggle_show_invalid_value_in_error_message",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_invalid_date_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_invalid_datetime_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_invalid_time_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_invalid_timestamp_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_iso_datetime_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_iso_time_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_list_field_deserialize_invalid_item"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-18",
+   "found_symbol": true,
+   "tp": 40,
+   "predicted": 286,
+   "expected": 40,
+   "missed": [],
+   "extra": [
+    "tests/test_context.py::TestContext::test_context_load_dump",
+    "tests/test_context.py::TestContext::test_decorated_processors_with_context",
+    "tests/test_context.py::TestContext::test_function_field_deserialization_with_context",
+    "tests/test_context.py::TestContext::test_validates_schema_with_context",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_many",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_single",
+    "tests/test_decorators.py::TestValidatesDecorator::test_field_not_present",
+    "tests/test_decorators.py::TestValidatesDecorator::test_precedence",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_accepts_multiple_fields",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_decorator",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_attribute",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_data_key",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_arbitrary_field_names_in_error",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_data_key_is_used_in_errors_dict",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_decorated_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_passing_original_data",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_skip_on_field_errors",
+    "tests/test_decorators.py::test_decorated_processor_returning_none"
+   ]
+  },
+  {
+   "id": "ma-ts-19",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 3,
+   "missed": [
+    "tests/test_deserialization.py::TestFieldDeserialization::test_fields_accept_internal_types",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_invalid_uuid_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_uuid_field_deserialization"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-20",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 2,
+   "expected": 5,
+   "missed": [
+    "tests/test_validate.py::test_contains_only_in_string",
+    "tests/test_validate.py::test_contains_only_unhashable_types",
+    "tests/test_validate.py::test_containsonly_in_list",
+    "tests/test_validate.py::test_containsonly_in_tuple"
+   ],
+   "extra": [
+    "tests/test_validate.py::test_oneof_custom_message"
+   ]
+  },
+  {
+   "id": "ma-ts-21",
+   "found_symbol": true,
+   "tp": 23,
+   "predicted": 462,
+   "expected": 23,
+   "missed": [],
+   "extra": [
+    "tests/test_context.py::TestContext::test_context_function",
+    "tests/test_context.py::TestContext::test_context_load_dump",
+    "tests/test_context.py::TestContext::test_context_method",
+    "tests/test_context.py::TestContext::test_function_field_deserialization_with_context",
+    "tests/test_context.py::TestContext::test_function_field_handles_bound_serializer",
+    "tests/test_context.py::TestContext::test_function_field_passed_serialize_with_context",
+    "tests/test_context.py::TestContext::test_nested_dict_fields_inherit_context",
+    "tests/test_context.py::TestContext::test_nested_field_with_unpicklable_object_in_context",
+    "tests/test_context.py::TestContext::test_nested_fields_inherit_context",
+    "tests/test_context.py::TestContext::test_nested_list_fields_inherit_context",
+    "tests/test_context.py::TestContext::test_validates_schema_with_context",
+    "tests/test_decorators.py::TestValidatesDecorator::test_field_not_present",
+    "tests/test_decorators.py::TestValidatesDecorator::test_precedence",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_accepts_multiple_fields",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_decorator",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_attribute",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_data_key",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_arbitrary_field_names_in_error",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_reporting_field_errors_in_schema_validator"
+   ]
+  },
+  {
+   "id": "ma-ts-22",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tests/test_validate.py::test_range_repr"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-23",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 5,
+   "missed": [
+    "tests/test_deserialization.py::TestFieldDeserialization::test_custom_date_format_datetime_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_iso_datetime_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_naive_datetime_with_timezone",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_rfc_datetime_field_deserialization",
+    "tests/test_deserialization.py::TestFieldDeserialization::test_timestamp_field_deserialization"
+   ],
+   "extra": []
+  },
+  {
+   "id": "ma-ts-24",
+   "found_symbol": true,
+   "tp": 43,
+   "predicted": 286,
+   "expected": 43,
+   "missed": [],
+   "extra": [
+    "tests/test_context.py::TestContext::test_context_load_dump",
+    "tests/test_context.py::TestContext::test_decorated_processors_with_context",
+    "tests/test_context.py::TestContext::test_function_field_deserialization_with_context",
+    "tests/test_context.py::TestContext::test_validates_schema_with_context",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_many",
+    "tests/test_decorators.py::TestPassOriginal::test_pass_original_single",
+    "tests/test_decorators.py::TestValidatesDecorator::test_field_not_present",
+    "tests/test_decorators.py::TestValidatesDecorator::test_precedence",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_accepts_multiple_fields",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_decorator",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_attribute",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_data_key",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_arbitrary_field_names_in_error",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_data_key_is_used_in_errors_dict",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_decorated_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_passing_original_data",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_skip_on_field_errors",
+    "tests/test_decorators.py::test_decorated_processor_returning_none"
+   ]
+  },
+  {
+   "id": "ma-ts-25",
+   "found_symbol": true,
+   "tp": 22,
+   "predicted": 286,
+   "expected": 22,
+   "missed": [],
+   "extra": [
+    "tests/test_context.py::TestContext::test_context_load_dump",
+    "tests/test_context.py::TestContext::test_decorated_processors_with_context",
+    "tests/test_context.py::TestContext::test_function_field_deserialization_with_context",
+    "tests/test_context.py::TestContext::test_validates_schema_with_context",
+    "tests/test_decorators.py::TestValidatesDecorator::test_field_not_present",
+    "tests/test_decorators.py::TestValidatesDecorator::test_precedence",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_accepts_multiple_fields",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_decorator",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_attribute",
+    "tests/test_decorators.py::TestValidatesDecorator::test_validates_with_data_key",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_arbitrary_field_names_in_error",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_allow_reporting_field_errors_in_schema_validator",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_data_key_is_used_in_errors_dict",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_decorated_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_multiple_validators_merge_dict_errors",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_passing_original_data",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_skip_on_field_errors",
+    "tests/test_decorators.py::TestValidatesSchemaDecorator::test_validator_nested_many_field_error"
+   ]
+  },
+  {
+   "id": "mi-def-01",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-02",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-03",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-04",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-05",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-06",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-07",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-08",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-09",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-10",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-12",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-13",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-14",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-15",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-16",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-18",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-19",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-20",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-21",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-22",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-23",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-24",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-25",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-def-26",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-01",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 6,
+   "expected": 6,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-02",
+   "found_symbol": true,
+   "tp": 7,
+   "predicted": 7,
+   "expected": 7,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-03",
+   "found_symbol": true,
+   "tp": 7,
+   "predicted": 7,
+   "expected": 7,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-04",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 9,
+   "missed": [
+    "src/mistune/directives/_base.py::BaseDirective.register_block_parser",
+    "src/mistune/directives/_fenced.py::FencedDirective.__call__",
+    "src/mistune/inline_parser.py::InlineParser.register",
+    "src/mistune/plugins/abbr.py::abbr",
+    "src/mistune/plugins/def_list.py::def_list",
+    "src/mistune/plugins/footnotes.py::footnotes",
+    "src/mistune/plugins/math.py::math",
+    "src/mistune/plugins/spoiler.py::spoiler",
+    "src/mistune/plugins/table.py::table"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-05",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 4,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-06",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "src/mistune/renderers/html.py::HTMLRenderer.render_token"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-07",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-08",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-09",
+   "found_symbol": true,
+   "tp": 8,
+   "predicted": 9,
+   "expected": 8,
+   "missed": [],
+   "extra": [
+    "src/mistune/directives/admonition.py::render_admonition"
+   ]
+  },
+  {
+   "id": "mi-cr-10",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 6,
+   "expected": 6,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-11",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [
+    "src/mistune/core.py::BaseRenderer.register"
+   ],
+   "extra": [
+    "src/mistune/plugins/table.py::table"
+   ]
+  },
+  {
+   "id": "mi-cr-12",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [
+    "src/mistune/markdown.py::Markdown.parse"
+   ],
+   "extra": [
+    "src/mistune/plugins/footnotes.py::footnotes"
+   ]
+  },
+  {
+   "id": "mi-cr-13",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-14",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 7,
+   "expected": 2,
+   "missed": [],
+   "extra": [
+    "src/mistune/block_parser.py::BlockParser.extract_block_quote",
+    "src/mistune/block_parser.py::BlockParser.parse",
+    "src/mistune/block_parser.py::BlockParser.parse_setex_heading",
+    "src/mistune/inline_parser.py::InlineParser.parse",
+    "src/mistune/list_parser.py::_collect_list_item_lines"
+   ]
+  },
+  {
+   "id": "mi-cr-15",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 5,
+   "expected": 5,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-16",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-18",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-19",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-20",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-21",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 5,
+   "expected": 5,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-22",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "src/mistune/core.py::Parser.parse_method"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-23",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "src/mistune/core.py::BaseRenderer.render_token"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-24",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [
+    "src/mistune/core.py::BaseRenderer.register"
+   ],
+   "extra": [
+    "src/mistune/plugins/table.py::table"
+   ]
+  },
+  {
+   "id": "mi-cr-25",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-26",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-27",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [
+    "src/mistune/core.py::BaseRenderer.register"
+   ],
+   "extra": [
+    "src/mistune/plugins/table.py::table"
+   ]
+  },
+  {
+   "id": "mi-cr-28",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 6,
+   "expected": 6,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-cr-29",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "tests/perf_utils.py::_measure",
+    "tests/perf_utils.py::assert_near_linear"
+   ],
+   "extra": [
+    "tests/test_security_inline.py::TestInlineParserSecurity.test_repeated_link_suffixes_are_near_linear"
+   ]
+  },
+  {
+   "id": "mi-cr-30",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-01",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-02",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 4,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-03",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 11,
+   "missed": [
+    "src/mistune/core.py::BlockState.__init__",
+    "src/mistune/directives/toc.py::TableOfContents.toc_hook",
+    "src/mistune/plugins/footnotes.py::md_footnotes_hook",
+    "src/mistune/plugins/task_lists.py::task_lists_hook",
+    "src/mistune/toc.py::add_toc_hook.<locals>.toc_hook",
+    "tests/test_misc.py::TestMiscCases.test_before_parse_hooks.<locals>._add_name",
+    "tests/test_security_toc.py::TestTocSecurity.test_hook_preserves_existing_heading_id.<locals>.set_heading_id",
+    "tests/test_security_toc.py::TestTocSecurity.test_toc_hooks_preserve_existing_heading_id.<locals>.set_heading_id"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-04",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 26,
+   "missed": [
+    "src/mistune/directives/_fenced.py::FencedDirective.__call__",
+    "src/mistune/directives/_rst.py::RSTDirective.__call__",
+    "src/mistune/plugins/abbr.py::abbr",
+    "src/mistune/plugins/def_list.py::def_list",
+    "src/mistune/plugins/footnotes.py::footnotes",
+    "src/mistune/plugins/formatting.py::insert",
+    "src/mistune/plugins/formatting.py::mark",
+    "src/mistune/plugins/formatting.py::strikethrough",
+    "src/mistune/plugins/formatting.py::subscript",
+    "src/mistune/plugins/formatting.py::superscript",
+    "src/mistune/plugins/math.py::math",
+    "src/mistune/plugins/math.py::math_in_list",
+    "src/mistune/plugins/math.py::math_in_quote",
+    "src/mistune/plugins/ruby.py::ruby",
+    "src/mistune/plugins/spoiler.py::spoiler",
+    "src/mistune/plugins/table.py::table",
+    "src/mistune/plugins/table.py::table_in_list",
+    "src/mistune/plugins/table.py::table_in_quote",
+    "src/mistune/plugins/task_lists.py::task_lists",
+    "src/mistune/plugins/url.py::url"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-05",
+   "found_symbol": true,
+   "tp": 7,
+   "predicted": 8,
+   "expected": 7,
+   "missed": [],
+   "extra": [
+    "src/mistune/directives/_base.py::BaseDirective.parse_method"
+   ]
+  },
+  {
+   "id": "mi-ce-06",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 6,
+   "expected": 6,
+   "missed": [
+    "src/mistune/plugins/abbr.py::process_text"
+   ],
+   "extra": [
+    "src/mistune/directives/_base.py::BaseDirective.parse_method"
+   ]
+  },
+  {
+   "id": "mi-ce-07",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "src/mistune/core.py::InlineState.__init__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-08",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 22,
+   "missed": [
+    "src/mistune/renderers/html.py::HTMLRenderer.blank_line",
+    "src/mistune/renderers/html.py::HTMLRenderer.block_code",
+    "src/mistune/renderers/html.py::HTMLRenderer.block_error",
+    "src/mistune/renderers/html.py::HTMLRenderer.block_html",
+    "src/mistune/renderers/html.py::HTMLRenderer.block_quote",
+    "src/mistune/renderers/html.py::HTMLRenderer.block_text",
+    "src/mistune/renderers/html.py::HTMLRenderer.codespan",
+    "src/mistune/renderers/html.py::HTMLRenderer.emphasis",
+    "src/mistune/renderers/html.py::HTMLRenderer.heading",
+    "src/mistune/renderers/html.py::HTMLRenderer.image",
+    "src/mistune/renderers/html.py::HTMLRenderer.inline_html",
+    "src/mistune/renderers/html.py::HTMLRenderer.linebreak",
+    "src/mistune/renderers/html.py::HTMLRenderer.link",
+    "src/mistune/renderers/html.py::HTMLRenderer.list",
+    "src/mistune/renderers/html.py::HTMLRenderer.list_item",
+    "src/mistune/renderers/html.py::HTMLRenderer.paragraph",
+    "src/mistune/renderers/html.py::HTMLRenderer.softbreak",
+    "src/mistune/renderers/html.py::HTMLRenderer.strong",
+    "src/mistune/renderers/html.py::HTMLRenderer.text",
+    "src/mistune/renderers/html.py::HTMLRenderer.thematic_break"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-09",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-10",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 7,
+   "expected": 2,
+   "missed": [
+    "src/mistune/core.py::BaseRenderer.register",
+    "src/mistune/core.py::Parser.register"
+   ],
+   "extra": [
+    "src/mistune/plugins/table.py::parse_nptable",
+    "src/mistune/plugins/table.py::parse_table",
+    "src/mistune/plugins/table.py::render_table",
+    "src/mistune/plugins/table.py::render_table_body",
+    "src/mistune/plugins/table.py::render_table_cell",
+    "src/mistune/plugins/table.py::render_table_head",
+    "src/mistune/plugins/table.py::render_table_row"
+   ]
+  },
+  {
+   "id": "mi-ce-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 7,
+   "expected": 3,
+   "missed": [
+    "src/mistune/core.py::BaseRenderer.register",
+    "src/mistune/core.py::Parser.register"
+   ],
+   "extra": [
+    "src/mistune/plugins/footnotes.py::md_footnotes_hook",
+    "src/mistune/plugins/footnotes.py::parse_inline_footnote",
+    "src/mistune/plugins/footnotes.py::parse_ref_footnote",
+    "src/mistune/plugins/footnotes.py::render_footnote_item",
+    "src/mistune/plugins/footnotes.py::render_footnote_ref",
+    "src/mistune/plugins/footnotes.py::render_footnotes"
+   ]
+  },
+  {
+   "id": "mi-ce-12",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 5,
+   "missed": [
+    "src/mistune/directives/admonition.py::Admonition.__call__",
+    "src/mistune/directives/image.py::Figure.__call__",
+    "src/mistune/directives/image.py::Image.__call__",
+    "src/mistune/directives/include.py::Include.__call__",
+    "src/mistune/directives/toc.py::TableOfContents.__call__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-13",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 5,
+   "missed": [
+    "tests/test_directives.py::CustomizeTableOfContents.generate_heading_id"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-14",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 1,
+   "expected": 0,
+   "missed": [],
+   "extra": [
+    "src/mistune/toc.py::add_toc_hook.<locals>.toc_hook"
+   ]
+  },
+  {
+   "id": "mi-ce-15",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 5,
+   "missed": [
+    "tests/test_hooks.py::TestTocHook.test_customize_heading_id_func.<locals>.heading_id"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-16",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 5,
+   "expected": 5,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 3,
+   "missed": [
+    "tests/test_commonmark.py::TestCommonMark.assert_case",
+    "tests/test_syntax.py::TestSyntax.assert_case"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-18",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-19",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-20",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 3,
+   "expected": 2,
+   "missed": [
+    "src/mistune/core.py::BaseRenderer.register"
+   ],
+   "extra": [
+    "src/mistune/plugins/formatting.py::parse_subscript",
+    "src/mistune/plugins/formatting.py::render_subscript"
+   ]
+  },
+  {
+   "id": "mi-ce-21",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 4,
+   "missed": [
+    "src/mistune/core.py::BaseRenderer.__call__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-22",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-23",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-24",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-25",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-26",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 6,
+   "expected": 6,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-27",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 3,
+   "expected": 2,
+   "missed": [
+    "src/mistune/core.py::BaseRenderer.register"
+   ],
+   "extra": [
+    "src/mistune/plugins/ruby.py::parse_ruby",
+    "src/mistune/plugins/ruby.py::render_ruby"
+   ]
+  },
+  {
+   "id": "mi-ce-28",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-29",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ce-30",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-01",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 13,
+   "missed": [
+    "tests/test_inline_limits.py::test_automatic_and_plugin_links_respect_the_remaining_budget",
+    "tests/test_plugins.py::TestPlugin1_ruby::test_ruby_splits_002",
+    "tests/test_plugins.py::TestPlugin1_ruby::test_ruby_with_link_001",
+    "tests/test_plugins.py::TestPlugin1_ruby::test_ruby_with_link_002",
+    "tests/test_plugins.py::TestPlugin1_ruby::test_ruby_with_link_003",
+    "tests/test_plugins.py::TestPlugin1_ruby::test_ruby_without_link_003",
+    "tests/test_plugins.py::TestPlugin1_ruby::test_ruby_without_link_004",
+    "tests/test_plugins.py::TestPlugin2_ruby::test_ruby_splits_002",
+    "tests/test_plugins.py::TestPlugin2_ruby::test_ruby_with_link_001",
+    "tests/test_plugins.py::TestPlugin2_ruby::test_ruby_with_link_002",
+    "tests/test_plugins.py::TestPlugin2_ruby::test_ruby_with_link_003",
+    "tests/test_plugins.py::TestPlugin2_ruby::test_ruby_without_link_003",
+    "tests/test_plugins.py::TestPlugin2_ruby::test_ruby_without_link_004"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-02",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 6,
+   "missed": [
+    "tests/test_directives.py::TestDirectiveInclude::test_html_include",
+    "tests/test_directives.py::TestDirectiveInclude::test_include_missing_source",
+    "tests/test_security_include.py::TestIncludeSecurity::test_include_html_escapes_with_html_escape_enabled",
+    "tests/test_security_include.py::TestIncludeSecurity::test_include_rejects_circular_references",
+    "tests/test_security_include.py::TestIncludeSecurity::test_include_rejects_traversal_and_absolute_paths",
+    "tests/test_security_include.py::TestIncludeSecurity::test_include_text_escapes_with_html_escape_enabled"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-03",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-04",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 30,
+   "missed": [
+    "tests/test_directives.py::TestCustomizeToc::test_colon_fenced_toc",
+    "tests/test_directives.py::TestCustomizeToc::test_fenced_toc",
+    "tests/test_directives.py::TestCustomizeToc::test_rst_toc",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_collapse_toc_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_complex_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_html_in_heading_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_insane_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_insane_002",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_link_in_heading_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_simple_toc_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_collapse_toc_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_complex_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_html_in_heading_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_insane_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_insane_002",
+    "tests/test_directives.py::TestDirective_rst_toc::test_link_in_heading_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_simple_toc_001",
+    "tests/test_hooks.py::TestTocHook::test_complex_toc_001",
+    "tests/test_hooks.py::TestTocHook::test_html_in_heading_001",
+    "tests/test_hooks.py::TestTocHook::test_insane_toc_001"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-05",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 5,
+   "missed": [
+    "tests/test_renderers.py::TestRendererRst::test_list_006",
+    "tests/test_renderers.py::TestRendererRst::test_list_007",
+    "tests/test_renderers.py::TestRendererRst::test_quote_001",
+    "tests/test_renderers.py::TestRendererRst::test_quote_002",
+    "tests/test_renderers.py::TestRendererRst::test_quote_003"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-06",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tests/test_plugins.py::TestExtraPlugins::test_math_in_quote"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-07",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 13,
+   "missed": [
+    "tests/test_directives.py::TestDirective_fenced_figure::test_align_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_align_options_002",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_all_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_alt_option_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_caption_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_legend_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_legend_002",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_no_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_target_option_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_width_and_height_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_width_and_height_002",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_width_and_height_003",
+    "tests/test_security_image.py::TestImageDirectiveSecurity::test_figure_directive_escapes_class_and_rejects_figwidth_css_injection"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-08",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-09",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 102,
+   "expected": 56,
+   "missed": [
+    "tests/test_plugins.py::TestPlugin1_insert::test_escape_insert_001",
+    "tests/test_plugins.py::TestPlugin1_insert::test_escape_insert_002",
+    "tests/test_plugins.py::TestPlugin1_insert::test_insert_001",
+    "tests/test_plugins.py::TestPlugin1_insert::test_insert_link_001",
+    "tests/test_plugins.py::TestPlugin1_insert::test_insert_link_002",
+    "tests/test_plugins.py::TestPlugin1_insert::test_normal_insert_001",
+    "tests/test_plugins.py::TestPlugin1_insert::test_normal_insert_002",
+    "tests/test_plugins.py::TestPlugin1_insert::test_normal_insert_003",
+    "tests/test_plugins.py::TestPlugin1_insert::test_normal_insert_004",
+    "tests/test_plugins.py::TestPlugin1_mark::test_escape_mark_001",
+    "tests/test_plugins.py::TestPlugin1_mark::test_escape_mark_002",
+    "tests/test_plugins.py::TestPlugin1_mark::test_mark_001",
+    "tests/test_plugins.py::TestPlugin1_mark::test_mark_link_001",
+    "tests/test_plugins.py::TestPlugin1_mark::test_mark_link_002",
+    "tests/test_plugins.py::TestPlugin1_mark::test_normal_mark_001",
+    "tests/test_plugins.py::TestPlugin1_mark::test_normal_mark_002",
+    "tests/test_plugins.py::TestPlugin1_mark::test_normal_mark_003",
+    "tests/test_plugins.py::TestPlugin1_mark::test_normal_mark_004",
+    "tests/test_plugins.py::TestPlugin1_strikethrough::test_strikethrough_001",
+    "tests/test_plugins.py::TestPlugin1_strikethrough::test_strikethrough_002"
+   ],
+   "extra": [
+    "tests/test_commonmark.py::TestCommonMark::test_commonmark_0312_inline_html_comments",
+    "tests/test_def_list.py::test_indented_definition_ast",
+    "tests/test_directives.py::TestCustomizeToc::test_colon_fenced_toc",
+    "tests/test_directives.py::TestCustomizeToc::test_fenced_toc",
+    "tests/test_directives.py::TestCustomizeToc::test_rst_toc",
+    "tests/test_directives.py::TestDirectiveInclude::test_html_include",
+    "tests/test_hooks.py::TestTocHook::test_customize_heading_id_func",
+    "tests/test_inline_limits.py::test_links_inside_many_pending_images_do_not_rescan_image_openers",
+    "tests/test_inline_limits.py::test_unclosed_destinations_recover_in_linear_time",
+    "tests/test_inline_limits.py::test_unclosed_inline_html_recovers_without_rescanning_the_document",
+    "tests/test_misc.py::TestMiscCases::test_allow_data_protocols",
+    "tests/test_misc.py::TestMiscCases::test_allow_harmful_protocols",
+    "tests/test_misc.py::TestMiscCases::test_angle_link_escaped_backslash",
+    "tests/test_misc.py::TestMiscCases::test_ast_output",
+    "tests/test_misc.py::TestMiscCases::test_ast_url",
+    "tests/test_misc.py::TestMiscCases::test_backslash_space_in_link_destination_is_not_an_escape",
+    "tests/test_misc.py::TestMiscCases::test_before_parse_hooks",
+    "tests/test_misc.py::TestMiscCases::test_block_quote_line_based_boundaries",
+    "tests/test_misc.py::TestMiscCases::test_control_char_scheme_not_executable",
+    "tests/test_misc.py::TestMiscCases::test_deeply_nested_block_quote_and_list"
+   ]
+  },
+  {
+   "id": "mi-ts-10",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 28,
+   "missed": [
+    "tests/test_commonmark.py::TestCommonMark::test_atx_headings_077",
+    "tests/test_commonmark.py::TestCommonMark::test_block_quotes_234",
+    "tests/test_commonmark.py::TestCommonMark::test_block_quotes_246",
+    "tests/test_commonmark.py::TestCommonMark::test_indented_code_blocks_115",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_085",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_088",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_092",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_094",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_096",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_098",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_099",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_100",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_101",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_104",
+    "tests/test_commonmark.py::TestCommonMark::test_setext_headings_105",
+    "tests/test_commonmark.py::TestCommonMark::test_tabs_011",
+    "tests/test_commonmark.py::TestCommonMark::test_thematic_breaks_043",
+    "tests/test_commonmark.py::TestCommonMark::test_thematic_breaks_047",
+    "tests/test_commonmark.py::TestCommonMark::test_thematic_breaks_050",
+    "tests/test_commonmark.py::TestCommonMark::test_thematic_breaks_051"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-11",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 5,
+   "expected": 0,
+   "missed": [],
+   "extra": [
+    "tests/test_inline_limits.py::test_automatic_and_plugin_links_respect_the_remaining_budget",
+    "tests/test_inline_limits.py::test_mixed_inline_syntax_shares_one_depth_budget",
+    "tests/test_misc.py::TestMiscCases::test_inline_plugin_refreshes_fast_trigger_cache",
+    "tests/test_misc.py::TestMiscCases::test_inline_plugin_with_untracked_trigger_uses_regex_scanner",
+    "tests/test_misc.py::TestMiscCases::test_use_plugin"
+   ]
+  },
+  {
+   "id": "mi-ts-12",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 5,
+   "expected": 31,
+   "missed": [
+    "tests/test_directives.py::TestCustomizeToc::test_colon_fenced_toc",
+    "tests/test_directives.py::TestCustomizeToc::test_fenced_toc",
+    "tests/test_directives.py::TestCustomizeToc::test_rst_toc",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_collapse_toc_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_complex_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_html_in_heading_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_insane_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_insane_002",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_link_in_heading_001",
+    "tests/test_directives.py::TestDirective_fenced_toc::test_simple_toc_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_collapse_toc_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_complex_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_html_in_heading_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_insane_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_insane_002",
+    "tests/test_directives.py::TestDirective_rst_toc::test_link_in_heading_001",
+    "tests/test_directives.py::TestDirective_rst_toc::test_simple_toc_001",
+    "tests/test_hooks.py::TestTocHook::test_complex_toc_001",
+    "tests/test_hooks.py::TestTocHook::test_html_in_heading_001",
+    "tests/test_hooks.py::TestTocHook::test_insane_toc_001"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-13",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 70,
+   "missed": [
+    "tests/test_directives.py::TestCustomizeToc::test_colon_fenced_toc",
+    "tests/test_directives.py::TestCustomizeToc::test_fenced_toc",
+    "tests/test_directives.py::TestCustomizeToc::test_rst_toc",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_001",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_002",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_003",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_004",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_005",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_006",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_007",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_008",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_align_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_align_options_002",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_all_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_alt_option_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_caption_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_legend_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_legend_002",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_no_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_target_option_001"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-14",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 18,
+   "missed": [
+    "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+    "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+    "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence",
+    "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_missing_reference_stays_literal",
+    "tests/test_plugins.py::TestPlugin1_footnotes::test_footnotes_002",
+    "tests/test_plugins.py::TestPlugin1_footnotes::test_footnotes_003",
+    "tests/test_plugins.py::TestPlugin1_footnotes::test_footnotes_004",
+    "tests/test_plugins.py::TestPlugin1_footnotes::test_footnotes_005",
+    "tests/test_plugins.py::TestPlugin1_footnotes::test_footnotes_006",
+    "tests/test_plugins.py::TestPlugin1_footnotes::test_footnotes_007",
+    "tests/test_plugins.py::TestPlugin1_footnotes::test_footnotes_008",
+    "tests/test_plugins.py::TestPlugin2_footnotes::test_footnotes_002",
+    "tests/test_plugins.py::TestPlugin2_footnotes::test_footnotes_003",
+    "tests/test_plugins.py::TestPlugin2_footnotes::test_footnotes_004",
+    "tests/test_plugins.py::TestPlugin2_footnotes::test_footnotes_005",
+    "tests/test_plugins.py::TestPlugin2_footnotes::test_footnotes_006",
+    "tests/test_plugins.py::TestPlugin2_footnotes::test_footnotes_007",
+    "tests/test_plugins.py::TestPlugin2_footnotes::test_footnotes_008"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-15",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "tests/test_directives.py::TestDirective_fenced_figure::test_all_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_caption_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_legend_001",
+    "tests/test_security_image.py::TestImageDirectiveSecurity::test_figure_directive_escapes_class_and_rejects_figwidth_css_injection"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-16",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 5,
+   "expected": 68,
+   "missed": [
+    "tests/test_commonmark.py::TestCommonMark::test_images_571",
+    "tests/test_commonmark.py::TestCommonMark::test_images_572",
+    "tests/test_commonmark.py::TestCommonMark::test_images_573",
+    "tests/test_commonmark.py::TestCommonMark::test_images_574",
+    "tests/test_commonmark.py::TestCommonMark::test_images_575",
+    "tests/test_commonmark.py::TestCommonMark::test_images_576",
+    "tests/test_commonmark.py::TestCommonMark::test_images_577",
+    "tests/test_commonmark.py::TestCommonMark::test_images_578",
+    "tests/test_commonmark.py::TestCommonMark::test_images_579",
+    "tests/test_commonmark.py::TestCommonMark::test_images_580",
+    "tests/test_commonmark.py::TestCommonMark::test_images_581",
+    "tests/test_commonmark.py::TestCommonMark::test_images_582",
+    "tests/test_commonmark.py::TestCommonMark::test_images_583",
+    "tests/test_commonmark.py::TestCommonMark::test_images_584",
+    "tests/test_commonmark.py::TestCommonMark::test_images_585",
+    "tests/test_commonmark.py::TestCommonMark::test_images_586",
+    "tests/test_commonmark.py::TestCommonMark::test_images_587",
+    "tests/test_commonmark.py::TestCommonMark::test_images_588",
+    "tests/test_commonmark.py::TestCommonMark::test_images_590",
+    "tests/test_commonmark.py::TestCommonMark::test_links_516"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-17",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 30,
+   "missed": [
+    "tests/test_cli.py::TestCliMessage::test_command_line_002",
+    "tests/test_misc.py::TestMiscCases::test_block_plain_paragraph_fast_path_interrupts",
+    "tests/test_misc.py::TestMiscCases::test_markdown_func_accepts_plugin_iterables",
+    "tests/test_misc.py::TestMiscCases::test_table_plugin_redos_candidates",
+    "tests/test_plugins.py::TestExtraPlugins::test_table_in_list",
+    "tests/test_plugins.py::TestExtraPlugins::test_table_in_quote",
+    "tests/test_plugins.py::TestPlugin1_table::test_align_table_001",
+    "tests/test_plugins.py::TestPlugin1_table::test_align_table_002",
+    "tests/test_plugins.py::TestPlugin1_table::test_escaped_pipe_001",
+    "tests/test_plugins.py::TestPlugin1_table::test_misc_table_001",
+    "tests/test_plugins.py::TestPlugin1_table::test_misc_table_002",
+    "tests/test_plugins.py::TestPlugin1_table::test_misc_table_003",
+    "tests/test_plugins.py::TestPlugin1_table::test_nptable_001",
+    "tests/test_plugins.py::TestPlugin1_table::test_table_001",
+    "tests/test_plugins.py::TestPlugin1_table::test_table_002",
+    "tests/test_plugins.py::TestPlugin1_table::test_table_end_001",
+    "tests/test_plugins.py::TestPlugin1_table::test_table_end_002",
+    "tests/test_plugins.py::TestPlugin2_table::test_align_table_001",
+    "tests/test_plugins.py::TestPlugin2_table::test_align_table_002",
+    "tests/test_plugins.py::TestPlugin2_table::test_escaped_pipe_001"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-18",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 9,
+   "missed": [
+    "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks",
+    "tests/test_renderers.py::TestRendererListLineEndings::test_rst_list_content",
+    "tests/test_renderers.py::TestRendererRst::test_list_001",
+    "tests/test_renderers.py::TestRendererRst::test_list_002",
+    "tests/test_renderers.py::TestRendererRst::test_list_003",
+    "tests/test_renderers.py::TestRendererRst::test_list_004",
+    "tests/test_renderers.py::TestRendererRst::test_list_005",
+    "tests/test_renderers.py::TestRendererRst::test_list_006",
+    "tests/test_renderers.py::TestRendererRst::test_list_007"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-19",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tests/test_renderers.py::TestRendererRst::test_heading_001"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-20",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 10,
+   "missed": [
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_003",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_004",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_005",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_006",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_007",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_008",
+    "tests/test_directives.py::TestDirective_rst_admonition::test_admonition_002",
+    "tests/test_directives.py::TestDirective_rst_admonition::test_admonition_003",
+    "tests/test_directives.py::TestDirective_rst_admonition::test_admonition_004",
+    "tests/test_directives.py::TestFencedDirectiveInList::test_directive_still_breaks_a_list"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-21",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 47,
+   "missed": [
+    "tests/test_directives.py::TestCustomizeToc::test_colon_fenced_toc",
+    "tests/test_directives.py::TestCustomizeToc::test_fenced_toc",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_001",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_003",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_004",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_005",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_006",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_007",
+    "tests/test_directives.py::TestDirective_fenced_admonition::test_admonition_008",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_align_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_align_options_002",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_all_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_alt_option_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_caption_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_legend_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_legend_002",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_no_options_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_target_option_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_width_and_height_001",
+    "tests/test_directives.py::TestDirective_fenced_figure::test_width_and_height_002"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-22",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tests/test_renderers.py::TestRendererRst::test_html_001"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-23",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 56,
+   "missed": [
+    "tests/test_inline_limits.py::test_automatic_and_plugin_links_respect_the_remaining_budget",
+    "tests/test_inline_limits.py::test_mixed_inline_syntax_shares_one_depth_budget",
+    "tests/test_plugins.py::TestPlugin1_insert::test_escape_insert_001",
+    "tests/test_plugins.py::TestPlugin1_insert::test_escape_insert_002",
+    "tests/test_plugins.py::TestPlugin1_insert::test_insert_001",
+    "tests/test_plugins.py::TestPlugin1_insert::test_insert_link_001",
+    "tests/test_plugins.py::TestPlugin1_insert::test_insert_link_002",
+    "tests/test_plugins.py::TestPlugin1_insert::test_normal_insert_001",
+    "tests/test_plugins.py::TestPlugin1_insert::test_normal_insert_002",
+    "tests/test_plugins.py::TestPlugin1_insert::test_normal_insert_003",
+    "tests/test_plugins.py::TestPlugin1_insert::test_normal_insert_004",
+    "tests/test_plugins.py::TestPlugin1_mark::test_escape_mark_001",
+    "tests/test_plugins.py::TestPlugin1_mark::test_escape_mark_002",
+    "tests/test_plugins.py::TestPlugin1_mark::test_mark_001",
+    "tests/test_plugins.py::TestPlugin1_mark::test_mark_link_001",
+    "tests/test_plugins.py::TestPlugin1_mark::test_mark_link_002",
+    "tests/test_plugins.py::TestPlugin1_mark::test_normal_mark_001",
+    "tests/test_plugins.py::TestPlugin1_mark::test_normal_mark_002",
+    "tests/test_plugins.py::TestPlugin1_mark::test_normal_mark_003",
+    "tests/test_plugins.py::TestPlugin1_mark::test_normal_mark_004"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-24",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 7,
+   "missed": [
+    "tests/test_plugins.py::TestPlugin1_spoiler::test_block_spoiler_001",
+    "tests/test_plugins.py::TestPlugin1_spoiler::test_block_spoiler_003",
+    "tests/test_plugins.py::TestPlugin1_spoiler::test_block_spoiler_004",
+    "tests/test_plugins.py::TestPlugin2_spoiler::test_block_spoiler_001",
+    "tests/test_plugins.py::TestPlugin2_spoiler::test_block_spoiler_003",
+    "tests/test_plugins.py::TestPlugin2_spoiler::test_block_spoiler_004",
+    "tests/test_security_inline.py::TestInlineParserSecurity::test_repeated_unclosed_inline_spoilers_are_near_linear"
+   ],
+   "extra": []
+  },
+  {
+   "id": "mi-ts-25",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tests/test_renderers.py::TestRendererRst::test_list_002"
+   ],
+   "extra": []
+  }
+ ]
+}

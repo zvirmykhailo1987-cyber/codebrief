@@ -1,0 +1,1159 @@
+{
+ "eval": "E1 static call graph vs runtime call edges",
+ "ground_truth": "call edges observed with sys.monitoring while each project's own pytest suite ran (evals/ground_truth/*.runtime.json.gz)",
+ "corpora": [
+  {
+   "corpus": "more-itertools",
+   "tag": "v11.2.1",
+   "runtime_edges": 1330,
+   "functions_that_ran": 1320,
+   "runtime_mapping": {
+    "mapped": 1358,
+    "callee anonymous (lambda/genexpr)": 281,
+    "class body executed (a definition, not a call; not scored)": 208,
+    "recursion (self edge, not scored)": 4
+   },
+   "codebrief": {
+    "recall": {
+     "k": 1003,
+     "n": 1330,
+     "value": 0.7541,
+     "ci95": [
+      0.7303,
+      0.7765
+     ]
+    },
+    "precision_executed_callers": {
+     "k": 1003,
+     "n": 1076,
+     "value": 0.9322,
+     "ci95": [
+      0.9155,
+      0.9457
+     ]
+    },
+    "precision_all": {
+     "k": 1003,
+     "n": 1078,
+     "value": 0.9304,
+     "ci95": [
+      0.9137,
+      0.9441
+     ]
+    },
+    "static_edges": 1078
+   },
+   "naive_name_match": {
+    "recall": {
+     "k": 846,
+     "n": 1330,
+     "value": 0.6361,
+     "ci95": [
+      0.6099,
+      0.6615
+     ]
+    },
+    "precision_executed_callers": {
+     "k": 846,
+     "n": 1084,
+     "value": 0.7804,
+     "ci95": [
+      0.7548,
+      0.8041
+     ]
+    },
+    "precision_all": {
+     "k": 846,
+     "n": 1087,
+     "value": 0.7783,
+     "ci95": [
+      0.7526,
+      0.802
+     ]
+    },
+    "static_edges": 1087
+   },
+   "refs_passed_as_value": {
+    "note": "a function passed as a value (map(f, xs), key=f) is not counted as a call edge; shown here for comparison",
+    "edges": 33,
+    "observed_as_call_from_the_passer": {
+     "k": 7,
+     "n": 33,
+     "value": 0.2121,
+     "ci95": [
+      0.1068,
+      0.3775
+     ]
+    },
+    "recall_if_counted_as_calls": {
+     "k": 1007,
+     "n": 1330,
+     "value": 0.7571,
+     "ci95": [
+      0.7334,
+      0.7794
+     ]
+    }
+   },
+   "by_confidence": {
+    "resolved": {
+     "precision_executed_callers": {
+      "k": 980,
+      "n": 1044,
+      "value": 0.9387,
+      "ci95": [
+       0.9225,
+       0.9517
+      ]
+     },
+     "share_of_recall": {
+      "k": 980,
+      "n": 1330,
+      "value": 0.7368,
+      "ci95": [
+       0.7125,
+       0.7598
+      ]
+     },
+     "static_edges": 1046
+    },
+    "heuristic": {
+     "precision_executed_callers": {
+      "k": 23,
+      "n": 32,
+      "value": 0.7188,
+      "ci95": [
+       0.5463,
+       0.8444
+      ]
+     },
+     "share_of_recall": {
+      "k": 23,
+      "n": 1330,
+      "value": 0.0173,
+      "ci95": [
+       0.0116,
+       0.0258
+      ]
+     },
+     "static_edges": 32
+    }
+   },
+   "by_reason": {
+    "ambiguous-name": {
+     "static_edges": 10,
+     "precision_executed_callers": {
+      "k": 8,
+      "n": 10,
+      "value": 0.8,
+      "ci95": [
+       0.4902,
+       0.9433
+      ]
+     },
+     "observed": 8
+    },
+    "class-attr": {
+     "static_edges": 4,
+     "precision_executed_callers": {
+      "k": 4,
+      "n": 4,
+      "value": 1.0,
+      "ci95": [
+       0.5101,
+       1.0
+      ]
+     },
+     "observed": 4
+    },
+    "constructor": {
+     "static_edges": 106,
+     "precision_executed_callers": {
+      "k": 106,
+      "n": 106,
+      "value": 1.0,
+      "ci95": [
+       0.965,
+       1.0
+      ]
+     },
+     "observed": 106
+    },
+    "decorator": {
+     "static_edges": 2,
+     "precision_executed_callers": {
+      "k": 2,
+      "n": 2,
+      "value": 1.0,
+      "ci95": [
+       0.3424,
+       1.0
+      ]
+     },
+     "observed": 2
+    },
+    "global-name": {
+     "static_edges": 10,
+     "precision_executed_callers": {
+      "k": 10,
+      "n": 10,
+      "value": 1.0,
+      "ci95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "observed": 10
+    },
+    "import": {
+     "static_edges": 14,
+     "precision_executed_callers": {
+      "k": 11,
+      "n": 14,
+      "value": 0.7857,
+      "ci95": [
+       0.5241,
+       0.9243
+      ]
+     },
+     "observed": 11
+    },
+    "local-def": {
+     "static_edges": 85,
+     "precision_executed_callers": {
+      "k": 48,
+      "n": 84,
+      "value": 0.5714,
+      "ci95": [
+       0.4648,
+       0.6718
+      ]
+     },
+     "observed": 48
+    },
+    "local-type": {
+     "static_edges": 39,
+     "precision_executed_callers": {
+      "k": 39,
+      "n": 39,
+      "value": 1.0,
+      "ci95": [
+       0.9103,
+       1.0
+      ]
+     },
+     "observed": 39
+    },
+    "module-attr": {
+     "static_edges": 695,
+     "precision_executed_callers": {
+      "k": 678,
+      "n": 695,
+      "value": 0.9755,
+      "ci95": [
+       0.9612,
+       0.9847
+      ]
+     },
+     "observed": 678
+    },
+    "property": {
+     "static_edges": 12,
+     "precision_executed_callers": {
+      "k": 7,
+      "n": 12,
+      "value": 0.5833,
+      "ci95": [
+       0.3195,
+       0.8067
+      ]
+     },
+     "observed": 7
+    },
+    "protocol": {
+     "static_edges": 52,
+     "precision_executed_callers": {
+      "k": 51,
+      "n": 51,
+      "value": 1.0,
+      "ci95": [
+       0.93,
+       1.0
+      ]
+     },
+     "observed": 51
+    },
+    "self-method": {
+     "static_edges": 37,
+     "precision_executed_callers": {
+      "k": 34,
+      "n": 37,
+      "value": 0.9189,
+      "ci95": [
+       0.787,
+       0.972
+      ]
+     },
+     "observed": 34
+    },
+    "unique-name": {
+     "static_edges": 12,
+     "precision_executed_callers": {
+      "k": 5,
+      "n": 12,
+      "value": 0.4167,
+      "ci95": [
+       0.1933,
+       0.6805
+      ]
+     },
+     "observed": 5
+    }
+   },
+   "missed_runtime_edges": {
+    "implicit dunder (__init__/__iter__/__eq__... reached by syntax)": {
+     "count": 170,
+     "share": 0.1278,
+     "examples": [
+      "more_itertools.more:_extract_buffered -> more_itertools.more:peekable.__iter__",
+      "more_itertools.more:_extract_buffered -> more_itertools.more:peekable.__next__",
+      "more_itertools.more:_extract_buffered -> tests.test_more:ExtractTests.test_early_free.<locals>.TrackDels.__del__",
+      "more_itertools.more:_islice_helper -> more_itertools.more:islice_extended.__iter__"
+     ]
+    },
+    "no call site names the callee (callback, wrapper, decorator, call through a variable)": {
+     "count": 150,
+     "share": 0.1128,
+     "examples": [
+      "more_itertools.more:_concurrent_tee.__next__ -> tests.test_more:TestConcurrentTee.test_concurrent_consumers.<locals>.producer",
+      "more_itertools.more:_extract_monotonic -> more_itertools.more:iterate",
+      "more_itertools.more:_random_ordered_indices -> more_itertools.recipes:_batched",
+      "more_itertools.more:bucket.__contains__ -> more_itertools.more:bucket._get_values"
+     ]
+    },
+    "call site names it, receiver type unknown": {
+     "count": 7,
+     "share": 0.0053,
+     "examples": [
+      "more_itertools.more:iterate -> tests.test_more:IterateTests.test_func_controls_iteration_stop.<locals>.func",
+      "more_itertools.more:side_effect -> tests.test_more:SideEffectTests.test_before_after.<locals>.func",
+      "more_itertools.more:side_effect -> tests.test_more:SideEffectTests.test_before_fails.<locals>.before",
+      "more_itertools.more:side_effect -> tests.test_more:SideEffectTests.test_chunked.<locals>.func"
+     ]
+    }
+   },
+   "examples_resolved_not_observed": [
+    "more_itertools.more:_random_ordered_indices -> more_itertools.more:_full_period_lcg (local-def, line 5633)",
+    "more_itertools.more:adjacent -> more_itertools.more:windowed (local-def, line 2212)",
+    "more_itertools.more:bucket.__getitem__ -> more_itertools.more:bucket._get_values (self-method, line 1243)",
+    "more_itertools.more:callback_iter.__init__ -> more_itertools.more:callback_iter._reader (self-method, line 4150)",
+    "more_itertools.more:chunked -> more_itertools.more:chunked.<locals>.ret (local-def, line 248)",
+    "more_itertools.more:extract -> more_itertools.more:_extract_buffered (local-def, line 5450)"
+   ]
+  },
+  {
+   "corpus": "toolz",
+   "tag": "1.2.0",
+   "runtime_edges": 629,
+   "functions_that_ran": 436,
+   "runtime_mapping": {
+    "mapped": 674,
+    "callee anonymous (lambda/genexpr)": 167,
+    "class body executed (a definition, not a call; not scored)": 37,
+    "recursion (self edge, not scored)": 6
+   },
+   "codebrief": {
+    "recall": {
+     "k": 321,
+     "n": 629,
+     "value": 0.5103,
+     "ci95": [
+      0.4713,
+      0.5492
+     ]
+    },
+    "precision_executed_callers": {
+     "k": 321,
+     "n": 393,
+     "value": 0.8168,
+     "ci95": [
+      0.7755,
+      0.8519
+     ]
+    },
+    "precision_all": {
+     "k": 321,
+     "n": 450,
+     "value": 0.7133,
+     "ci95": [
+      0.6699,
+      0.7532
+     ]
+    },
+    "static_edges": 450
+   },
+   "naive_name_match": {
+    "recall": {
+     "k": 271,
+     "n": 629,
+     "value": 0.4308,
+     "ci95": [
+      0.3927,
+      0.4698
+     ]
+    },
+    "precision_executed_callers": {
+     "k": 271,
+     "n": 804,
+     "value": 0.3371,
+     "ci95": [
+      0.3052,
+      0.3704
+     ]
+    },
+    "precision_all": {
+     "k": 271,
+     "n": 904,
+     "value": 0.2998,
+     "ci95": [
+      0.2708,
+      0.3304
+     ]
+    },
+    "static_edges": 904
+   },
+   "refs_passed_as_value": {
+    "note": "a function passed as a value (map(f, xs), key=f) is not counted as a call edge; shown here for comparison",
+    "edges": 165,
+    "observed_as_call_from_the_passer": {
+     "k": 16,
+     "n": 165,
+     "value": 0.097,
+     "ci95": [
+      0.0606,
+      0.1517
+     ]
+    },
+    "recall_if_counted_as_calls": {
+     "k": 331,
+     "n": 629,
+     "value": 0.5262,
+     "ci95": [
+      0.4872,
+      0.565
+     ]
+    }
+   },
+   "by_confidence": {
+    "resolved": {
+     "precision_executed_callers": {
+      "k": 302,
+      "n": 341,
+      "value": 0.8856,
+      "ci95": [
+       0.8475,
+       0.9152
+      ]
+     },
+     "share_of_recall": {
+      "k": 302,
+      "n": 629,
+      "value": 0.4801,
+      "ci95": [
+       0.4413,
+       0.5192
+      ]
+     },
+     "static_edges": 392
+    },
+    "heuristic": {
+     "precision_executed_callers": {
+      "k": 19,
+      "n": 52,
+      "value": 0.3654,
+      "ci95": [
+       0.248,
+       0.5013
+      ]
+     },
+     "share_of_recall": {
+      "k": 19,
+      "n": 629,
+      "value": 0.0302,
+      "ci95": [
+       0.0194,
+       0.0467
+      ]
+     },
+     "static_edges": 58
+    }
+   },
+   "by_reason": {
+    "constructor": {
+     "static_edges": 41,
+     "precision_executed_callers": {
+      "k": 36,
+      "n": 37,
+      "value": 0.973,
+      "ci95": [
+       0.8618,
+       0.9952
+      ]
+     },
+     "observed": 36
+    },
+    "decorator": {
+     "static_edges": 17,
+     "precision_executed_callers": {
+      "k": 14,
+      "n": 15,
+      "value": 0.9333,
+      "ci95": [
+       0.7018,
+       0.9881
+      ]
+     },
+     "observed": 14
+    },
+    "global-name": {
+     "static_edges": 4,
+     "precision_executed_callers": {
+      "k": 0,
+      "n": 2,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.6576
+      ]
+     },
+     "observed": 0
+    },
+    "import": {
+     "static_edges": 175,
+     "precision_executed_callers": {
+      "k": 137,
+      "n": 150,
+      "value": 0.9133,
+      "ci95": [
+       0.8574,
+       0.9487
+      ]
+     },
+     "observed": 137
+    },
+    "local-def": {
+     "static_edges": 100,
+     "precision_executed_callers": {
+      "k": 77,
+      "n": 92,
+      "value": 0.837,
+      "ci95": [
+       0.7483,
+       0.8986
+      ]
+     },
+     "observed": 77
+    },
+    "local-type": {
+     "static_edges": 30,
+     "precision_executed_callers": {
+      "k": 15,
+      "n": 22,
+      "value": 0.6818,
+      "ci95": [
+       0.4732,
+       0.8364
+      ]
+     },
+     "observed": 15
+    },
+    "module-attr": {
+     "static_edges": 16,
+     "precision_executed_callers": {
+      "k": 14,
+      "n": 16,
+      "value": 0.875,
+      "ci95": [
+       0.6398,
+       0.965
+      ]
+     },
+     "observed": 14
+    },
+    "property": {
+     "static_edges": 1,
+     "precision_executed_callers": {
+      "k": 1,
+      "n": 1,
+      "value": 1.0,
+      "ci95": [
+       0.2065,
+       1.0
+      ]
+     },
+     "observed": 1
+    },
+    "protocol": {
+     "static_edges": 3,
+     "precision_executed_callers": {
+      "k": 3,
+      "n": 3,
+      "value": 1.0,
+      "ci95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "observed": 3
+    },
+    "self-method": {
+     "static_edges": 9,
+     "precision_executed_callers": {
+      "k": 5,
+      "n": 5,
+      "value": 1.0,
+      "ci95": [
+       0.5655,
+       1.0
+      ]
+     },
+     "observed": 5
+    },
+    "unique-name": {
+     "static_edges": 54,
+     "precision_executed_callers": {
+      "k": 19,
+      "n": 50,
+      "value": 0.38,
+      "ci95": [
+       0.2586,
+       0.5185
+      ]
+     },
+     "observed": 19
+    }
+   },
+   "missed_runtime_edges": {
+    "implicit dunder (__init__/__iter__/__eq__... reached by syntax)": {
+     "count": 156,
+     "share": 0.248,
+     "examples": [
+      "tlz._build_tlz:TlzLoader.exec_module -> toolz.functoolz:curry.__hash__",
+      "toolz._signatures:create_signature_registry -> toolz.functoolz:curry.__hash__",
+      "toolz.dicttoolz:assoc -> toolz.tests.test_dicttoolz:CustomMapping.__setitem__",
+      "toolz.dicttoolz:dissoc -> toolz.tests.test_dicttoolz:CustomMapping.__contains__"
+     ]
+    },
+    "no call site names the callee (callback, wrapper, decorator, call through a variable)": {
+     "count": 131,
+     "share": 0.2083,
+     "examples": [
+      "toolz.dicttoolz:itemmap -> toolz.functoolz:identity",
+      "toolz.dicttoolz:keyfilter -> toolz.tests.test_dicttoolz:iseven",
+      "toolz.dicttoolz:keymap -> toolz.functoolz:identity",
+      "toolz.dicttoolz:keymap -> toolz.tests.test_dicttoolz:inc"
+     ]
+    },
+    "call site names it, receiver type unknown": {
+     "count": 16,
+     "share": 0.0254,
+     "examples": [
+      "toolz.functoolz:excepts.__call__ -> toolz.tests.test_functoolz:test_excepts.<locals>.handler",
+      "toolz.tests.test_dicttoolz:TestDict.test_assoc -> toolz.tests.test_dicttoolz:TestDefaultDict.D",
+      "toolz.tests.test_dicttoolz:TestDict.test_assoc_in -> toolz.tests.test_dicttoolz:TestDefaultDict.D",
+      "toolz.tests.test_dicttoolz:TestDict.test_dissoc -> toolz.tests.test_dicttoolz:TestDefaultDict.D"
+     ]
+    },
+    "import-time code (module or class body)": {
+     "count": 5,
+     "share": 0.0079,
+     "examples": [
+      "toolz.tests.test_functoolz:test_compose_metadata.<locals>.MyClass -> toolz.functoolz:Compose.__name__",
+      "toolz.tests.test_functoolz:test_compose_metadata.<locals>.MyClass -> toolz.functoolz:InstanceProperty.__get__",
+      "toolz.tests.test_functoolz:test_compose_metadata.<locals>.MyClass -> toolz.functoolz:_InstanceAnnotations.__get__",
+      "toolz.tests.test_functoolz:test_memoize_on_classmethods.<locals>.A -> toolz.functoolz:curry.__call__"
+     ]
+    }
+   },
+   "examples_resolved_not_observed": [
+    "toolz.itertoolz:merge_sorted -> toolz.itertoolz:_merge_sorted_binary (local-def, line 130)",
+    "toolz.itertoolz:merge_sorted -> toolz.itertoolz:_merge_sorted_binary_key (local-def, line 132)",
+    "toolz.tests.test_curried:test_curried_namespace -> toolz.dicttoolz:merge_with (module-attr, line 107)",
+    "toolz.tests.test_curried:test_curried_namespace -> toolz.functoolz:curry.__call__ (local-type, line 102)",
+    "toolz.tests.test_curried:test_curried_namespace -> toolz.tests.test_curried:should_curry (local-def, line 113)",
+    "toolz.tests.test_curried:test_merge -> toolz.curried.exceptions:merge (import, line 19)"
+   ]
+  },
+  {
+   "corpus": "click",
+   "tag": "8.5.1",
+   "runtime_edges": 3951,
+   "functions_that_ran": 1490,
+   "runtime_mapping": {
+    "mapped": 3967,
+    "class body executed (a definition, not a call; not scored)": 93,
+    "callee anonymous (lambda/genexpr)": 107,
+    "recursion (self edge, not scored)": 3,
+    "unmapped (code not indexed: exec, generated)": 12
+   },
+   "codebrief": {
+    "recall": {
+     "k": 2100,
+     "n": 3951,
+     "value": 0.5315,
+     "ci95": [
+      0.5159,
+      0.547
+     ]
+    },
+    "precision_executed_callers": {
+     "k": 2100,
+     "n": 2242,
+     "value": 0.9367,
+     "ci95": [
+      0.9258,
+      0.946
+     ]
+    },
+    "precision_all": {
+     "k": 2100,
+     "n": 2638,
+     "value": 0.7961,
+     "ci95": [
+      0.7803,
+      0.811
+     ]
+    },
+    "static_edges": 2638
+   },
+   "naive_name_match": {
+    "recall": {
+     "k": 2071,
+     "n": 3951,
+     "value": 0.5242,
+     "ci95": [
+      0.5086,
+      0.5397
+     ]
+    },
+    "precision_executed_callers": {
+     "k": 2071,
+     "n": 8179,
+     "value": 0.2532,
+     "ci95": [
+      0.2439,
+      0.2627
+     ]
+    },
+    "precision_all": {
+     "k": 2071,
+     "n": 9259,
+     "value": 0.2237,
+     "ci95": [
+      0.2153,
+      0.2323
+     ]
+    },
+    "static_edges": 9259
+   },
+   "refs_passed_as_value": {
+    "note": "a function passed as a value (map(f, xs), key=f) is not counted as a call edge; shown here for comparison",
+    "edges": 430,
+    "observed_as_call_from_the_passer": {
+     "k": 8,
+     "n": 430,
+     "value": 0.0186,
+     "ci95": [
+      0.0095,
+      0.0363
+     ]
+    },
+    "recall_if_counted_as_calls": {
+     "k": 2101,
+     "n": 3951,
+     "value": 0.5318,
+     "ci95": [
+      0.5162,
+      0.5473
+     ]
+    }
+   },
+   "by_confidence": {
+    "resolved": {
+     "precision_executed_callers": {
+      "k": 1969,
+      "n": 2029,
+      "value": 0.9704,
+      "ci95": [
+       0.9621,
+       0.977
+      ]
+     },
+     "share_of_recall": {
+      "k": 1969,
+      "n": 3951,
+      "value": 0.4984,
+      "ci95": [
+       0.4828,
+       0.5139
+      ]
+     },
+     "static_edges": 2362
+    },
+    "heuristic": {
+     "precision_executed_callers": {
+      "k": 131,
+      "n": 213,
+      "value": 0.615,
+      "ci95": [
+       0.5482,
+       0.6778
+      ]
+     },
+     "share_of_recall": {
+      "k": 131,
+      "n": 3951,
+      "value": 0.0332,
+      "ci95": [
+       0.028,
+       0.0392
+      ]
+     },
+     "static_edges": 276
+    }
+   },
+   "by_reason": {
+    "ambiguous-name": {
+     "static_edges": 119,
+     "precision_executed_callers": {
+      "k": 78,
+      "n": 103,
+      "value": 0.7573,
+      "ci95": [
+       0.6662,
+       0.8299
+      ]
+     },
+     "observed": 78
+    },
+    "attr-type": {
+     "static_edges": 10,
+     "precision_executed_callers": {
+      "k": 8,
+      "n": 10,
+      "value": 0.8,
+      "ci95": [
+       0.4902,
+       0.9433
+      ]
+     },
+     "observed": 8
+    },
+    "class-attr": {
+     "static_edges": 3,
+     "precision_executed_callers": {
+      "k": 1,
+      "n": 1,
+      "value": 1.0,
+      "ci95": [
+       0.2065,
+       1.0
+      ]
+     },
+     "observed": 1
+    },
+    "constructor": {
+     "static_edges": 476,
+     "precision_executed_callers": {
+      "k": 432,
+      "n": 436,
+      "value": 0.9908,
+      "ci95": [
+       0.9767,
+       0.9964
+      ]
+     },
+     "observed": 432
+    },
+    "decorator": {
+     "static_edges": 47,
+     "precision_executed_callers": {
+      "k": 43,
+      "n": 43,
+      "value": 1.0,
+      "ci95": [
+       0.918,
+       1.0
+      ]
+     },
+     "observed": 43
+    },
+    "global-name": {
+     "static_edges": 2,
+     "precision_executed_callers": {
+      "k": 0,
+      "n": 2,
+      "value": 0.0,
+      "ci95": [
+       0.0,
+       0.6576
+      ]
+     },
+     "observed": 0
+    },
+    "import": {
+     "static_edges": 111,
+     "precision_executed_callers": {
+      "k": 96,
+      "n": 103,
+      "value": 0.932,
+      "ci95": [
+       0.8663,
+       0.9667
+      ]
+     },
+     "observed": 96
+    },
+    "local-def": {
+     "static_edges": 202,
+     "precision_executed_callers": {
+      "k": 155,
+      "n": 168,
+      "value": 0.9226,
+      "ci95": [
+       0.8721,
+       0.9542
+      ]
+     },
+     "observed": 155
+    },
+    "local-type": {
+     "static_edges": 195,
+     "precision_executed_callers": {
+      "k": 161,
+      "n": 179,
+      "value": 0.8994,
+      "ci95": [
+       0.8467,
+       0.9354
+      ]
+     },
+     "observed": 161
+    },
+    "module-attr": {
+     "static_edges": 1038,
+     "precision_executed_callers": {
+      "k": 838,
+      "n": 841,
+      "value": 0.9964,
+      "ci95": [
+       0.9896,
+       0.9988
+      ]
+     },
+     "observed": 838
+    },
+    "property": {
+     "static_edges": 85,
+     "precision_executed_callers": {
+      "k": 67,
+      "n": 71,
+      "value": 0.9437,
+      "ci95": [
+       0.8639,
+       0.9779
+      ]
+     },
+     "observed": 67
+    },
+    "protocol": {
+     "static_edges": 10,
+     "precision_executed_callers": {
+      "k": 10,
+      "n": 10,
+      "value": 1.0,
+      "ci95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "observed": 10
+    },
+    "self-method": {
+     "static_edges": 156,
+     "precision_executed_callers": {
+      "k": 134,
+      "n": 143,
+      "value": 0.9371,
+      "ci95": [
+       0.8847,
+       0.9665
+      ]
+     },
+     "observed": 134
+    },
+    "super": {
+     "static_edges": 29,
+     "precision_executed_callers": {
+      "k": 24,
+      "n": 24,
+      "value": 1.0,
+      "ci95": [
+       0.862,
+       1.0
+      ]
+     },
+     "observed": 24
+    },
+    "unique-name": {
+     "static_edges": 155,
+     "precision_executed_callers": {
+      "k": 53,
+      "n": 108,
+      "value": 0.4907,
+      "ci95": [
+       0.3984,
+       0.5837
+      ]
+     },
+     "observed": 53
+    }
+   },
+   "missed_runtime_edges": {
+    "no call site names the callee (callback, wrapper, decorator, call through a variable)": {
+     "count": 969,
+     "share": 0.2453,
+     "examples": [
+      "click._compat:_NonClosingTextIOWrapper.__init__ -> click._compat:_FixupStream.readable",
+      "click._compat:_NonClosingTextIOWrapper.__init__ -> click._compat:_FixupStream.seekable",
+      "click._compat:_NonClosingTextIOWrapper.__init__ -> click._compat:_FixupStream.writable",
+      "click._compat:_force_correct_text_stream -> click._compat:_find_binary_reader"
+     ]
+    },
+    "call site names it, receiver type unknown": {
+     "count": 402,
+     "share": 0.1017,
+     "examples": [
+      "click._compat:_is_binary_writer -> click.testing:BytesIOCopy.write",
+      "click._compat:isatty -> test_abort_interrupt:RecordingStderr.isatty",
+      "click._termui_impl:ProgressBar.__init__ -> test_termui:FakeClock.time",
+      "click._termui_impl:ProgressBar.format_progress_line -> test_termui:test_progressbar_format_progress_line_with_show_func.<locals>.item_show_func"
+     ]
+    },
+    "property access": {
+     "count": 259,
+     "share": 0.0656,
+     "examples": [
+      "click.core:Context.__init__ -> click.core:Context.meta",
+      "click.core:Parameter.__init__ -> click.core:Argument.human_readable_name",
+      "click.core:Parameter.__init__ -> click.types:Tuple.arity",
+      "click.core:Parameter.handle_parse_result -> click.core:Argument.human_readable_name"
+     ]
+    },
+    "implicit dunder (__init__/__iter__/__eq__... reached by syntax)": {
+     "count": 136,
+     "share": 0.0344,
+     "examples": [
+      "click._compat:_NonClosingTextIOWrapper.__del__ -> click._compat:_FixupStream.__getattr__",
+      "click._compat:_NonClosingTextIOWrapper.__init__ -> click._compat:_FixupStream.__getattr__",
+      "click._compat:_is_binary_reader -> click.testing:EchoingStdin.__getattr__",
+      "click._termui_impl:ProgressBar.__init__ -> test_termui:test_progressbar_length_hint.<locals>.Hinted.__iter__"
+     ]
+    },
+    "resolved to another class's method of that name (override / duck typing)": {
+     "count": 73,
+     "share": 0.0185,
+     "examples": [
+      "click._compat:get_text_stderr -> click._winconsole:_get_windows_console_stream",
+      "click._compat:get_text_stdin -> click._winconsole:_get_windows_console_stream",
+      "click._compat:get_text_stdout -> click._winconsole:_get_windows_console_stream",
+      "click.core:Command.format_help -> click.core:Group.format_options"
+     ]
+    },
+    "import-time code (module or class body)": {
+     "count": 12,
+     "share": 0.003,
+     "examples": [
+      "click._termui_impl: -> click.utils:__getattr__",
+      "click.shell_completion: -> click.core:__getattr__",
+      "click.shell_completion: -> click.utils:__getattr__",
+      "test_context: -> click.core:__getattr__"
+     ]
+    }
+   },
+   "examples_resolved_not_observed": [
+    "click._termui_impl:ProgressBar.__iter__ -> click._termui_impl:ProgressBar.generator (self-method, line 132)",
+    "click._termui_impl:ProgressBar.format_bar -> click._termui_impl:ProgressBar.time_per_iteration (property, line 213)",
+    "click._termui_impl:_pager_contextmanager -> click._termui_impl:_pipepager (local-def, line 491)",
+    "click._termui_impl:_pager_contextmanager -> click._termui_impl:_tempfilepager (local-def, line 489)",
+    "click._termui_impl:getchar -> click._compat:get_best_encoding (import, line 964)",
+    "click._termui_impl:getchar -> click._compat:isatty (import, line 966)"
+   ]
+  }
+ ],
+ "pooled": {
+  "codebrief": {
+   "recall": {
+    "k": 3424,
+    "n": 5910,
+    "value": 0.5794,
+    "ci95": [
+     0.5667,
+     0.5919
+    ]
+   },
+   "precision_executed_callers": {
+    "k": 3424,
+    "n": 3711,
+    "value": 0.9227,
+    "ci95": [
+     0.9136,
+     0.9308
+    ]
+   },
+   "precision_all": {
+    "k": 3424,
+    "n": 4166,
+    "value": 0.8219,
+    "ci95": [
+     0.81,
+     0.8332
+    ]
+   }
+  },
+  "naive_name_match": {
+   "recall": {
+    "k": 3188,
+    "n": 5910,
+    "value": 0.5394,
+    "ci95": [
+     0.5267,
+     0.5521
+    ]
+   },
+   "precision_executed_callers": {
+    "k": 3188,
+    "n": 10067,
+    "value": 0.3167,
+    "ci95": [
+     0.3077,
+     0.3258
+    ]
+   },
+   "precision_all": {
+    "k": 3188,
+    "n": 11250,
+    "value": 0.2834,
+    "ci95": [
+     0.2751,
+     0.2918
+    ]
+   }
+  }
+ },
+ "notes": [
+  "precision_executed_callers is a lower bound: a correct static edge on a branch no test takes counts as a false positive.",
+  "Recursion (self edges) and calls into lambdas/genexprs are not scored; see runtime_mapping for counts.",
+  "Only edges between functions of the project itself are scored; calls into the standard library or dependencies are out of scope."
+ ]
+}

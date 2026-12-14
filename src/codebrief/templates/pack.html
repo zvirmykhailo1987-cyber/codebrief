@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Context pack · {{ repo }}{% endblock %}
+{% block content %}
+<div class="head">
+  <div>
+    <p class="crumbs"><a href="/">Repositories</a><span>/</span><a href="/r/{{ repo }}">{{ repo }}</a><span>/</span><span>context pack</span></p>
+    <h1>Context pack</h1>
+    <p class="lead">The code most relevant to a question, ranked by personalised PageRank from the symbols the question names:
+      signatures first, then bodies, every piece cited <code>path:line</code>, never over the budget. This is what the MCP tool
+      <code>context</code> returns to Claude.</p>
+  </div>
+</div>
+<form class="bar" method="post" action="/r/{{ repo }}/pack">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <label class="field">Question<input type="text" name="question" value="{{ question }}" maxlength="500" placeholder="how is the stock value computed?" required></label>
+  <label class="field narrow">Budget (tokens)<input type="number" name="budget" value="{{ budget }}" min="200" max="20000" step="100"></label>
+  <button class="btn primary" type="submit">{{ m.icon('book') }}Build pack</button>
+</form>
+{% if error %}<p class="note warn" role="alert">{{ error }}</p>{% endif %}
+{% if result %}
+<section>
+  <div class="grid g4">
+    <div class="card kpi"><div class="v accent">{{ result.tokens | num }}<small>/ {{ result.budget | num }}</small></div><div class="l">tokens used (approximate tokenizer, see README)</div></div>
+    <div class="card kpi"><div class="v">{{ result.symbols | length }}</div><div class="l">signatures</div></div>
+    <div class="card kpi"><div class="v">{{ result.bodies | length }}</div><div class="l">full bodies</div></div>
+    <div class="card kpi"><div class="v">{{ '%.0f' % ms }}<small>ms</small></div><div class="l">to build{% if result.redactions %}; {{ result.redactions }} secrets redacted{% endif %}</div></div>
+  </div>
+  {% if result.seeds %}<p class="small muted section-gap">Seeds from the question: {% for s in result.seeds[:8] %}<a class="t" href="/r/{{ repo }}/symbol/{{ s }}">{{ s }}</a>{{ ', ' if not loop.last }}{% endfor %}</p>
+  {% else %}<p class="note section-gap">The question names no symbol in this repository, so the ranking falls back to the most connected code.</p>{% endif %}
+  <pre class="pack">{{ result.text }}</pre>
+</section>
+{% endif %}
+{% endblock %}

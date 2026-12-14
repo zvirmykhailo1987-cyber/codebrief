@@ -1,0 +1,116 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mykhailo Zvir
+name: CI
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+permissions:
+  contents: read
+env:
+  PYTHONUTF8: "1"
+  CODEBRIEF_MODEL: replay  # CI never calls a model: the optional review step replays its cassette or is off
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+        python: ["3.12", "3.13"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -c requirements.lock -e ".[dev]"
+      - name: Lint
+        run: python -m ruff check . && python -m ruff format --check .
+      - name: Types
+        if: runner.os == 'Linux'
+        run: python -m mypy
+      - name: Tests (branch coverage gate 90%)
+        run: python -m pytest --cov --cov-report=term-missing
+      - name: End-to-end against a live server process
+        run: python scripts/e2e_check.py
+
+  services:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env: { POSTGRES_USER: cb, POSTGRES_PASSWORD: cbtest, POSTGRES_DB: cb }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U cb" --health-interval 2s --health-retries 30
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: --health-cmd "redis-cli ping" --health-interval 2s --health-retries 30
+    env:
+      CODEBRIEF_TEST_PG: postgresql://cb:cbtest@127.0.0.1:5432/cb
+      CODEBRIEF_TEST_REDIS: redis://127.0.0.1:6379/0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -c requirements.lock -e ".[dev]"
+      - name: Full suite with PostgreSQL and Redis
+        run: python -m pytest --cov --cov-report=term-missing
+      - name: Compose stack (api + 2 workers + redis + postgres), kill a worker mid-job
+        run: docker compose build && python scripts/e2e_check.py --compose
+
+  graph-script:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: src/codebrief/web_ts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: npm ci
+      - name: The committed graph.js is what graph.ts compiles to
+        run: npm run build && git diff --exit-code -- ../static/graph.js
+      - run: npm test
+
+  evals:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -c requirements.lock -e ".[dev]"
+      - name: Fetch the pinned corpora (sha256-checked)
+        run: python scripts/fetch_corpus.py
+      - name: Comparison tool for E3/E5, pinned, in its own venv
+        run: python scripts/setup_graphify.py
+      - name: E1, E2, E3, E5 recomputed from committed ground truth must match evals/results
+        run: codebrief eval --verify e1 e2 e3 e5
+      - name: E4 counts (parsed/reused per step) must match; timings are not compared
+        run: codebrief eval --verify e4
+      - name: TS structural report must match evals/results/ts-index.json
+        run: codebrief eval score ts && git diff --exit-code -- evals/results/ts-index.json
+
+  quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -c requirements.lock -e ".[dev]"
+      - name: Security
+        run: python -m bandit -q -c pyproject.toml -r src && python -m pip_audit -r requirements.lock --strict --progress-spinner off
+      - name: Mutation check (every injected bug must break a test)
+        run: python scripts/mutation_check.py
+      - name: A month of a five-person team; incremental index must equal a full index every time
+        run: python scripts/fetch_corpus.py && python scripts/simulate.py

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Find · {{ repo }}{% endblock %}
+{% block content %}
+<div class="head">
+  <div>
+    <p class="crumbs"><a href="/">Repositories</a><span>/</span><a href="/r/{{ repo }}">{{ repo }}</a><span>/</span><span>find</span></p>
+    <h1>{% if q %}Symbols matching <code>{{ q }}</code>{% else %}Find a symbol{% endif %}</h1>
+  </div>
+  <form class="bar" method="get" action="/r/{{ repo }}/search" role="search">
+    <label class="field">Name<input type="search" name="q" value="{{ q }}" required></label>
+    <button class="btn primary" type="submit">{{ m.icon('search') }}Find</button>
+  </form>
+</div>
+{% if hits %}
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Symbol</th><th>Signature</th><th>Defined at</th><th class="n">Callers</th></tr></thead>
+    <tbody>
+    {% for n in hits %}
+      <tr>
+        <td class="sym"><span class="kind">{{ n.kind }}</span> {{ m.sym(repo, n) }}{% if n.is_test %} <span class="chip test">test</span>{% endif %}</td>
+        <td class="t muted">{{ n.sig | scrub }}</td>
+        <td class="t muted">{{ n.path }}:{{ n.line }}</td>
+        <td class="n">{{ eng.inc.get(n.id, []) | length }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% elif q %}
+<div class="card">{{ m.empty('No symbol has that name. Try the bare function name, or Class.method.', 'search', '/r/' ~ repo, 'Back to the graph') }}</div>
+{% endif %}
+{% endblock %}

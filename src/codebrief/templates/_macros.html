@@ -1,0 +1,39 @@
+{# Shared pieces of the design system (docs/DESIGN.md). #}
+{% macro icon(name, cls='') -%}
+<svg class="i {{ cls }}" aria-hidden="true" focusable="false"><use href="/static/icons.svg#{{ name }}"></use></svg>
+{%- endmacro %}
+
+{# confidence of a path: a number and a bar; dashed colour when any edge on the path is a name match #}
+{% macro conf(c) -%}
+<span class="conf"><span>{{ '%.2f' % c }}</span><svg viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true"><rect class="bg" width="100" height="6" rx="3"/><rect class="fg{{ ' heur' if c < 1 }}" width="{{ '%.1f' % (100 * c) }}" height="6" rx="3"/></svg></span>
+{%- endmacro %}
+
+{% macro reason(r, c=1.0) -%}
+<span class="chip {{ 'res' if c >= 1 else 'heur' }}">{{ REASON_LABEL.get(r, r) or 'start' }}</span>
+{%- endmacro %}
+
+{% macro sym(repo, n, short=false) -%}
+<a class="t" href="/r/{{ repo }}/symbol/{{ n.id }}">{{ (n.qual or n.name) if short else n.id }}</a>
+{%- endmacro %}
+
+{% macro empty(text, ic='search', href='/', action='Back to repositories') -%}
+<div class="empty" data-state="empty">{{ icon(ic) }}<p>{{ text }}</p>{% if href %}<p class="more"><a class="btn" href="{{ href }}">{{ action }}</a></p>{% endif %}</div>
+{%- endmacro %}
+
+{# horizontal bars with a scale and a unit: rows = [(label, value, cls)], vmax = right end of the axis #}
+{% macro hchart(rows, vmax, unit='', label_w=150, width=620, title='') -%}
+{%- set bw = width - label_w - 70 -%}{%- set rh = 30 -%}{%- set h = 44 + rows | length * rh -%}
+<svg class="chart" viewBox="0 0 {{ width }} {{ h }}" role="img" aria-label="{{ title }}">
+  {%- for t in range(5) %}{% set x = label_w + bw * t / 4 %}
+  <line class="grid" x1="{{ '%.1f' % x }}" y1="4" x2="{{ '%.1f' % x }}" y2="{{ h - 34 }}"/>
+  <text x="{{ '%.1f' % x }}" y="{{ h - 20 }}" text-anchor="middle">{{ num(vmax * t / 4) }}</text>
+  {%- endfor %}
+  <text class="unit" x="{{ label_w + bw / 2 }}" y="{{ h - 3 }}" text-anchor="middle">{{ unit }}</text>
+  <line class="axis" x1="{{ label_w }}" y1="4" x2="{{ label_w }}" y2="{{ h - 34 }}"/>
+  {%- for label, value, cls in rows %}{% set y = 8 + loop.index0 * rh %}{% set w = (bw * value / vmax) if vmax else 0 %}
+  <text class="lbl" x="0" y="{{ y + 14 }}">{{ label }}</text>
+  <rect class="{{ cls }}" x="{{ label_w }}" y="{{ y }}" width="{{ '%.1f' % w }}" height="18" rx="3"/>
+  <text class="val" x="{{ '%.1f' % (label_w + w + 6) }}" y="{{ y + 14 }}">{{ num(value) }}</text>
+  {%- endfor %}
+</svg>
+{%- endmacro %}

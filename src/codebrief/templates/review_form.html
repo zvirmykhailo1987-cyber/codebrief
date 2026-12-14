@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Review a diff · {{ repo }}{% endblock %}
+{% block content %}
+<div class="head">
+  <div>
+    <p class="crumbs"><a href="/">Repositories</a><span>/</span><a href="/r/{{ repo }}">{{ repo }}</a><span>/</span><span>review</span></p>
+    <h1>Review a diff</h1>
+    <p class="lead">Paste <code>git diff</code> output (or upload a <code>.diff</code> file, up to 500 KB). The pipeline maps changed lines
+      to symbols, walks the graph to the tests they reach, and lists the changed code no test reaches. Rules only: no model is
+      asked here. You approve or reject each proposal; the decision goes to the audit log.</p>
+  </div>
+</div>
+{% if error %}<p class="note warn" role="alert">{{ m.icon('alert') }} {{ error }}</p>{% endif %}
+<form class="card stack" method="post" action="/r/{{ repo }}/review" enctype="multipart/form-data">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <label class="field">Unified diff<textarea name="diff" spellcheck="false" placeholder="diff --git a/src/app.py b/src/app.py&#10;--- a/src/app.py&#10;+++ b/src/app.py&#10;@@ -10 +10 @@&#10;-    return a&#10;+    return b">{{ diff }}</textarea></label>
+  <label class="field">or a diff file<input type="file" name="file" accept=".diff,.patch,text/plain"></label>
+  <p><button class="btn primary" type="submit">{{ m.icon('tasks') }}Review</button></p>
+  <p class="small muted">The graph describes the indexed working tree, so the new side of the diff should match it (index after you change the code).</p>
+</form>
+{% if recent %}
+<section>
+  <h2>Recent reviews</h2>
+  <ul class="list card">{% for rid, item in recent %}<li><a href="/r/{{ repo }}/review/{{ rid }}">{{ item.review.summary }}</a><span class="small muted">{{ item.at | ago }}</span></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,1952 @@
+{
+ "eval": "E2 mutation-impact oracle",
+ "ground_truth": "insert `raise RuntimeError` at the top of a sampled function, run the whole suite; newly failing tests = true impact",
+ "sample": "20 functions per corpus, seed 1205, among non-test functions that ran under the tests",
+ "corpora": [
+  {
+   "corpus": "more-itertools",
+   "tag": "v11.2.1",
+   "mutants": 20,
+   "mutants_scored": 18,
+   "mutants_no_test_failed": 0,
+   "mutants_timed_out": 2,
+   "tests_in_universe": 761,
+   "passing_test_ids_not_mapped_to_a_symbol": 0,
+   "policies": {
+    "codebrief": {
+     "recall_micro": {
+      "k": 112,
+      "n": 134,
+      "value": 0.8358,
+      "ci95": [
+       0.7639,
+       0.889
+      ]
+     },
+     "caught": {
+      "k": 17,
+      "n": 18,
+      "value": 0.9444,
+      "ci95": [
+       0.7424,
+       0.9901
+      ]
+     },
+     "precision_micro": {
+      "k": 112,
+      "n": 124,
+      "value": 0.9032,
+      "ci95": [
+       0.8384,
+       0.9438
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9909
+    },
+    "codebrief_min_conf_0.5": {
+     "recall_micro": {
+      "k": 110,
+      "n": 134,
+      "value": 0.8209,
+      "ci95": [
+       0.7473,
+       0.8766
+      ]
+     },
+     "caught": {
+      "k": 17,
+      "n": 18,
+      "value": 0.9444,
+      "ci95": [
+       0.7424,
+       0.9901
+      ]
+     },
+     "precision_micro": {
+      "k": 110,
+      "n": 122,
+      "value": 0.9016,
+      "ci95": [
+       0.8359,
+       0.9428
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9911
+    },
+    "module_test_file": {
+     "recall_micro": {
+      "k": 98,
+      "n": 134,
+      "value": 0.7313,
+      "ci95": [
+       0.6506,
+       0.7992
+      ]
+     },
+     "caught": {
+      "k": 17,
+      "n": 18,
+      "value": 0.9444,
+      "ci95": [
+       0.7424,
+       0.9901
+      ]
+     },
+     "precision_micro": {
+      "k": 98,
+      "n": 8733,
+      "value": 0.0112,
+      "ci95": [
+       0.0092,
+       0.0137
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.3625
+    },
+    "grep_name": {
+     "recall_micro": {
+      "k": 75,
+      "n": 134,
+      "value": 0.5597,
+      "ci95": [
+       0.4751,
+       0.6409
+      ]
+     },
+     "caught": {
+      "k": 15,
+      "n": 18,
+      "value": 0.8333,
+      "ci95": [
+       0.6078,
+       0.9416
+      ]
+     },
+     "precision_micro": {
+      "k": 75,
+      "n": 101,
+      "value": 0.7426,
+      "ci95": [
+       0.6495,
+       0.8178
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9926
+    },
+    "run_everything": {
+     "recall_micro": {
+      "k": 134,
+      "n": 134,
+      "value": 1.0,
+      "ci95": [
+       0.9721,
+       1.0
+      ]
+     },
+     "caught": {
+      "k": 18,
+      "n": 18,
+      "value": 1.0,
+      "ci95": [
+       0.8241,
+       1.0
+      ]
+     },
+     "precision_micro": {
+      "k": 134,
+      "n": 13698,
+      "value": 0.0098,
+      "ci95": [
+       0.0083,
+       0.0116
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.0
+    }
+   },
+   "per_mutant": [
+    {
+     "symbol": "more_itertools.more:all_unique",
+     "failing_tests": 5,
+     "codebrief": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 5
+     },
+     "grep_name": {
+      "predicted": 6,
+      "true_positive": 5
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 5
+     }
+    },
+    {
+     "symbol": "more_itertools.more:always_iterable",
+     "failing_tests": 6,
+     "codebrief": {
+      "predicted": 6,
+      "true_positive": 6
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 6,
+      "true_positive": 6
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 6
+     },
+     "grep_name": {
+      "predicted": 6,
+      "true_positive": 6
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 6
+     }
+    },
+    {
+     "symbol": "more_itertools.more:bucket.__iter__",
+     "failing_tests": 7,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 7
+     },
+     "grep_name": {
+      "predicted": 6,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 7
+     }
+    },
+    {
+     "symbol": "more_itertools.more:chunked_even",
+     "failing_tests": 8,
+     "codebrief": {
+      "predicted": 8,
+      "true_positive": 8
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 8,
+      "true_positive": 8
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 8
+     },
+     "grep_name": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 8
+     }
+    },
+    {
+     "symbol": "more_itertools.more:circular_shifts",
+     "failing_tests": 6,
+     "codebrief": {
+      "predicted": 6,
+      "true_positive": 6
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 6,
+      "true_positive": 6
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 6
+     },
+     "grep_name": {
+      "predicted": 6,
+      "true_positive": 6
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 6
+     }
+    },
+    {
+     "symbol": "more_itertools.more:classify_unique",
+     "failing_tests": 14,
+     "codebrief": {
+      "predicted": 14,
+      "true_positive": 14
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 14,
+      "true_positive": 14
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 14
+     },
+     "grep_name": {
+      "predicted": 14,
+      "true_positive": 14
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 14
+     }
+    },
+    {
+     "symbol": "more_itertools.more:divide",
+     "failing_tests": 3,
+     "codebrief": {
+      "predicted": 3,
+      "true_positive": 3
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 3,
+      "true_positive": 3
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 3
+     },
+     "grep_name": {
+      "predicted": 7,
+      "true_positive": 3
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 3
+     }
+    },
+    {
+     "symbol": "more_itertools.more:groupby_transform",
+     "failing_tests": 5,
+     "codebrief": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 5
+     },
+     "grep_name": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 5
+     }
+    },
+    {
+     "symbol": "more_itertools.more:intersperse",
+     "failing_tests": 6,
+     "codebrief": {
+      "predicted": 6,
+      "true_positive": 6
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 6,
+      "true_positive": 6
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 6
+     },
+     "grep_name": {
+      "predicted": 7,
+      "true_positive": 6
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 6
+     }
+    },
+    {
+     "symbol": "more_itertools.more:nth_permutation",
+     "failing_tests": 7,
+     "codebrief": {
+      "predicted": 7,
+      "true_positive": 7
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 7,
+      "true_positive": 7
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 7,
+      "true_positive": 7
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 7
+     }
+    },
+    {
+     "symbol": "more_itertools.more:seekable.__next__",
+     "failing_tests": 18,
+     "codebrief": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 3,
+      "true_positive": 3
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 18
+     },
+     "grep_name": {
+      "predicted": 3,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 18
+     }
+    },
+    {
+     "symbol": "more_itertools.more:split_at",
+     "failing_tests": 4,
+     "codebrief": {
+      "predicted": 4,
+      "true_positive": 4
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 4,
+      "true_positive": 4
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 4
+     },
+     "grep_name": {
+      "predicted": 4,
+      "true_positive": 4
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 4
+     }
+    },
+    {
+     "symbol": "more_itertools.more:unzip",
+     "failing_tests": 5,
+     "codebrief": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "module_test_file": {
+      "predicted": 616,
+      "true_positive": 5
+     },
+     "grep_name": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 5
+     }
+    },
+    {
+     "symbol": "more_itertools.recipes:_windowed_running_min",
+     "failing_tests": 5,
+     "codebrief": {
+      "predicted": 7,
+      "true_positive": 5
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 7,
+      "true_positive": 5
+     },
+     "module_test_file": {
+      "predicted": 145,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 5
+     }
+    },
+    {
+     "symbol": "more_itertools.recipes:consume",
+     "failing_tests": 20,
+     "codebrief": {
+      "predicted": 29,
+      "true_positive": 20
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 29,
+      "true_positive": 20
+     },
+     "module_test_file": {
+      "predicted": 145,
+      "true_positive": 4
+     },
+     "grep_name": {
+      "predicted": 14,
+      "true_positive": 6
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 20
+     }
+    },
+    {
+     "symbol": "more_itertools.recipes:powerset",
+     "failing_tests": 5,
+     "codebrief": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "module_test_file": {
+      "predicted": 145,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 4,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 5
+     }
+    },
+    {
+     "symbol": "more_itertools.recipes:random_combination_with_replacement",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "module_test_file": {
+      "predicted": 145,
+      "true_positive": 2
+     },
+     "grep_name": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 2
+     }
+    },
+    {
+     "symbol": "more_itertools.recipes:running_max",
+     "failing_tests": 8,
+     "codebrief": {
+      "predicted": 7,
+      "true_positive": 6
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 7,
+      "true_positive": 6
+     },
+     "module_test_file": {
+      "predicted": 145,
+      "true_positive": 3
+     },
+     "grep_name": {
+      "predicted": 3,
+      "true_positive": 3
+     },
+     "run_everything": {
+      "predicted": 761,
+      "true_positive": 8
+     }
+    }
+   ]
+  },
+  {
+   "corpus": "toolz",
+   "tag": "1.2.0",
+   "mutants": 20,
+   "mutants_scored": 17,
+   "mutants_no_test_failed": 3,
+   "mutants_timed_out": 0,
+   "tests_in_universe": 156,
+   "passing_test_ids_not_mapped_to_a_symbol": 0,
+   "policies": {
+    "codebrief": {
+     "recall_micro": {
+      "k": 50,
+      "n": 70,
+      "value": 0.7143,
+      "ci95": [
+       0.5995,
+       0.8068
+      ]
+     },
+     "caught": {
+      "k": 13,
+      "n": 17,
+      "value": 0.7647,
+      "ci95": [
+       0.5274,
+       0.9045
+      ]
+     },
+     "precision_micro": {
+      "k": 50,
+      "n": 76,
+      "value": 0.6579,
+      "ci95": [
+       0.546,
+       0.7546
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9713
+    },
+    "codebrief_min_conf_0.5": {
+     "recall_micro": {
+      "k": 49,
+      "n": 70,
+      "value": 0.7,
+      "ci95": [
+       0.5846,
+       0.7946
+      ]
+     },
+     "caught": {
+      "k": 12,
+      "n": 17,
+      "value": 0.7059,
+      "ci95": [
+       0.4687,
+       0.8672
+      ]
+     },
+     "precision_micro": {
+      "k": 49,
+      "n": 64,
+      "value": 0.7656,
+      "ci95": [
+       0.6487,
+       0.8525
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9759
+    },
+    "module_test_file": {
+     "recall_micro": {
+      "k": 47,
+      "n": 70,
+      "value": 0.6714,
+      "ci95": [
+       0.555,
+       0.77
+      ]
+     },
+     "caught": {
+      "k": 15,
+      "n": 17,
+      "value": 0.8824,
+      "ci95": [
+       0.6566,
+       0.9671
+      ]
+     },
+     "precision_micro": {
+      "k": 47,
+      "n": 639,
+      "value": 0.0736,
+      "ci95": [
+       0.0558,
+       0.0964
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.759
+    },
+    "grep_name": {
+     "recall_micro": {
+      "k": 27,
+      "n": 70,
+      "value": 0.3857,
+      "ci95": [
+       0.2805,
+       0.5028
+      ]
+     },
+     "caught": {
+      "k": 11,
+      "n": 17,
+      "value": 0.6471,
+      "ci95": [
+       0.413,
+       0.8269
+      ]
+     },
+     "precision_micro": {
+      "k": 27,
+      "n": 43,
+      "value": 0.6279,
+      "ci95": [
+       0.4786,
+       0.7562
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9838
+    },
+    "run_everything": {
+     "recall_micro": {
+      "k": 70,
+      "n": 70,
+      "value": 1.0,
+      "ci95": [
+       0.948,
+       1.0
+      ]
+     },
+     "caught": {
+      "k": 17,
+      "n": 17,
+      "value": 1.0,
+      "ci95": [
+       0.8157,
+       1.0
+      ]
+     },
+     "precision_micro": {
+      "k": 70,
+      "n": 2652,
+      "value": 0.0264,
+      "ci95": [
+       0.0209,
+       0.0332
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.0
+    }
+   },
+   "per_mutant": [
+    {
+     "symbol": "toolz._signatures:check_arity",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 11,
+      "true_positive": 2
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 11,
+      "true_positive": 2
+     },
+     "module_test_file": {
+      "predicted": 3,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 2
+     }
+    },
+    {
+     "symbol": "toolz._signatures:check_valid",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 13,
+      "true_positive": 1
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 1,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 3,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 8,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 2
+     }
+    },
+    {
+     "symbol": "toolz.dicttoolz:itemmap",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "module_test_file": {
+      "predicted": 21,
+      "true_positive": 2
+     },
+     "grep_name": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 2
+     }
+    },
+    {
+     "symbol": "toolz.dicttoolz:update_in",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "module_test_file": {
+      "predicted": 21,
+      "true_positive": 2
+     },
+     "grep_name": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 2
+     }
+    },
+    {
+     "symbol": "toolz.functoolz:Compose.__eq__",
+     "failing_tests": 1,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 39,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 1,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 1
+     }
+    },
+    {
+     "symbol": "toolz.functoolz:Compose.__getstate__",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 39,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 2
+     }
+    },
+    {
+     "symbol": "toolz.functoolz:Compose._combined_annotations",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 39,
+      "true_positive": 2
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 2
+     }
+    },
+    {
+     "symbol": "toolz.functoolz:has_varargs",
+     "failing_tests": 32,
+     "codebrief": {
+      "predicted": 25,
+      "true_positive": 20
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 25,
+      "true_positive": 20
+     },
+     "module_test_file": {
+      "predicted": 39,
+      "true_positive": 15
+     },
+     "grep_name": {
+      "predicted": 4,
+      "true_positive": 4
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 32
+     }
+    },
+    {
+     "symbol": "toolz.functoolz:juxt.__setstate__",
+     "failing_tests": 1,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 39,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 1
+     }
+    },
+    {
+     "symbol": "toolz.functoolz:thread_last",
+     "failing_tests": 1,
+     "codebrief": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "module_test_file": {
+      "predicted": 39,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 1
+     }
+    },
+    {
+     "symbol": "toolz.itertoolz:_merge_sorted_binary_key",
+     "failing_tests": 1,
+     "codebrief": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "module_test_file": {
+      "predicted": 51,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 1
+     }
+    },
+    {
+     "symbol": "toolz.itertoolz:concat",
+     "failing_tests": 5,
+     "codebrief": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "module_test_file": {
+      "predicted": 51,
+      "true_positive": 5
+     },
+     "grep_name": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 5
+     }
+    },
+    {
+     "symbol": "toolz.itertoolz:interleave",
+     "failing_tests": 1,
+     "codebrief": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "module_test_file": {
+      "predicted": 51,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 1
+     }
+    },
+    {
+     "symbol": "toolz.itertoolz:isdistinct",
+     "failing_tests": 1,
+     "codebrief": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "module_test_file": {
+      "predicted": 51,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 1
+     }
+    },
+    {
+     "symbol": "toolz.itertoolz:join",
+     "failing_tests": 7,
+     "codebrief": {
+      "predicted": 7,
+      "true_positive": 7
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 7,
+      "true_positive": 7
+     },
+     "module_test_file": {
+      "predicted": 51,
+      "true_positive": 7
+     },
+     "grep_name": {
+      "predicted": 14,
+      "true_positive": 7
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 7
+     }
+    },
+    {
+     "symbol": "toolz.itertoolz:take",
+     "failing_tests": 6,
+     "codebrief": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 5,
+      "true_positive": 5
+     },
+     "module_test_file": {
+      "predicted": 51,
+      "true_positive": 5
+     },
+     "grep_name": {
+      "predicted": 6,
+      "true_positive": 5
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 6
+     }
+    },
+    {
+     "symbol": "toolz.itertoolz:topk",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "module_test_file": {
+      "predicted": 51,
+      "true_positive": 2
+     },
+     "grep_name": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "run_everything": {
+      "predicted": 156,
+      "true_positive": 2
+     }
+    }
+   ]
+  },
+  {
+   "corpus": "click",
+   "tag": "8.5.1",
+   "mutants": 20,
+   "mutants_scored": 19,
+   "mutants_no_test_failed": 1,
+   "mutants_timed_out": 0,
+   "tests_in_universe": 537,
+   "passing_test_ids_not_mapped_to_a_symbol": 0,
+   "policies": {
+    "codebrief": {
+     "recall_micro": {
+      "k": 90,
+      "n": 883,
+      "value": 0.1019,
+      "ci95": [
+       0.0837,
+       0.1236
+      ]
+     },
+     "caught": {
+      "k": 9,
+      "n": 19,
+      "value": 0.4737,
+      "ci95": [
+       0.2733,
+       0.6829
+      ]
+     },
+     "precision_micro": {
+      "k": 90,
+      "n": 528,
+      "value": 0.1705,
+      "ci95": [
+       0.1408,
+       0.2049
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9483
+    },
+    "codebrief_min_conf_0.5": {
+     "recall_micro": {
+      "k": 82,
+      "n": 883,
+      "value": 0.0929,
+      "ci95": [
+       0.0754,
+       0.1138
+      ]
+     },
+     "caught": {
+      "k": 9,
+      "n": 19,
+      "value": 0.4737,
+      "ci95": [
+       0.2733,
+       0.6829
+      ]
+     },
+     "precision_micro": {
+      "k": 82,
+      "n": 315,
+      "value": 0.2603,
+      "ci95": [
+       0.215,
+       0.3115
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9691
+    },
+    "module_test_file": {
+     "recall_micro": {
+      "k": 66,
+      "n": 883,
+      "value": 0.0747,
+      "ci95": [
+       0.0592,
+       0.094
+      ]
+     },
+     "caught": {
+      "k": 7,
+      "n": 19,
+      "value": 0.3684,
+      "ci95": [
+       0.1915,
+       0.5896
+      ]
+     },
+     "precision_micro": {
+      "k": 66,
+      "n": 227,
+      "value": 0.2907,
+      "ci95": [
+       0.2355,
+       0.3529
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9778
+    },
+    "grep_name": {
+     "recall_micro": {
+      "k": 31,
+      "n": 883,
+      "value": 0.0351,
+      "ci95": [
+       0.0248,
+       0.0494
+      ]
+     },
+     "caught": {
+      "k": 10,
+      "n": 19,
+      "value": 0.5263,
+      "ci95": [
+       0.3171,
+       0.7267
+      ]
+     },
+     "precision_micro": {
+      "k": 31,
+      "n": 263,
+      "value": 0.1179,
+      "ci95": [
+       0.0843,
+       0.1625
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.9742
+    },
+    "run_everything": {
+     "recall_micro": {
+      "k": 883,
+      "n": 883,
+      "value": 1.0,
+      "ci95": [
+       0.9957,
+       1.0
+      ]
+     },
+     "caught": {
+      "k": 19,
+      "n": 19,
+      "value": 1.0,
+      "ci95": [
+       0.8318,
+       1.0
+      ]
+     },
+     "precision_micro": {
+      "k": 883,
+      "n": 10203,
+      "value": 0.0865,
+      "ci95": [
+       0.0812,
+       0.0922
+      ]
+     },
+     "mean_share_of_suite_skipped": 0.0
+    }
+   },
+   "per_mutant": [
+    {
+     "symbol": "click._compat:_is_compatible_text_stream",
+     "failing_tests": 284,
+     "codebrief": {
+      "predicted": 10,
+      "true_positive": 2
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 10,
+      "true_positive": 2
+     },
+     "module_test_file": {
+      "predicted": 12,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 284
+     }
+    },
+    {
+     "symbol": "click._termui_impl:ProgressBar.__enter__",
+     "failing_tests": 15,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 2,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 15
+     }
+    },
+    {
+     "symbol": "click._termui_impl:_translate_ch_to_exc",
+     "failing_tests": 3,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 3
+     }
+    },
+    {
+     "symbol": "click.core:Parameter.value_is_missing",
+     "failing_tests": 52,
+     "codebrief": {
+      "predicted": 77,
+      "true_positive": 6
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 52
+     }
+    },
+    {
+     "symbol": "click.decorators:pass_meta_key",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 2,
+      "true_positive": 2
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 2
+     }
+    },
+    {
+     "symbol": "click.exceptions:BadOptionUsage.__init__",
+     "failing_tests": 14,
+     "codebrief": {
+      "predicted": 89,
+      "true_positive": 10
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 76,
+      "true_positive": 10
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 16,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 14
+     }
+    },
+    {
+     "symbol": "click.exceptions:_join_param_hints",
+     "failing_tests": 38,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 38
+     }
+    },
+    {
+     "symbol": "click.formatting:HelpFormatter.indent",
+     "failing_tests": 76,
+     "codebrief": {
+      "predicted": 89,
+      "true_positive": 5
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 73,
+      "true_positive": 1
+     },
+     "module_test_file": {
+      "predicted": 23,
+      "true_positive": 10
+     },
+     "grep_name": {
+      "predicted": 4,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 76
+     }
+    },
+    {
+     "symbol": "click.formatting:HelpFormatter.write_text",
+     "failing_tests": 12,
+     "codebrief": {
+      "predicted": 92,
+      "true_positive": 1
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 76,
+      "true_positive": 1
+     },
+     "module_test_file": {
+      "predicted": 23,
+      "true_positive": 6
+     },
+     "grep_name": {
+      "predicted": 3,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 12
+     }
+    },
+    {
+     "symbol": "click.shell_completion:BashComplete.source",
+     "failing_tests": 1,
+     "codebrief": {
+      "predicted": 47,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 38,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 25,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 1
+     }
+    },
+    {
+     "symbol": "click.shell_completion:_is_incomplete_argument",
+     "failing_tests": 18,
+     "codebrief": {
+      "predicted": 73,
+      "true_positive": 15
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 27,
+      "true_positive": 15
+     },
+     "module_test_file": {
+      "predicted": 38,
+      "true_positive": 18
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 18
+     }
+    },
+    {
+     "symbol": "click.testing:BytesIOCopy.__init__",
+     "failing_tests": 325,
+     "codebrief": {
+      "predicted": 48,
+      "true_positive": 48
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 48,
+      "true_positive": 48
+     },
+     "module_test_file": {
+      "predicted": 31,
+      "true_positive": 26
+     },
+     "grep_name": {
+      "predicted": 16,
+      "true_positive": 10
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 325
+     }
+    },
+    {
+     "symbol": "click.testing:EchoingStdin.__getattr__",
+     "failing_tests": 4,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 31,
+      "true_positive": 4
+     },
+     "grep_name": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 4
+     }
+    },
+    {
+     "symbol": "click.testing:_NamedTextIOWrapper.name",
+     "failing_tests": 2,
+     "codebrief": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 1,
+      "true_positive": 1
+     },
+     "module_test_file": {
+      "predicted": 31,
+      "true_positive": 1
+     },
+     "grep_name": {
+      "predicted": 107,
+      "true_positive": 2
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 2
+     }
+    },
+    {
+     "symbol": "click.types:Choice.convert",
+     "failing_tests": 10,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 24,
+      "true_positive": 0
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 10
+     }
+    },
+    {
+     "symbol": "click.types:File.convert",
+     "failing_tests": 9,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 24,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 9
+     }
+    },
+    {
+     "symbol": "click.types:ParamType.to_info_dict",
+     "failing_tests": 8,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 8,
+      "true_positive": 8
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 8
+     }
+    },
+    {
+     "symbol": "click.types:_NumberRangeBase.convert",
+     "failing_tests": 9,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 24,
+      "true_positive": 4
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 9
+     }
+    },
+    {
+     "symbol": "click.types:_NumberRangeBase.to_info_dict",
+     "failing_tests": 1,
+     "codebrief": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "codebrief_min_conf_0.5": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "module_test_file": {
+      "predicted": 0,
+      "true_positive": 0
+     },
+     "grep_name": {
+      "predicted": 8,
+      "true_positive": 1
+     },
+     "run_everything": {
+      "predicted": 537,
+      "true_positive": 1
+     }
+    }
+   ]
+  }
+ ],
+ "pooled": {
+  "codebrief": {
+   "recall_micro": {
+    "k": 252,
+    "n": 1087,
+    "value": 0.2318,
+    "ci95": [
+     0.2077,
+     0.2578
+    ]
+   },
+   "caught": {
+    "k": 39,
+    "n": 54,
+    "value": 0.7222,
+    "ci95": [
+     0.5911,
+     0.8238
+    ]
+   },
+   "precision_micro": {
+    "k": 252,
+    "n": 728,
+    "value": 0.3462,
+    "ci95": [
+     0.3125,
+     0.3814
+    ]
+   },
+   "mean_share_of_suite_skipped_avg_over_corpora": 0.9702
+  },
+  "codebrief_min_conf_0.5": {
+   "recall_micro": {
+    "k": 241,
+    "n": 1087,
+    "value": 0.2217,
+    "ci95": [
+     0.198,
+     0.2474
+    ]
+   },
+   "caught": {
+    "k": 38,
+    "n": 54,
+    "value": 0.7037,
+    "ci95": [
+     0.5717,
+     0.8086
+    ]
+   },
+   "precision_micro": {
+    "k": 241,
+    "n": 501,
+    "value": 0.481,
+    "ci95": [
+     0.4376,
+     0.5248
+    ]
+   },
+   "mean_share_of_suite_skipped_avg_over_corpora": 0.9787
+  },
+  "module_test_file": {
+   "recall_micro": {
+    "k": 211,
+    "n": 1087,
+    "value": 0.1941,
+    "ci95": [
+     0.1717,
+     0.2187
+    ]
+   },
+   "caught": {
+    "k": 39,
+    "n": 54,
+    "value": 0.7222,
+    "ci95": [
+     0.5911,
+     0.8238
+    ]
+   },
+   "precision_micro": {
+    "k": 211,
+    "n": 9599,
+    "value": 0.022,
+    "ci95": [
+     0.0192,
+     0.0251
+    ]
+   },
+   "mean_share_of_suite_skipped_avg_over_corpora": 0.6998
+  },
+  "grep_name": {
+   "recall_micro": {
+    "k": 133,
+    "n": 1087,
+    "value": 0.1224,
+    "ci95": [
+     0.1042,
+     0.1432
+    ]
+   },
+   "caught": {
+    "k": 36,
+    "n": 54,
+    "value": 0.6667,
+    "ci95": [
+     0.5336,
+     0.7776
+    ]
+   },
+   "precision_micro": {
+    "k": 133,
+    "n": 407,
+    "value": 0.3268,
+    "ci95": [
+     0.283,
+     0.3738
+    ]
+   },
+   "mean_share_of_suite_skipped_avg_over_corpora": 0.9835
+  },
+  "run_everything": {
+   "recall_micro": {
+    "k": 1087,
+    "n": 1087,
+    "value": 1.0,
+    "ci95": [
+     0.9965,
+     1.0
+    ]
+   },
+   "caught": {
+    "k": 54,
+    "n": 54,
+    "value": 1.0,
+    "ci95": [
+     0.9336,
+     1.0
+    ]
+   },
+   "precision_micro": {
+    "k": 1087,
+    "n": 26553,
+    "value": 0.0409,
+    "ci95": [
+     0.0386,
+     0.0434
+    ]
+   },
+   "mean_share_of_suite_skipped_avg_over_corpora": 0.0
+  }
+ },
+ "notes": [
+  "Doctest and other test ids that are not a Python test function are left out (count per corpus).",
+  "A mutant that breaks no test cannot be scored for recall; it is counted, not hidden.",
+  "codebrief_min_conf_0.5 is a fixed second operating point, not a tuned one."
+ ]
+}

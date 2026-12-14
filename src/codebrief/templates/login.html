@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Sign in{% endblock %}
+{% block content %}
+<div class="card" data-state="{{ 'error' if error else 'ready' }}">
+  <div class="empty">{{ m.icon('lock') }}
+    <h1>This console needs its access token</h1>
+    <p class="more">It was started with <code>CODEBRIEF_TOKEN</code>. Paste that token once; the browser keeps a session cookie.
+      API clients send <code>Authorization: Bearer &lt;token&gt;</code> instead.</p>
+    {% if error %}<p class="note warn" role="alert">{{ m.icon('alert') }} {{ error }}</p>{% endif %}
+    <form class="stack" method="post" action="/login">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <input type="hidden" name="next" value="{{ next }}">
+      <label class="field">Access token<input type="password" name="token" autocomplete="current-password" required autofocus></label>
+      <p><button class="btn primary" type="submit">Sign in</button></p>
+    </form>
+  </div>
+</div>
+{% endblock %}

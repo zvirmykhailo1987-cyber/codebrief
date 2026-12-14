@@ -1,0 +1,59 @@
+{
+ "eval": "E5 MCP tool-list footprint (tokens added to every turn)",
+ "tokenizer": "bpe-approx-v1: letters/6, digits/3, 1 per symbol, 1 per newline-or-multi-space run",
+ "codebrief": {
+  "tools": 4,
+  "names": [
+   "symbol",
+   "neighbors",
+   "impact",
+   "context"
+  ],
+  "tokens": 575,
+  "chars": 1291,
+  "per_tool": {
+   "symbol": 122,
+   "neighbors": 167,
+   "impact": 124,
+   "context": 157
+  },
+  "server_instructions_tokens": 79
+ },
+ "target_tokens": 600,
+ "graphify": {
+  "tools": 13,
+  "names": [
+   "query_graph",
+   "affected",
+   "get_node",
+   "get_section",
+   "get_neighbors",
+   "get_community",
+   "god_nodes",
+   "graph_stats",
+   "shortest_path",
+   "import_cycles",
+   "list_prs",
+   "get_pr_impact",
+   "triage_prs"
+  ],
+  "tokens": 3200,
+  "chars": 8800,
+  "per_tool": {
+   "query_graph": 517,
+   "affected": 270,
+   "get_node": 178,
+   "get_section": 282,
+   "get_neighbors": 232,
+   "get_community": 204,
+   "god_nodes": 205,
+   "graph_stats": 124,
+   "shortest_path": 308,
+   "import_cycles": 200,
+   "list_prs": 228,
+   "get_pr_impact": 239,
+   "triage_prs": 238
+  },
+  "version": "graphifyy 0.9.126"
+ }
+}

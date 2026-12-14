@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block title %}Review · {{ repo }}{% endblock %}
+{% block content %}
+<div class="head">
+  <div>
+    <p class="crumbs"><a href="/">Repositories</a><span>/</span><a href="/r/{{ repo }}">{{ repo }}</a><span>/</span><a href="/r/{{ repo }}/review">review</a><span>/</span><span>{{ rid }}</span></p>
+    <p class="eyebrow">Rules only</p>
+    <h1>Risk <span class="chip {{ r.risk }}">{{ r.risk }}</span></h1>
+    <p class="lead">{{ r.summary }}</p>
+  </div>
+</div>
+
+<section class="flush">
+  <h2>Proposals</h2>
+  <p class="sub">codebrief proposes; you decide. Each decision is appended to the hash-chained audit log with your note.</p>
+  {% if r.proposals %}
+  <div class="card">
+    {% for p in r.proposals %}
+    <div class="proposal" id="p-{{ p.id }}">
+      <div>
+        <h3>{{ p.title }}</h3>
+        <p class="small muted">{{ p.detail }}</p>
+        {% for c in p.cites %}<span class="t small">{{ c }}</span>{% endfor %}
+      </div>
+      {% set d = decisions.get(p.id) %}
+      {% if d %}
+      <div class="decided"><span class="chip {{ 'low' if d.decision == 'approve' else 'high' }}">{{ m.icon('check' if d.decision == 'approve' else 'x') }}{{ 'approved' if d.decision == 'approve' else 'rejected' }}</span>
+        {% if d.note %}<p class="small muted">{{ d.note }}</p>{% endif %}<p class="hash">{{ d.hash[:16] }}</p></div>
+      {% else %}
+      <form method="post" action="/r/{{ repo }}/review/{{ rid }}/decide">
+        <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="proposal" value="{{ p.id }}">
+        <label class="sr" for="note-{{ loop.index }}">Note</label><input type="text" id="note-{{ loop.index }}" name="note" maxlength="500" placeholder="note (optional)">
+        <button class="btn ok" name="decision" value="approve" type="submit">{{ m.icon('check') }}Approve</button>
+        <button class="btn no" name="decision" value="reject" type="submit">{{ m.icon('x') }}Reject</button>
+      </form>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}<div class="card">{{ m.empty('Nothing to propose: no indexed symbol changed.', 'check', '', '') }}</div>{% endif %}
+</section>
+
+<section>
+  <h2>Changed symbols</h2>
+  {% if r.impacts %}
+  <div class="table-wrap"><table>
+    <thead><tr><th>Symbol</th><th class="n">Dependents</th><th>Tests reaching it</th><th>Best path</th></tr></thead>
+    <tbody>{% for si in r.impacts %}<tr>
+      <td class="sym"><a class="t" href="/r/{{ repo }}/symbol/{{ si.id }}">{{ si.id }}</a><div class="small faint t">{{ si.at }}</div></td>
+      <td class="n">{{ si.dependents | num }}</td>
+      <td>{% if si.tests %}<span class="small">{% for t, c in si.tests[:4] %}<span class="t">{{ t.split(':')[-1] }}</span>{{ ', ' if not loop.last }}{% endfor %}{% if si.tests | length > 4 %} +{{ si.tests | length - 4 }}{% endif %}</span>
+          {% elif si.id in r.gaps %}<span class="chip gap">{{ m.icon('alert') }}test gap</span>{% else %}<span class="faint">—</span>{% endif %}</td>
+      <td>{% if si.tests %}{{ m.conf(si.best_conf) }}{% endif %}{% if si.id in r.unsure %} <span class="chip heur">unsure</span>{% endif %}</td>
+    </tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<div class="card">{{ m.empty('No changed line falls inside an indexed function or class.', 'doc', '', '') }}</div>{% endif %}
+  {% if r.plan.untracked_files %}<p class="note section-gap">Not in the index (new, deleted or skipped): {% for f in r.plan.untracked_files %}<span class="t">{{ f }}</span>{{ ', ' if not loop.last }}{% endfor %}. Re-index to include them.</p>{% endif %}
+</section>
+
+{% if r.tests_to_run %}
+<section>
+  <h2>Run these tests first</h2>
+  <pre class="pack">{% for t in r.tests_to_run %}{{ t }}
+{% endfor %}</pre>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "codebrief": {
+      "command": "codebrief",
+      "args": ["mcp"],
+      "env": { "CODEBRIEF_FRESH_TTL": "20" }
+    }
+  }
+}

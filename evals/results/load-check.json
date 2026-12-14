@@ -1,0 +1,43 @@
+{
+ "check": "scripts/load_check.py",
+ "machine": "Windows AMD64, Python 3.12.10",
+ "repo": {
+  "files": 91,
+  "symbols": 2046,
+  "edges": 6200,
+  "full_index_s": 2.19
+ },
+ "clients": 8,
+ "seconds": 20.0,
+ "requests": 298,
+ "errors": 0,
+ "reindexes_while_serving": 6,
+ "reindex_s_median": 1.66,
+ "latency_ms": {
+  "symbols": {
+   "n": 70,
+   "p50": 134.2,
+   "p95": 954.9,
+   "max": 1758.7
+  },
+  "neighbors": {
+   "n": 81,
+   "p50": 119.9,
+   "p95": 744.9,
+   "max": 1464.0
+  },
+  "impact": {
+   "n": 72,
+   "p50": 107.1,
+   "p95": 443.9,
+   "max": 1145.8
+  },
+  "pack": {
+   "n": 75,
+   "p50": 1110.2,
+   "p95": 3944.7,
+   "max": 5494.5
+  }
+ },
+ "failures": []
+}

@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Repositories{% endblock %}
+{% block content %}
+<div class="head">
+  <div>
+    <p class="eyebrow">Code graph</p>
+    <h1>{% if demo %}Your demo workspace{% else %}Indexed repositories{% endif %}</h1>
+    <p class="lead">Who calls what, which tests a change reaches, and the code that answers a question under a token budget.
+      Every edge says how it was found: <strong>solid</strong> when resolved from imports, <code>self</code>, types or constructors,
+      <strong>dashed</strong> when it is only a name match.</p>
+  </div>
+</div>
+
+{% if upload_error %}<p class="note warn" role="alert">{{ m.icon('alert') }} {{ upload_error }}</p>{% endif %}
+
+{% if repos %}
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Repository</th><th class="n">Files</th><th class="n">Symbols</th><th class="n">Edges</th><th class="n">Parse errors</th><th>Indexed</th></tr></thead>
+    <tbody>
+    {% for r in repos %}
+      <tr>
+        <td class="sym"><a href="/r/{{ r.name }}"><strong>{{ r.name }}</strong></a><div class="small faint t">{{ r.snapshot[:12] }}{% if r.head %} · HEAD {{ r.head[:10] }}{% endif %}</div></td>
+        <td class="n">{{ r.stats.files | num }}</td>
+        <td class="n">{{ r.stats.nodes | num }}</td>
+        <td class="n">{{ r.stats.edges | num }}</td>
+        <td class="n">{{ r.stats.parse_errors | default(0) | num }}</td>
+        <td class="nowrap muted">{{ r.indexed_at | ago }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<div class="card">{{ m.empty("Nothing indexed yet. Run `codebrief index PATH` in a terminal, then reload this page.", 'db', '', '') }}</div>
+{% endif %}
+
+{% if demo %}
+<section>
+  <h2>Try your own code</h2>
+  <p class="sub">Upload a zip of a Python or TypeScript project (up to 2 MB, 3 000 files). Only source files are extracted; links,
+    paths that leave the folder and archives that expand too much are refused. It stays in your session and is deleted with it.</p>
+  <form class="bar" method="post" action="/upload" enctype="multipart/form-data">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <label class="field">Zip archive<input type="file" name="file" accept=".zip,application/zip" required></label>
+    <button class="btn primary" type="submit">{{ m.icon('scan') }}Upload and index</button>
+  </form>
+</section>
+{% endif %}
+
+<section>
+  <h2>Use it from Claude Code</h2>
+  <div class="grid g2">
+    <div class="card"><h3>MCP server</h3><p class="muted small">Four read-only tools (<code>symbol</code>, <code>neighbors</code>, <code>impact</code>, <code>context</code>), re-indexed when files change.</p><pre class="pack">codebrief mcp</pre></div>
+    <div class="card"><h3>Plugin</h3><p class="muted small">Skills impact-check, architecture-brief, safe-refactor; review subagents; a session-start re-index and a non-blocking hint before Grep, Glob and Read.</p><pre class="pack">/plugin marketplace add ./codebrief
+/plugin install codebrief</pre></div>
+  </div>
+  <p class="small muted">Audit log: {% if ok_audit[0] %}{{ m.icon('check') }} chain intact, {{ ok_audit[1] }} entries{% else %}{{ m.icon('alert') }} chain broken{% endif %} · <a href="/audit">open</a></p>
+</section>
+{% endblock %}

@@ -1,0 +1,11 @@
+{
+  "name": "codebrief",
+  "owner": { "name": "Mykhailo Zvir" },
+  "plugins": [
+    {
+      "name": "codebrief",
+      "source": "./plugin",
+      "description": "Code graph for Claude Code: impact analysis, minimal test lists, cited context packs. Local, read-only."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.egg-info/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.codebrief/
+build/
+dist/
+node_modules/
+# fetched evaluation corpora (pinned by sha256 in evals/corpus/corpora.json; re-fetch with scripts/fetch_corpus.py)
+evals/.cache/
+*.db
+*.db-wal
+*.db-shm
+
+# local Claude Code launch config (dev convenience, machine paths)
+.claude/

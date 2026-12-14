@@ -1,0 +1,143 @@
+{
+ "eval": "E4 incremental re-indexing (click, real branch switch between two pinned versions)",
+ "machine": {
+  "python": "3.12.10",
+  "os": "Windows",
+  "cpus": 16
+ },
+ "repeats": 3,
+ "steps": [
+  {
+   "step": "full build (empty cache)",
+   "files": 91,
+   "parsed": 87,
+   "reused": 0,
+   "ms_total": 513.3,
+   "ms": {
+    "scan": 41.5,
+    "cache_lookup": 0.3,
+    "parse": 304.9,
+    "cache_write": 23.7,
+    "link": 94.6,
+    "save": 43.1,
+    "total": 508.1
+   },
+   "ms_all_runs": [
+    513.3,
+    1306.2,
+    1409.0
+   ]
+  },
+  {
+   "step": "re-index, nothing changed",
+   "files": 91,
+   "parsed": 0,
+   "reused": 91,
+   "ms_total": 34.9,
+   "ms": {
+    "scan": 34.6,
+    "total": 34.8
+   },
+   "ms_all_runs": [
+    34.9,
+    85.7,
+    83.9
+   ]
+  },
+  {
+   "step": "re-index after editing one file",
+   "files": 91,
+   "parsed": 1,
+   "reused": 90,
+   "ms_total": 235.3,
+   "ms": {
+    "scan": 32.3,
+    "cache_lookup": 19.1,
+    "parse": 7.4,
+    "cache_write": 0.5,
+    "link": 89.1,
+    "save": 81.1,
+    "total": 229.4
+   },
+   "ms_all_runs": [
+    235.3,
+    566.1,
+    632.6
+   ]
+  },
+  {
+   "step": "branch switch 8.5.1 -> 8.4.2",
+   "files": 63,
+   "parsed": 27,
+   "reused": 36,
+   "ms_total": 431.3,
+   "ms": {
+    "scan": 24.9,
+    "cache_lookup": 2.9,
+    "parse": 253.0,
+    "cache_write": 19.4,
+    "link": 79.6,
+    "save": 46.5,
+    "total": 426.3
+   },
+   "ms_all_runs": [
+    431.3,
+    1350.2,
+    1162.7
+   ]
+  },
+  {
+   "step": "branch switch back 8.4.2 -> 8.5.1",
+   "files": 91,
+   "parsed": 0,
+   "reused": 91,
+   "ms_total": 254.5,
+   "ms": {
+    "scan": 34.0,
+    "cache_lookup": 26.5,
+    "parse": 0.0,
+    "cache_write": 0.0,
+    "link": 115.5,
+    "save": 71.4,
+    "total": 247.6
+   },
+   "ms_all_runs": [
+    254.5,
+    559.0,
+    535.8
+   ]
+  },
+  {
+   "step": "full build of 8.4.2 (empty cache), for comparison",
+   "files": 63,
+   "parsed": 62,
+   "reused": 0,
+   "ms_total": 451.5,
+   "ms": {
+    "scan": 26.1,
+    "cache_lookup": 0.4,
+    "parse": 273.0,
+    "cache_write": 24.6,
+    "link": 86.6,
+    "save": 35.5,
+    "total": 446.1
+   },
+   "ms_all_runs": [
+    451.5,
+    1239.4,
+    978.1
+   ]
+  }
+ ],
+ "speedup_vs_full": {
+  "re-index, nothing changed": 14.71,
+  "re-index after editing one file": 2.18,
+  "branch switch 8.5.1 -> 8.4.2": 1.19,
+  "branch switch back 8.4.2 -> 8.5.1": 2.02
+ },
+ "peak_python_heap_mb_full_build": 17.5,
+ "notes": [
+  "Linking is global (every file's facts are read from memory); parsing is what the blob cache saves.",
+  "Times are wall clock on the machine above, best of the repeats; --verify checks counts only."
+ ]
+}

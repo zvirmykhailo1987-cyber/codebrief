@@ -1,0 +1,69 @@
+{
+  "_note": "Real projects the evals run on. Each is pinned by tag and by the sha256 of the source tarball GitHub served on 2026-12-05 (recorded on first fetch, verified on every later one). Fetched by scripts/fetch_corpus.py into evals/.cache (git-ignored). Never vendored.",
+  "python": [
+    {
+      "name": "more-itertools",
+      "url": "https://codeload.github.com/more-itertools/more-itertools/tar.gz/refs/tags/v11.2.1",
+      "tag": "v11.2.1",
+      "sha256": "fba19865fefdcd593b9d06260e8c15293fc5287720dfbe1b6245c7f38e8e2028",
+      "licence": "MIT",
+      "link": "https://github.com/more-itertools/more-itertools",
+      "pythonpath": [
+        "."
+      ],
+      "tests": [
+        "tests"
+      ]
+    },
+    {
+      "name": "toolz",
+      "url": "https://codeload.github.com/pytoolz/toolz/tar.gz/refs/tags/1.2.0",
+      "tag": "1.2.0",
+      "sha256": "4b82ea3f682d1d17c568a3425af6fefb23a6c8e1b7a98f8682e9e9895af61941",
+      "licence": "BSD-3-Clause",
+      "link": "https://github.com/pytoolz/toolz",
+      "pythonpath": [
+        "."
+      ],
+      "tests": [
+        "toolz/tests"
+      ]
+    },
+    {
+      "name": "click",
+      "url": "https://codeload.github.com/pallets/click/tar.gz/refs/tags/8.5.1",
+      "tag": "8.5.1",
+      "sha256": "a555e4e099a2f24086a8ffe57016cd16610e1a9525d9cbcaeb8d084496ddba20",
+      "licence": "BSD-3-Clause",
+      "link": "https://github.com/pallets/click",
+      "pythonpath": [
+        "src"
+      ],
+      "tests": [
+        "tests"
+      ]
+    }
+  ],
+  "typescript": [
+    {
+      "name": "neverthrow",
+      "url": "https://codeload.github.com/supermacro/neverthrow/tar.gz/refs/tags/v8.2.0",
+      "tag": "v8.2.0",
+      "sha256": "6b87260d1335c4856629b8ddebe4478a82a0f5325f0330a3f0b5cba958079104",
+      "licence": "MIT",
+      "link": "https://github.com/supermacro/neverthrow"
+    }
+  ],
+  "_dropped": "pallets/itsdangerous 2.2.0 was tried and dropped: its tests import freezegun, which this repo does not install for the evals.",
+  "switch": [
+    {
+      "name": "click-8.4.2",
+      "url": "https://codeload.github.com/pallets/click/tar.gz/refs/tags/8.4.2",
+      "tag": "8.4.2",
+      "sha256": "d5635f9b7999806a02bd323fc7a9f8c4b1cb5f600b2967d4e7e5dbb106b1c216",
+      "licence": "BSD-3-Clause",
+      "link": "https://github.com/pallets/click",
+      "note": "E4 only: the 'other branch' for the branch-switch measurement"
+    }
+  ]
+}

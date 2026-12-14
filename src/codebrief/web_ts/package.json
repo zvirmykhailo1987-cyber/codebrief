@@ -1,0 +1,13 @@
+{
+  "name": "codebrief-graph-view",
+  "private": true,
+  "license": "MIT",
+  "description": "The one script of the codebrief console. Compiled output is committed in ../static/graph.js.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test test/graph.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

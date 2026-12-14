@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% block title %}{{ n.qual or n.name }} · {{ repo }}{% endblock %}
+{% block content %}
+{% set tests = impact.tests %}{% set impacted = impact.impacted %}
+<div class="head">
+  <div>
+    <p class="crumbs"><a href="/">Repositories</a><span>/</span><a href="/r/{{ repo }}">{{ repo }}</a><span>/</span><span>{{ n.module }}</span></p>
+    <p class="eyebrow">{{ n.kind }}{% if n.is_test %} · test{% endif %}</p>
+    <h1 class="mono-h">{{ n.qual or n.name }}</h1>
+    <p class="lead"><code>{{ n.sig | scrub }}</code> · <span class="t">{{ n.path }}:{{ n.line }}</span></p>
+    {% if n.doc %}<p class="muted">{{ n.doc | scrub }}</p>{% endif %}
+  </div>
+</div>
+
+<div class="grid g4">
+  <div class="card kpi"><div class="v">{{ callers | length }}</div><div class="l">callers within depth {{ depth }}</div></div>
+  <div class="card kpi"><div class="v">{{ callees | length }}</div><div class="l">callees within depth {{ depth }}</div></div>
+  <div class="card kpi"><div class="v">{{ impacted | length }}</div><div class="l">symbols a change here can reach</div></div>
+  <div class="card kpi"><div class="v {{ 'accent' if tests else '' }}">{{ tests | length }}</div><div class="l">{% if tests %}tests reach it: run these first{% else %}no test reaches it{% endif %}</div></div>
+</div>
+
+<section>
+  <h2>Neighbourhood</h2>
+  <p class="sub">Direct callers on the left, callees on the right. Use the arrow keys to move between them; Enter opens one.</p>
+  <div class="card graph-card">
+    <div class="graph-tools">
+      <div class="legend"><span><svg viewBox="0 0 26 8" aria-hidden="true"><line class="res" x1="0" y1="4" x2="26" y2="4"/></svg>resolved</span><span><svg viewBox="0 0 26 8" aria-hidden="true"><line class="heur" x1="0" y1="4" x2="26" y2="4"/></svg>name match</span><span id="graph-count">{{ view.nodes | length - 1 }} neighbours shown</span></div>
+      <form method="get">
+        <label for="min-conf">Minimum confidence</label>
+        <input type="range" id="min-conf" name="min_conf" min="0" max="100" step="5" value="{{ min_conf }}">
+        <output id="min-conf-out" for="min-conf">{{ min_conf }}%</output>
+        <input type="hidden" name="depth" value="{{ depth }}">
+        <button class="btn apply" type="submit">Apply</button>
+      </form>
+    </div>
+    {% if view.nodes | length > 1 %}
+    <div class="graph-scroll">
+      <svg class="graph" viewBox="0 0 {{ view.w }} {{ view.h }}" role="group" aria-label="Callers and callees of {{ n.qual or n.name }}">
+        <text class="col" x="14" y="16">callers</text><text class="col" x="{{ view.w - 14 }}" y="16" text-anchor="end">callees</text>
+        {% for e in view.edges %}<path class="edge{{ ' heur' if e.heur }}" data-i="{{ loop.index0 }}" d="{{ e.d }}"><title>{{ e.reason }} · confidence {{ '%.2f' % e.conf }}</title></path>{% endfor %}
+        {% for v in view.nodes %}
+        <g class="node {{ v.role }}{{ ' test' if v.test }}" data-id="{{ v.id }}">
+          <a href="/r/{{ repo }}/symbol/{{ v.id }}" aria-label="{{ v.role }} {{ v.label }} at {{ v.at }}">
+            <rect x="{{ v.x }}" y="{{ '%.1f' % v.y }}" width="{{ view.bw }}" height="{{ view.bh }}" rx="6"/>
+            <text x="{{ v.x + 10 }}" y="{{ '%.1f' % (v.y + 20) }}">{{ v.label }}</text>
+          </a>
+        </g>
+        {% endfor %}
+      </svg>
+    </div>
+    {% else %}{{ m.empty('Nothing calls this and it calls nothing indexed (at this confidence).', 'route', '', '') }}{% endif %}
+    <p class="status-line" id="graph-status" aria-live="polite">{% if view.more_callers or view.more_callees %}{{ view.more_callers }} more callers and {{ view.more_callees }} more callees are in the tables below.{% endif %}</p>
+  </div>
+  <script type="application/json" id="graph-data">{{ view.json | safe }}</script>
+</section>
+
+<section>
+  <h2>Tests that reach it</h2>
+  <p class="sub">The reverse call closure from this symbol to tests. Confidence multiplies along the path; under 1.0 means at least one name-matched edge.</p>
+  {% if tests %}
+  <div class="table-wrap"><table>
+    <thead><tr><th>Test</th><th>Path</th><th>Confidence</th></tr></thead>
+    <tbody>{% for h in tests[:40] %}<tr><td class="sym">{{ m.sym(repo, h.node, true) }}</td><td class="t muted">{{ h.node.path }}:{{ h.node.line }}</td><td>{{ m.conf(h.conf) }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% if tests | length > 40 %}<p class="small muted">{{ tests | length - 40 }} more; the CLI and API return all of them.</p>{% endif %}
+  {% else %}
+  <p class="note warn">{{ m.icon('alert') }} No test reaches this symbol through the static graph. A test may still call it dynamically (callbacks, getattr); measured recall is in the README (E1, E2).</p>
+  {% endif %}
+</section>
+
+<div class="grid g2 section-gap">
+  {% for title, hits in (('Callers', callers), ('Callees', callees)) %}
+  <section class="flush">
+    <h2>{{ title }}</h2>
+    <form class="small muted" method="get">depth
+      {% for d in (1, 2, 3) %}{% if d == depth %}<strong>{{ d }}</strong>{% else %}<a href="?depth={{ d }}&amp;min_conf={{ min_conf }}">{{ d }}</a>{% endif %} {% endfor %}</form>
+    {% if hits %}
+    <div class="table-wrap"><table>
+      <thead><tr><th>Symbol</th><th>Edge</th><th>Confidence</th></tr></thead>
+      <tbody>{% for h in hits %}<tr><td class="sym">{{ m.sym(repo, h.node, true) }}{% if h.depth > 1 %} <span class="small faint">depth {{ h.depth }}</span>{% endif %}<div class="small faint t">{{ h.node.path }}:{{ h.node.line }}</div></td><td>{{ m.reason(h.via[-1].reason if h.via else '', h.via[-1].weight if h.via else 1) }}</td><td>{{ m.conf(h.conf) }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+    {% else %}<div class="card">{{ m.empty('None found in the index.', 'route', '', '') }}</div>{% endif %}
+  </section>
+  {% endfor %}
+</div>
+
+{% if subclasses %}
+<section><h2>Subclasses</h2><ul class="list card">{% for s in subclasses %}<li><a class="t" href="/r/{{ repo }}/symbol/{{ s }}">{{ s }}</a></li>{% endfor %}</ul></section>
+{% endif %}
+
+<section>
+  <h2>Source</h2>
+  <div class="code">
+    <div class="code-head"><span class="t">{{ n.path }}</span><span>lines {{ n.first }}–{{ n.end }}{% if truncated %} (first {{ source | length }} shown){% endif %} · secrets redacted</span></div>
+    {% if source %}<div class="code-body">{% for no, text in source %}<div class="ln{{ ' def' if no == n.line }}"><span class="no">{{ no }}</span><span class="tx">{{ text }}</span></div>{% endfor %}</div>
+    {% else %}{{ m.empty('The file is no longer on disk where it was indexed. Re-index to refresh.', 'doc', '', '') }}{% endif %}
+  </div>
+</section>
+{% endblock %}
+{% block script %}<script type="module">{{ graph_js | safe }}</script>{% endblock %}

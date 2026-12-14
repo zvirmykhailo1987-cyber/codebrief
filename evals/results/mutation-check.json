@@ -1,0 +1,331 @@
+{
+ "check": "injected bugs vs the test suite (scripts/mutation_check.py)",
+ "caught": 32,
+ "total": 32,
+ "mutants": [
+  {
+   "id": "weight-import",
+   "file": "src/codebrief/model.py",
+   "bug": "import edges lose confidence",
+   "tests": [
+    "test_query.py",
+    "test_index.py"
+   ],
+   "caught": true,
+   "seconds": 3.6
+  },
+  {
+   "id": "impact-tests-filter",
+   "file": "src/codebrief/query.py",
+   "bug": "impact lists non-tests as tests",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 2.2
+  },
+  {
+   "id": "impact-no-overrides",
+   "file": "src/codebrief/query.py",
+   "bug": "callers of a base method are not reached through overrides",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 3.8
+  },
+  {
+   "id": "conf-not-multiplied",
+   "file": "src/codebrief/query.py",
+   "bug": "confidence ignores edge weights",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 3.1
+  },
+  {
+   "id": "class-methods-ignored",
+   "file": "src/codebrief/query.py",
+   "bug": "a class's impact skips its methods",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 3.3
+  },
+  {
+   "id": "depth-off-by-one",
+   "file": "src/codebrief/query.py",
+   "bug": "callers(depth=1) returns two levels",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 2.1
+  },
+  {
+   "id": "pack-over-budget",
+   "file": "src/codebrief/pack.py",
+   "bug": "a pack can exceed its token budget",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 2.2
+  },
+  {
+   "id": "pack-no-redaction",
+   "file": "src/codebrief/pack.py",
+   "bug": "bodies leave without secret redaction",
+   "tests": [
+    "test_query.py",
+    "test_hostile.py"
+   ],
+   "caught": true,
+   "seconds": 2.4
+  },
+  {
+   "id": "tokens-letters",
+   "file": "src/codebrief/tokens.py",
+   "bug": "short words count as zero tokens",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 3.3
+  },
+  {
+   "id": "tokens-newlines",
+   "file": "src/codebrief/tokens.py",
+   "bug": "a lone newline is free",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 3.8
+  },
+  {
+   "id": "truncate-overrun",
+   "file": "src/codebrief/tokens.py",
+   "bug": "truncate returns more than fits",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 4.4
+  },
+  {
+   "id": "blob-sha",
+   "file": "src/codebrief/walk.py",
+   "bug": "cache keys stop matching git blob ids",
+   "tests": [
+    "test_index.py"
+   ],
+   "caught": true,
+   "seconds": 1.8
+  },
+  {
+   "id": "safe-join-nul",
+   "file": "src/codebrief/walk.py",
+   "bug": "a NUL byte in a path is not rejected as unsafe",
+   "tests": [
+    "test_hostile.py"
+   ],
+   "caught": true,
+   "seconds": 1.8
+  },
+  {
+   "id": "zip-links",
+   "file": "src/codebrief/web.py",
+   "bug": "symlinks in uploads are extracted",
+   "tests": [
+    "test_web.py"
+   ],
+   "caught": true,
+   "seconds": 4.0
+  },
+  {
+   "id": "zip-bomb-ratio",
+   "file": "src/codebrief/web.py",
+   "bug": "zip bombs are accepted",
+   "tests": [
+    "test_web.py"
+   ],
+   "caught": true,
+   "seconds": 6.7
+  },
+  {
+   "id": "csrf-off",
+   "file": "src/codebrief/web.py",
+   "bug": "forms accept requests without the CSRF token",
+   "tests": [
+    "test_web.py"
+   ],
+   "caught": true,
+   "seconds": 6.1
+  },
+  {
+   "id": "rate-window",
+   "file": "src/codebrief/web.py",
+   "bug": "the rate limiter forgets every hit",
+   "tests": [
+    "test_web.py"
+   ],
+   "caught": true,
+   "seconds": 5.7
+  },
+  {
+   "id": "redact-cloud-keys",
+   "file": "src/codebrief/redact.py",
+   "bug": "cloud access key ids are not redacted",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 4.2
+  },
+  {
+   "id": "redact-assigned",
+   "file": "src/codebrief/redact.py",
+   "bug": "password = '...' literals are not redacted",
+   "tests": [
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 3.7
+  },
+  {
+   "id": "mcp-no-redaction",
+   "file": "src/codebrief/mcp_server.py",
+   "bug": "MCP answers leak secrets",
+   "tests": [
+    "test_mcp_hooks.py"
+   ],
+   "caught": true,
+   "seconds": 5.2
+  },
+  {
+   "id": "cite-line-range",
+   "file": "src/codebrief/llm.py",
+   "bug": "a model citation past the end of the file is accepted",
+   "tests": [
+    "test_review.py"
+   ],
+   "caught": true,
+   "seconds": 3.3
+  },
+  {
+   "id": "cite-empty",
+   "file": "src/codebrief/llm.py",
+   "bug": "an answer without citations is accepted",
+   "tests": [
+    "test_review.py"
+   ],
+   "caught": true,
+   "seconds": 3.5
+  },
+  {
+   "id": "unsure-threshold",
+   "file": "src/codebrief/review.py",
+   "bug": "weakly reached symbols are not flagged",
+   "tests": [
+    "test_review.py"
+   ],
+   "caught": true,
+   "seconds": 4.0
+  },
+  {
+   "id": "wide-threshold",
+   "file": "src/codebrief/review.py",
+   "bug": "wide blast radius never raises risk",
+   "tests": [
+    "test_review.py"
+   ],
+   "caught": true,
+   "seconds": 3.8
+  },
+  {
+   "id": "diff-new-lines",
+   "file": "src/codebrief/review.py",
+   "bug": "diff line numbers drift",
+   "tests": [
+    "test_review.py"
+   ],
+   "caught": true,
+   "seconds": 5.8
+  },
+  {
+   "id": "diff-dev-null",
+   "file": "src/codebrief/review.py",
+   "bug": "deleted files look modified",
+   "tests": [
+    "test_review.py"
+   ],
+   "caught": true,
+   "seconds": 2.8
+  },
+  {
+   "id": "hook-exit",
+   "file": "src/codebrief/hooks.py",
+   "bug": "a hook failure blocks the tool call",
+   "tests": [
+    "test_mcp_hooks.py",
+    "test_cli.py"
+   ],
+   "caught": true,
+   "seconds": 4.2
+  },
+  {
+   "id": "job-id-content",
+   "file": "src/codebrief/worker.py",
+   "bug": "a changed tree reuses the old job",
+   "tests": [
+    "test_worker.py"
+   ],
+   "caught": true,
+   "seconds": 2.4
+  },
+  {
+   "id": "reaper-attempts",
+   "file": "src/codebrief/worker.py",
+   "bug": "a job out of attempts is retried forever",
+   "tests": [
+    "test_worker.py"
+   ],
+   "caught": true,
+   "seconds": 5.2
+  },
+  {
+   "id": "retry-to-failed",
+   "file": "src/codebrief/worker.py",
+   "bug": "a failing job is never marked failed",
+   "tests": [
+    "test_worker.py"
+   ],
+   "caught": true,
+   "seconds": 6.2
+  },
+  {
+   "id": "test-file-rule",
+   "file": "src/codebrief/link.py",
+   "bug": "test_*.py files are not recognised as tests",
+   "tests": [
+    "test_index.py",
+    "test_query.py"
+   ],
+   "caught": true,
+   "seconds": 2.9
+  },
+  {
+   "id": "syntax-error-kept",
+   "file": "src/codebrief/pyindex.py",
+   "bug": "syntax errors lose their message",
+   "tests": [
+    "test_index.py"
+   ],
+   "caught": true,
+   "seconds": 2.7
+  }
+ ]
+}

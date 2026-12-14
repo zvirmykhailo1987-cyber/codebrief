@@ -1,0 +1,3574 @@
+{
+ "holdout": "external blind set: cachetools 8.0.5 + tabulate 0.10.0 (MIT), 273 questions, independent author",
+ "questions": 273,
+ "by_kind": {
+  "definition": {
+   "questions": 64,
+   "recall": {
+    "k": 64,
+    "n": 64,
+    "value": 1.0,
+    "ci95": [
+     0.9434,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 64,
+    "n": 64,
+    "value": 1.0,
+    "ci95": [
+     0.9434,
+     1.0
+    ]
+   },
+   "exact": {
+    "k": 64,
+    "n": 64,
+    "value": 1.0,
+    "ci95": [
+     0.9434,
+     1.0
+    ]
+   },
+   "symbol_not_found": 0
+  },
+  "callers": {
+   "questions": 72,
+   "recall": {
+    "k": 220,
+    "n": 407,
+    "value": 0.5405,
+    "ci95": [
+     0.492,
+     0.5884
+    ]
+   },
+   "precision": {
+    "k": 220,
+    "n": 293,
+    "value": 0.7509,
+    "ci95": [
+     0.6983,
+     0.7969
+    ]
+   },
+   "exact": {
+    "k": 38,
+    "n": 72,
+    "value": 0.5278,
+    "ci95": [
+     0.414,
+     0.6387
+    ]
+   },
+   "symbol_not_found": 0
+  },
+  "callees": {
+   "questions": 82,
+   "recall": {
+    "k": 137,
+    "n": 224,
+    "value": 0.6116,
+    "ci95": [
+     0.5464,
+     0.673
+    ]
+   },
+   "precision": {
+    "k": 137,
+    "n": 155,
+    "value": 0.8839,
+    "ci95": [
+     0.8239,
+     0.9253
+    ]
+   },
+   "exact": {
+    "k": 49,
+    "n": 82,
+    "value": 0.5976,
+    "ci95": [
+     0.4894,
+     0.697
+    ]
+   },
+   "symbol_not_found": 0
+  },
+  "tests": {
+   "questions": 55,
+   "recall": {
+    "k": 321,
+    "n": 861,
+    "value": 0.3728,
+    "ci95": [
+     0.3412,
+     0.4056
+    ]
+   },
+   "precision": {
+    "k": 321,
+    "n": 2036,
+    "value": 0.1577,
+    "ci95": [
+     0.1425,
+     0.1741
+    ]
+   },
+   "exact": {
+    "k": 2,
+    "n": 55,
+    "value": 0.0364,
+    "ci95": [
+     0.01,
+     0.1232
+    ]
+   },
+   "symbol_not_found": 0
+  }
+ },
+ "per_question": [
+  {
+   "id": "c-def-01",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-02",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-03",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-04",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-05",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-06",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-07",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-08",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-09",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-10",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-12",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-13",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-14",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-15",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-16",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-18",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-19",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-20",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-21",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-22",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-23",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-24",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-25",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-26",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-27",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-28",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-29",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-30",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-31",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-32",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-33",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-def-34",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-01",
+   "found_symbol": true,
+   "tp": 16,
+   "predicted": 16,
+   "expected": 19,
+   "missed": [
+    "tests/__init__.py::CacheTestMixin.test_copy_attributes.<locals>.Cache.__init__",
+    "tests/__init__.py::CacheTestMixin.typed_cache",
+    "tests/test_cache.py::CacheTest.test_cache_getsizeof"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-02",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 6,
+   "missed": [
+    "src/cachetools/__init__.py::FIFOCache.__setitem__",
+    "src/cachetools/__init__.py::LFUCache.__setitem__",
+    "src/cachetools/__init__.py::LRUCache.__setitem__",
+    "src/cachetools/__init__.py::RRCache.__setitem__",
+    "src/cachetools/__init__.py::TLRUCache.__setitem__",
+    "src/cachetools/__init__.py::TTLCache.__setitem__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-03",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 3,
+   "expected": 1,
+   "missed": [],
+   "extra": [
+    "src/cachetools/__init__.py::Cache.__setitem__",
+    "tests/__init__.py::CacheTestMixin._test_getsizeof"
+   ]
+  },
+  {
+   "id": "c-cr-04",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 17,
+   "missed": [
+    "src/cachetools/__init__.py::CacheInfo._make_info",
+    "tests/__init__.py::CacheTestMixin._test_getsizeof",
+    "tests/__init__.py::CacheTestMixin.test_copy",
+    "tests/__init__.py::CacheTestMixin.test_deepcopy",
+    "tests/__init__.py::CacheTestMixin.test_defaults",
+    "tests/__init__.py::CacheTestMixin.test_maxsize_zero",
+    "tests/__init__.py::CacheTestMixin.test_missing",
+    "tests/__init__.py::CacheTestMixin.test_missing_getsizeof",
+    "tests/__init__.py::CacheTestMixin.test_pickle",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_cond_error_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin._test_copy_super",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_cond_error_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_cond_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_lock_cond_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_lock_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_pickle_info"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-05",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 23,
+   "missed": [
+    "src/cachetools/__init__.py::CacheInfo._make_info",
+    "tests/__init__.py::CacheTestMixin._test_getsizeof",
+    "tests/__init__.py::CacheTestMixin.test_clear",
+    "tests/__init__.py::CacheTestMixin.test_clear_empty",
+    "tests/__init__.py::CacheTestMixin.test_clear_getsizeof",
+    "tests/__init__.py::CacheTestMixin.test_copy",
+    "tests/__init__.py::CacheTestMixin.test_copy_attributes",
+    "tests/__init__.py::CacheTestMixin.test_copy_getsizeof",
+    "tests/__init__.py::CacheTestMixin.test_deepcopy",
+    "tests/__init__.py::CacheTestMixin.test_defaults",
+    "tests/__init__.py::CacheTestMixin.test_getsizeof_negative",
+    "tests/__init__.py::CacheTestMixin.test_getsizeof_replace_grow",
+    "tests/__init__.py::CacheTestMixin.test_getsizeof_replace_same_size",
+    "tests/__init__.py::CacheTestMixin.test_getsizeof_replace_shrink",
+    "tests/__init__.py::CacheTestMixin.test_maxsize_infinite",
+    "tests/__init__.py::CacheTestMixin.test_maxsize_zero",
+    "tests/__init__.py::CacheTestMixin.test_missing",
+    "tests/__init__.py::CacheTestMixin.test_missing_getsizeof",
+    "tests/__init__.py::CacheTestMixin.test_pickle",
+    "tests/test_lfu.py::LFUCacheTest.test_lfu_clear"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-06",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "tests/__init__.py::CacheTestMixin.test_missing"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-07",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 5,
+   "expected": 19,
+   "missed": [
+    "src/cachetools/_decorator.py::_BasicMixin.cache_clear",
+    "src/cachetools/_decorator.py::_ConditionInfoMixin.cache_clear",
+    "src/cachetools/_decorator.py::_ConditionMixin.cache_clear",
+    "src/cachetools/_decorator.py::_InfoMixin.cache_clear",
+    "src/cachetools/_decorator.py::_LockedInfoMixin.cache_clear",
+    "src/cachetools/_decorator.py::_LockedMixin.cache_clear",
+    "tests/__init__.py::CacheTestMixin.test_clear",
+    "tests/__init__.py::CacheTestMixin.test_clear_empty",
+    "tests/__init__.py::CacheTestMixin.test_clear_getsizeof",
+    "tests/__init__.py::CacheTestMixin.test_missing",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_cond",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_lock",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_unhashable"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-08",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 5,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__setitem__",
+    "tests/__init__.py::CacheTestMixin.test_missing_getsizeof",
+    "tests/__init__.py::CacheTestMixin.test_popitem",
+    "tests/__init__.py::CacheTestMixin.test_popitem_exception_context",
+    "tests/test_fifo.py::FIFOCacheTest.test_fifo"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-09",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-10",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-11",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 5,
+   "expected": 2,
+   "missed": [],
+   "extra": [
+    "src/cachetools/__init__.py::TTLCache.__delitem__",
+    "src/cachetools/__init__.py::TTLCache.__setitem__",
+    "src/cachetools/__init__.py::TTLCache.expire"
+   ]
+  },
+  {
+   "id": "c-cr-12",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 5,
+   "expected": 3,
+   "missed": [],
+   "extra": [
+    "src/cachetools/__init__.py::LFUCache.__delitem__",
+    "src/cachetools/__init__.py::LFUCache.__touch"
+   ]
+  },
+  {
+   "id": "c-cr-13",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 14,
+   "missed": [
+    "src/cachetools/__init__.py::TLRUCache.__contains__",
+    "src/cachetools/__init__.py::TLRUCache.__getitem__",
+    "src/cachetools/__init__.py::TLRUCache.expire",
+    "src/cachetools/__init__.py::TTLCache.__contains__",
+    "src/cachetools/__init__.py::TTLCache.__delitem__",
+    "src/cachetools/__init__.py::TTLCache.__getitem__",
+    "src/cachetools/__init__.py::TTLCache.__setstate__",
+    "src/cachetools/__init__.py::TTLCache.expire",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_copy",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_expire",
+    "tests/test_tlru.py::TLRUCacheTest.test_ttu",
+    "tests/test_tlru.py::TLRUCacheTest.test_ttu_heap_cleanup",
+    "tests/test_tlru.py::TLRUCacheTest.test_ttu_reverse_insert"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-14",
+   "found_symbol": true,
+   "tp": 21,
+   "predicted": 21,
+   "expected": 30,
+   "missed": [
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_clear",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_deepcopy_timer",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_expire_implicit.<locals>.cache",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_iter_atomic.<locals>.TickingCache.__getitem__",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_iter_expired",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_pickle_expire",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_timer",
+    "tests/__init__.py::TimedCacheTestMixin.test_timed_tuple_key",
+    "tests/test_tlru.py::TLRUCacheTest.test_tlru_copy"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-15",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 17,
+   "expected": 2,
+   "missed": [],
+   "extra": [
+    "src/cachetools/__init__.py::FIFOCache.__init__",
+    "src/cachetools/__init__.py::LFUCache.__init__",
+    "src/cachetools/__init__.py::LRUCache.__init__",
+    "src/cachetools/__init__.py::RRCache.__init__",
+    "tests/test_cached.py::CacheWrapperTest.cache",
+    "tests/test_cachedmethod.py::CacheMethodTest.cache",
+    "tests/test_cachedmethod.py::NoneMethodTest.test_decorator",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_base_class_call",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_class_access_alias",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_class_call",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_class_call_after_delete",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_class_call_info",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_class_call_keyword_receiver",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_class_call_without_instance",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_wrapped_method"
+   ]
+  },
+  {
+   "id": "c-cr-16",
+   "found_symbol": true,
+   "tp": 14,
+   "predicted": 16,
+   "expected": 14,
+   "missed": [],
+   "extra": [
+    "tests/test_tlru.py::TLRUCacheTest.test_tlru_datetime_stubs",
+    "tests/test_tlru.py::TLRUCacheTest.test_ttu_heap_cleanup"
+   ]
+  },
+  {
+   "id": "c-cr-17",
+   "found_symbol": true,
+   "tp": 13,
+   "predicted": 15,
+   "expected": 13,
+   "missed": [],
+   "extra": [
+    "tests/test_ttl.py::TTLCacheTest.test_ttl_datetime_stubs",
+    "tests/test_ttl.py::TTLCacheTest.test_ttl_timer_backwards"
+   ]
+  },
+  {
+   "id": "c-cr-18",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-19",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 3,
+   "missed": [
+    "src/cachetools/_decorator.py::_ConditionInfoMixin.cache_info",
+    "src/cachetools/_decorator.py::_InfoMixin.cache_info",
+    "src/cachetools/_decorator.py::_LockedInfoMixin.cache_info"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-20",
+   "found_symbol": true,
+   "tp": 40,
+   "predicted": 56,
+   "expected": 40,
+   "missed": [],
+   "extra": [
+    "tests/test_cached.py::CacheWrapperTest.test_autospec.<locals>.Cached",
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_method.<locals>.Cached",
+    "tests/test_cached.py::PickleTest",
+    "tests/test_cached.py::PickleTest.Pickled",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_clear",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_needs_rlock",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_needs_rlock.<locals>.RecursiveEquals.__eq__",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_nocache",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_typed",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_unbound",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_user_function",
+    "tests/test_func.py::RRDecoratorTest.test_rr_choice",
+    "tests/test_func.py::TTLDecoratorTest.test_ttl_datetime",
+    "tests/test_func.py::TTLDecoratorTest.test_ttl_expire",
+    "tests/test_func.py::TTLDecoratorTest.test_ttl_expire_unbound"
+   ]
+  },
+  {
+   "id": "c-cr-21",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 38,
+   "missed": [
+    "src/cachetools/func.py::_cache.<locals>.decorator",
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_cond_info",
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_info",
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_lock_cond_info",
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_lock_info",
+    "tests/test_cached.py::CacheWrapperTest.test_self_keyword",
+    "tests/test_cached.py::CacheWrapperTest.test_stacked_decorators",
+    "tests/test_cached.py::CacheWrapperTest.test_zero_size_cache_decorator",
+    "tests/test_cached.py::CacheWrapperTest.test_zero_size_cache_decorator_cond",
+    "tests/test_cached.py::CacheWrapperTest.test_zero_size_cache_decorator_cond_info",
+    "tests/test_cached.py::CacheWrapperTest.test_zero_size_cache_decorator_info",
+    "tests/test_cached.py::CacheWrapperTest.test_zero_size_cache_decorator_lock",
+    "tests/test_cached.py::CacheWrapperTest.test_zero_size_cache_decorator_lock_info",
+    "tests/test_cached.py::CustomCacheTest.test_decorator_info",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_attributes",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_attributes_cond",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_attributes_lock",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_clear",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_clear_cond"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-22",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-23",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-24",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 6,
+   "expected": 6,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-25",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 20,
+   "missed": [
+    "src/cachetools/_decorator.py::_BasicMixin.__call__",
+    "src/cachetools/_decorator.py::_BasicMixin.cache_clear",
+    "src/cachetools/_decorator.py::_ConditionInfoMixin.__call__",
+    "src/cachetools/_decorator.py::_ConditionInfoMixin.cache_clear",
+    "src/cachetools/_decorator.py::_ConditionInfoMixin.cache_info",
+    "src/cachetools/_decorator.py::_ConditionMixin.__call__",
+    "src/cachetools/_decorator.py::_ConditionMixin.cache_clear",
+    "src/cachetools/_decorator.py::_InfoMixin.__call__",
+    "src/cachetools/_decorator.py::_InfoMixin.cache_clear",
+    "src/cachetools/_decorator.py::_InfoMixin.cache_info",
+    "src/cachetools/_decorator.py::_LockedInfoMixin.__call__",
+    "src/cachetools/_decorator.py::_LockedInfoMixin.cache_clear",
+    "src/cachetools/_decorator.py::_LockedInfoMixin.cache_info",
+    "src/cachetools/_decorator.py::_LockedMixin.__call__",
+    "src/cachetools/_decorator.py::_LockedMixin.cache_clear",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin._test_copy_super",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_attributes",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_pickle",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_pickle_aliased",
+    "tests/test_threading.py::ThreadingTest.run_cond_recursive_error_test"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-26",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-27",
+   "found_symbol": true,
+   "tp": 15,
+   "predicted": 41,
+   "expected": 15,
+   "missed": [],
+   "extra": [
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_cond_info",
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_lock_cond_info",
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_lock_info",
+    "tests/test_cached.py::CacheWrapperTest.test_zero_size_cache_decorator_cond_info",
+    "tests/test_cached.py::CacheWrapperTest.test_zero_size_cache_decorator_lock_info",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_cond_error_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_cond_error_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_cond_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_lock_cond_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_lock_info",
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_pickle_info",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_clear",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_method",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_nocache",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_typed",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_unbound",
+    "tests/test_func.py::DecoratorTestMixin.test_decorator_user_function",
+    "tests/test_func.py::DecoratorTestMixin.test_stacked_decorators",
+    "tests/test_func.py::FIFODecoratorTest.test_method_typed"
+   ]
+  },
+  {
+   "id": "c-cr-28",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "src/cachetools/_descriptor.py::_Unbound.__call__",
+    "src/cachetools/_descriptor.py::_Unbound.__get__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-cr-29",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-30",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 5,
+   "expected": 5,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-cr-31",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 5,
+   "expected": 11,
+   "missed": [
+    "src/cachetools/_decorator.py::_BasicMixin.__call__",
+    "src/cachetools/_decorator.py::_ConditionInfoMixin.__call__",
+    "src/cachetools/_decorator.py::_ConditionMixin.__call__",
+    "src/cachetools/_decorator.py::_InfoMixin.__call__",
+    "src/cachetools/_decorator.py::_LockedInfoMixin.__call__",
+    "src/cachetools/_decorator.py::_LockedMixin.__call__",
+    "tests/test_keys.py::CacheKeysTest.test_addkeys",
+    "tests/test_keys.py::CacheKeysTest.test_hashkey",
+    "tests/test_keys.py::CacheKeysTest.test_pickle"
+   ],
+   "extra": [
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_attributes",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_attributes_cond",
+    "tests/test_cached.py::DecoratorTestMixin.test_decorator_attributes_lock"
+   ]
+  },
+  {
+   "id": "c-cr-32",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 3,
+   "expected": 9,
+   "missed": [
+    "src/cachetools/_decorator.py::_BasicMixin.__call__",
+    "src/cachetools/_decorator.py::_ConditionInfoMixin.__call__",
+    "src/cachetools/_decorator.py::_ConditionMixin.__call__",
+    "src/cachetools/_decorator.py::_InfoMixin.__call__",
+    "src/cachetools/_decorator.py::_LockedInfoMixin.__call__",
+    "src/cachetools/_decorator.py::_LockedMixin.__call__",
+    "tests/test_keys.py::CacheKeysTest.test_methodkey"
+   ],
+   "extra": [
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_method.<locals>.Cached"
+   ]
+  },
+  {
+   "id": "c-cr-33",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-01",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 1,
+   "expected": 8,
+   "missed": [
+    "src/cachetools/__init__.py::FIFOCache.popitem",
+    "src/cachetools/__init__.py::LFUCache.popitem",
+    "src/cachetools/__init__.py::LRUCache.popitem",
+    "src/cachetools/__init__.py::RRCache.popitem",
+    "src/cachetools/__init__.py::TLRUCache.popitem",
+    "src/cachetools/__init__.py::TTLCache.popitem",
+    "tests/__init__.py::CacheTestMixin.test_copy_getsizeof.<locals>.GetSizeOf.__call__",
+    "tests/__init__.py::CacheTestMixin.test_getsizeof_subclass.<locals>.Cache.getsizeof"
+   ],
+   "extra": [
+    "src/cachetools/__init__.py::Cache.getsizeof"
+   ]
+  },
+  {
+   "id": "c-ce-02",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 1,
+   "expected": 0,
+   "missed": [],
+   "extra": [
+    "src/cachetools/__init__.py::Cache.__getitem__"
+   ]
+  },
+  {
+   "id": "c-ce-03",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-04",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__setitem__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-05",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-06",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-07",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__getitem__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-08",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 3,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__setitem__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-09",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 4,
+   "expected": 2,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__delitem__"
+   ],
+   "extra": [
+    "src/cachetools/__init__.py::Cache.pop",
+    "src/cachetools/__init__.py::TTLCache._Link.unlink",
+    "src/cachetools/__init__.py::_TimedCache.pop"
+   ]
+  },
+  {
+   "id": "c-ce-10",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-12",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 3,
+   "expected": 2,
+   "missed": [],
+   "extra": [
+    "src/cachetools/__init__.py::TTLCache._Link.unlink"
+   ]
+  },
+  {
+   "id": "c-ce-13",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "tests/test_rr.py::RRCacheTest.test_rr_bad_choice.<locals>.bad_choice"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-14",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-15",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__repr__",
+    "src/cachetools/__init__.py::TLRUCache.expire",
+    "src/cachetools/__init__.py::TTLCache.expire"
+   ],
+   "extra": [
+    "src/cachetools/__init__.py::_TimedCache._Timer.__enter__",
+    "src/cachetools/__init__.py::_TimedCache._Timer.__exit__",
+    "src/cachetools/__init__.py::_TimedCache.expire"
+   ]
+  },
+  {
+   "id": "c-ce-16",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 4,
+   "expected": 3,
+   "missed": [
+    "src/cachetools/__init__.py::TLRUCache.expire",
+    "src/cachetools/__init__.py::TTLCache.expire"
+   ],
+   "extra": [
+    "src/cachetools/__init__.py::_TimedCache._Timer.__enter__",
+    "src/cachetools/__init__.py::_TimedCache._Timer.__exit__",
+    "src/cachetools/__init__.py::_TimedCache.expire"
+   ]
+  },
+  {
+   "id": "c-ce-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 3,
+   "expected": 1,
+   "missed": [],
+   "extra": [
+    "src/cachetools/__init__.py::_TimedCache._Timer.__enter__",
+    "src/cachetools/__init__.py::_TimedCache._Timer.__exit__"
+   ]
+  },
+  {
+   "id": "c-ce-18",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "tests/__init__.py::TimedCacheTestMixin.Timer.__call__",
+    "tests/test_func.py::TTLDecoratorTest.Timer.__call__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-19",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-20",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-21",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "src/cachetools/__init__.py::_TimedCache._Timer.__call__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-22",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 5,
+   "expected": 5,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__setitem__"
+   ],
+   "extra": [
+    "src/cachetools/__init__.py::LFUCache._Link.unlink"
+   ]
+  },
+  {
+   "id": "c-ce-23",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 3,
+   "expected": 5,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__delitem__",
+    "src/cachetools/__init__.py::Cache.__getitem__",
+    "src/cachetools/__init__.py::_TimedCache._Timer.__call__"
+   ],
+   "extra": [
+    "src/cachetools/__init__.py::LFUCache._Link.unlink"
+   ]
+  },
+  {
+   "id": "c-ce-24",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-25",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 11,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__setitem__",
+    "tests/test_tlru.py::TLRUCacheTest.test_overwrite_existing_with_expired.<locals>.ttu",
+    "tests/test_tlru.py::TLRUCacheTest.test_tlru_datetime_stubs.<locals>.ttu",
+    "tests/test_tlru.py::TLRUCacheTest.test_tlru_default_timer_stubs.<locals>.ttu",
+    "tests/test_tlru.py::TLRUCacheTest.test_ttu_heap_cleanup.<locals>.ttu",
+    "tests/test_tlru.py::TLRUCacheTest.test_ttu_reverse_insert.<locals>.ttu",
+    "tests/test_tlru.py::TLRUCacheTest.ttl_ttu"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-26",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 4,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__delitem__",
+    "src/cachetools/__init__.py::Cache.__getitem__",
+    "src/cachetools/__init__.py::_TimedCache._Timer.__call__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-27",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 2,
+   "expected": 1,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.__delitem__"
+   ],
+   "extra": [
+    "src/cachetools/__init__.py::Cache.pop",
+    "src/cachetools/__init__.py::_TimedCache.pop"
+   ]
+  },
+  {
+   "id": "c-ce-28",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "src/cachetools/__init__.py::Cache.currsize",
+    "src/cachetools/__init__.py::Cache.maxsize",
+    "src/cachetools/__init__.py::_TimedCache.currsize",
+    "src/cachetools/func.py::_UnboundTTLCache.maxsize"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-29",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-30",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-31",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-32",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 6,
+   "expected": 6,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-33",
+   "found_symbol": true,
+   "tp": 7,
+   "predicted": 7,
+   "expected": 7,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-34",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-35",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ce-36",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 17,
+   "missed": [
+    "src/cachetools/_cachedmethod.py::_WrapperBase.cache",
+    "src/cachetools/keys.py::hashkey",
+    "src/cachetools/keys.py::methodkey",
+    "src/cachetools/keys.py::typedkey",
+    "src/cachetools/keys.py::typedmethodkey",
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_method.<locals>.Cached.get",
+    "tests/test_cached.py::CacheWrapperTest.test_decorator_method.<locals>.Cached.get_static",
+    "tests/test_cached.py::CacheWrapperTest.test_self_keyword.<locals>.func",
+    "tests/test_cached.py::DecoratorTestMixin.func",
+    "tests/test_cachedmethod.py::CacheMethodTest.test_multilevel_override.<locals>.Child.get_typed",
+    "tests/test_cachedmethod.py::CacheMethodTest.test_self_keyword.<locals>.Keyword.get_self",
+    "tests/test_cachedmethod.py::Cached.__get",
+    "tests/test_cachedmethod.py::Cached.get",
+    "tests/test_cachedmethod.py::Cached.get_typed",
+    "tests/test_cachedmethod.py::DecoratedMethodTest.test_outer_decorator.<locals>.decorator.<locals>.wrapper",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_class_call_after_delete.<locals>.Local.get",
+    "tests/test_cachedmethod.py::UnboundMethodTest.test_class_call_keyword_receiver.<locals>.Named.get"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-37",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "src/cachetools/__init__.py::CacheInfo._make_info",
+    "src/cachetools/_cachedmethod.py::_WrapperBase.cache"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-38",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 4,
+   "missed": [
+    "tests/test_cachedmethod.py::MethodDecoratorTestMixin.test_decorator_immutable_dict.<locals>.ReadOnlyDict.setdefault"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-39",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 4,
+   "missed": [
+    "src/cachetools/_decorator.py::_BasicMixin.__call__",
+    "src/cachetools/_decorator.py::_InfoMixin.__call__",
+    "src/cachetools/_descriptor.py::_MethodDescriptor.__get__"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-40",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 3,
+   "missed": [
+    "src/cachetools/func.py::_cache.<locals>.decorator"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-41",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "src/cachetools/__init__.py::cached.<locals>.decorator"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-42",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 4,
+   "missed": [
+    "src/cachetools/func.py::_cache.<locals>.decorator"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ce-43",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ts-01",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 35,
+   "missed": [
+    "tests/test_cache.py::CacheTest::test_copy",
+    "tests/test_cache.py::CacheTest::test_copy_attributes",
+    "tests/test_cache.py::CacheTest::test_copy_getsizeof",
+    "tests/test_cache.py::CacheTest::test_copy_maxsize",
+    "tests/test_fifo.py::FIFOCacheTest::test_copy",
+    "tests/test_fifo.py::FIFOCacheTest::test_copy_attributes",
+    "tests/test_fifo.py::FIFOCacheTest::test_copy_getsizeof",
+    "tests/test_fifo.py::FIFOCacheTest::test_copy_maxsize",
+    "tests/test_fifo.py::FIFOCacheTest::test_fifo",
+    "tests/test_lfu.py::LFUCacheTest::test_copy",
+    "tests/test_lfu.py::LFUCacheTest::test_copy_attributes",
+    "tests/test_lfu.py::LFUCacheTest::test_copy_getsizeof",
+    "tests/test_lfu.py::LFUCacheTest::test_copy_maxsize",
+    "tests/test_lfu.py::LFUCacheTest::test_lfu_copy_use_counts",
+    "tests/test_lru.py::LRUCacheTest::test_copy",
+    "tests/test_lru.py::LRUCacheTest::test_copy_attributes",
+    "tests/test_lru.py::LRUCacheTest::test_copy_getsizeof",
+    "tests/test_lru.py::LRUCacheTest::test_copy_maxsize",
+    "tests/test_lru.py::LRUCacheTest::test_lru",
+    "tests/test_rr.py::RRCacheTest::test_copy"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-02",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 5,
+   "missed": [
+    "tests/test_lfu.py::LFUCacheTest::test_copy",
+    "tests/test_lfu.py::LFUCacheTest::test_copy_attributes",
+    "tests/test_lfu.py::LFUCacheTest::test_copy_getsizeof",
+    "tests/test_lfu.py::LFUCacheTest::test_copy_maxsize",
+    "tests/test_lfu.py::LFUCacheTest::test_lfu_copy_use_counts"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-03",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 5,
+   "missed": [
+    "tests/test_lfu.py::LFUCacheTest::test_deepcopy",
+    "tests/test_lfu.py::LFUCacheTest::test_deepcopy_maxsize",
+    "tests/test_lfu.py::LFUCacheTest::test_lfu_copy_use_counts",
+    "tests/test_lfu.py::LFUCacheTest::test_pickle",
+    "tests/test_lfu.py::LFUCacheTest::test_pickle_maxsize"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-04",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 6,
+   "missed": [
+    "tests/test_ttl.py::TTLCacheTest::test_deepcopy",
+    "tests/test_ttl.py::TTLCacheTest::test_deepcopy_maxsize",
+    "tests/test_ttl.py::TTLCacheTest::test_pickle",
+    "tests/test_ttl.py::TTLCacheTest::test_pickle_maxsize",
+    "tests/test_ttl.py::TTLCacheTest::test_timed_deepcopy_timer",
+    "tests/test_ttl.py::TTLCacheTest::test_timed_pickle_expire"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-05",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 3,
+   "missed": [
+    "tests/test_tlru.py::TLRUCacheTest::test_overwrite_existing_with_expired",
+    "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired",
+    "tests/test_tlru.py::TLRUCacheTest::test_ttu_reverse_insert"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-06",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 38,
+   "missed": [
+    "tests/test_tlru.py::TLRUCacheTest::test_clear",
+    "tests/test_tlru.py::TLRUCacheTest::test_clear_getsizeof",
+    "tests/test_tlru.py::TLRUCacheTest::test_copy",
+    "tests/test_tlru.py::TLRUCacheTest::test_copy_attributes",
+    "tests/test_tlru.py::TLRUCacheTest::test_copy_getsizeof",
+    "tests/test_tlru.py::TLRUCacheTest::test_copy_maxsize",
+    "tests/test_tlru.py::TLRUCacheTest::test_deepcopy",
+    "tests/test_tlru.py::TLRUCacheTest::test_deepcopy_maxsize",
+    "tests/test_tlru.py::TLRUCacheTest::test_delete",
+    "tests/test_tlru.py::TLRUCacheTest::test_getsizeof_param",
+    "tests/test_tlru.py::TLRUCacheTest::test_getsizeof_replace_grow",
+    "tests/test_tlru.py::TLRUCacheTest::test_getsizeof_replace_same_size",
+    "tests/test_tlru.py::TLRUCacheTest::test_getsizeof_replace_shrink",
+    "tests/test_tlru.py::TLRUCacheTest::test_getsizeof_subclass",
+    "tests/test_tlru.py::TLRUCacheTest::test_insert",
+    "tests/test_tlru.py::TLRUCacheTest::test_iter_update",
+    "tests/test_tlru.py::TLRUCacheTest::test_maxsize_infinite",
+    "tests/test_tlru.py::TLRUCacheTest::test_missing",
+    "tests/test_tlru.py::TLRUCacheTest::test_missing_getsizeof",
+    "tests/test_tlru.py::TLRUCacheTest::test_pickle"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-07",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 6,
+   "missed": [
+    "tests/test_tlru.py::TLRUCacheTest::test_deepcopy",
+    "tests/test_tlru.py::TLRUCacheTest::test_deepcopy_maxsize",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_deepcopy_timer",
+    "tests/test_ttl.py::TTLCacheTest::test_deepcopy",
+    "tests/test_ttl.py::TTLCacheTest::test_deepcopy_maxsize",
+    "tests/test_ttl.py::TTLCacheTest::test_timed_deepcopy_timer"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-08",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 6,
+   "missed": [
+    "tests/test_tlru.py::TLRUCacheTest::test_pickle",
+    "tests/test_tlru.py::TLRUCacheTest::test_pickle_maxsize",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_pickle_expire",
+    "tests/test_ttl.py::TTLCacheTest::test_pickle",
+    "tests/test_ttl.py::TTLCacheTest::test_pickle_maxsize",
+    "tests/test_ttl.py::TTLCacheTest::test_timed_pickle_expire"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-09",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 26,
+   "missed": [
+    "tests/test_tlru.py::TLRUCacheTest::test_timed",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_clear",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_copy",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_deepcopy_timer",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_expire",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_expire_implicit",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_iter_atomic",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_iter_expired",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_pickle_expire",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_timer",
+    "tests/test_tlru.py::TLRUCacheTest::test_timed_tuple_key",
+    "tests/test_tlru.py::TLRUCacheTest::test_tlru_copy",
+    "tests/test_tlru.py::TLRUCacheTest::test_ttu",
+    "tests/test_tlru.py::TLRUCacheTest::test_ttu_heap_cleanup",
+    "tests/test_tlru.py::TLRUCacheTest::test_ttu_reverse_insert",
+    "tests/test_ttl.py::TTLCacheTest::test_timed",
+    "tests/test_ttl.py::TTLCacheTest::test_timed_clear",
+    "tests/test_ttl.py::TTLCacheTest::test_timed_copy",
+    "tests/test_ttl.py::TTLCacheTest::test_timed_deepcopy_timer",
+    "tests/test_ttl.py::TTLCacheTest::test_timed_expire"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-10",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "tests/test_rr.py::RRCacheTest::test_rr",
+    "tests/test_rr.py::RRCacheTest::test_rr_default_choice"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-11",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tests/test_ttl.py::TTLCacheTest::test_ttl"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-12",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "c-ts-13",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 86,
+   "missed": [
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_cond_error_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_cond_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_lock_cond_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_lock_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_method",
+    "tests/test_cached.py::CacheWrapperTest::test_stacked_decorators",
+    "tests/test_cached.py::CacheWrapperTest::test_zero_size_cache_decorator_cond_info",
+    "tests/test_cached.py::CacheWrapperTest::test_zero_size_cache_decorator_info",
+    "tests/test_cached.py::CacheWrapperTest::test_zero_size_cache_decorator_lock_info",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_cond_error_info",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_info",
+    "tests/test_cached.py::DictTest::test_decorator_cond_error_info",
+    "tests/test_cached.py::DictTest::test_decorator_info",
+    "tests/test_cached.py::InvalidCacheTest::test_decorator_info_no_len",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorated_override",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_error_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_deepcopy_super",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_info"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-14",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 3,
+   "missed": [
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_repr",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_repr",
+    "tests/test_cached.py::DictTest::test_decorator_repr"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-15",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "tests/test_cached.py::PickleTest::test_pickle",
+    "tests/test_cached.py::PickleTest::test_pickle_method"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-16",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 66,
+   "missed": [
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_cond_error_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_cond_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_lock_cond_info",
+    "tests/test_cached.py::CacheWrapperTest::test_zero_size_cache_decorator_cond_info",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_cond_error_info",
+    "tests/test_cached.py::DictTest::test_decorator_cond_error_info",
+    "tests/test_func.py::FIFODecoratorTest::test_decorator",
+    "tests/test_func.py::FIFODecoratorTest::test_decorator_clear",
+    "tests/test_func.py::FIFODecoratorTest::test_decorator_lock",
+    "tests/test_func.py::FIFODecoratorTest::test_decorator_method",
+    "tests/test_func.py::FIFODecoratorTest::test_decorator_needs_rlock",
+    "tests/test_func.py::FIFODecoratorTest::test_decorator_nocache",
+    "tests/test_func.py::FIFODecoratorTest::test_decorator_typed",
+    "tests/test_func.py::FIFODecoratorTest::test_decorator_unbound",
+    "tests/test_func.py::FIFODecoratorTest::test_decorator_user_function",
+    "tests/test_func.py::FIFODecoratorTest::test_method_typed",
+    "tests/test_func.py::FIFODecoratorTest::test_stacked_decorators",
+    "tests/test_func.py::LFUDecoratorTest::test_decorator",
+    "tests/test_func.py::LFUDecoratorTest::test_decorator_clear",
+    "tests/test_func.py::LFUDecoratorTest::test_decorator_lock"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-17",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 10,
+   "missed": [
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_deepcopy_super",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle_aliased",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle_super",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_deepcopy_super",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle_aliased",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle_info",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle_super"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-18",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 25,
+   "missed": [
+    "tests/test_cachedmethod.py::CacheMethodTest::test_cond_nospace",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_cond_pending_keyword",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_attributes",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_clear",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_error",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_error_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_lock_cond_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle_info",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_attributes",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_cond",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_cond_clear",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_cond_error",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_cond_error_info",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_cond_info",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_lock_cond_info",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle_info"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-19",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_lock_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_lock_nospace",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_lock_info",
+    "tests/test_threading.py::ThreadingTest::test_cachedmethod_lock"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-20",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 33,
+   "missed": [
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_clear_cond",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_cond",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_cond_error",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_lock_cond",
+    "tests/test_cached.py::CacheWrapperTest::test_zero_size_cache_decorator_cond",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_clear_cond",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_cond",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_cond_error",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_lock_cond",
+    "tests/test_cached.py::DictTest::test_decorator_clear_cond",
+    "tests/test_cached.py::DictTest::test_decorator_cond",
+    "tests/test_cached.py::DictTest::test_decorator_cond_error",
+    "tests/test_cached.py::DictTest::test_decorator_lock_cond",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_cond_nospace",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_cond_pending_keyword",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_clear",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_error",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_cond"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-21",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 86,
+   "expected": 6,
+   "missed": [],
+   "extra": [
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_cond_error_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_cond_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_lock_cond_info",
+    "tests/test_cached.py::CacheWrapperTest::test_decorator_method",
+    "tests/test_cached.py::CacheWrapperTest::test_stacked_decorators",
+    "tests/test_cached.py::CacheWrapperTest::test_zero_size_cache_decorator_cond_info",
+    "tests/test_cached.py::CacheWrapperTest::test_zero_size_cache_decorator_info",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_cond_error_info",
+    "tests/test_cached.py::CustomCacheTest::test_decorator_info",
+    "tests/test_cached.py::DictTest::test_decorator_cond_error_info",
+    "tests/test_cached.py::DictTest::test_decorator_info",
+    "tests/test_cached.py::InvalidCacheTest::test_decorator_info_no_len",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorated_override",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_error_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_cond_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_deepcopy_super",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_lock_cond_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle_info"
+   ]
+  },
+  {
+   "id": "c-ts-22",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 23,
+   "missed": [
+    "tests/test_cachedmethod.py::CacheMethodTest::test_cond_pending_keyword",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorated_override",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_different_names",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_immutable_dict",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_same_name",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_slots",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_wrapper_error",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_multilevel_override",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_self_keyword",
+    "tests/test_cachedmethod.py::DecoratedMethodTest::test_outer_decorator",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_different_names",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_immutable_dict",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_same_name",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_slots",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_wrapper_error",
+    "tests/test_cachedmethod.py::UnboundMethodTest::test_class_call_after_delete",
+    "tests/test_cachedmethod.py::UnboundMethodTest::test_class_call_keyword_receiver",
+    "tests/test_threading.py::ThreadingTest::test_cachedmethod_cond",
+    "tests/test_threading.py::ThreadingTest::test_cachedmethod_cond_recursion",
+    "tests/test_threading.py::ThreadingTest::test_cachedmethod_cond_recursive_error"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-23",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 3,
+   "missed": [
+    "tests/test_cachedmethod.py::DecoratedMethodTest::test_classmethod",
+    "tests/test_cachedmethod.py::DecoratedMethodTest::test_outer_decorator",
+    "tests/test_cachedmethod.py::DecoratedMethodTest::test_property"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-24",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 11,
+   "missed": [
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_deepcopy_super",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle_aliased",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle_info",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_pickle_super",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_deepcopy_super",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle_aliased",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle_info",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_pickle_super",
+    "tests/test_cachedmethod.py::UnboundMethodTest::test_class_access_pickle"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-25",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_immutable_dict",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_slots",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_immutable_dict",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_slots"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-26",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "tests/test_cachedmethod.py::UnboundMethodTest::test_class_call_keyword_receiver",
+    "tests/test_cachedmethod.py::UnboundMethodTest::test_class_call_without_instance"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-27",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tests/test_cachedmethod.py::UnboundMethodTest::test_class_access_alias"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-28",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "tests/test_func.py::TTLDecoratorTest::test_decorator_unbound",
+    "tests/test_func.py::TTLDecoratorTest::test_ttl_expire_unbound"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-29",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 11,
+   "missed": [
+    "tests/test_func.py::RRDecoratorTest::test_decorator",
+    "tests/test_func.py::RRDecoratorTest::test_decorator_clear",
+    "tests/test_func.py::RRDecoratorTest::test_decorator_lock",
+    "tests/test_func.py::RRDecoratorTest::test_decorator_method",
+    "tests/test_func.py::RRDecoratorTest::test_decorator_needs_rlock",
+    "tests/test_func.py::RRDecoratorTest::test_decorator_nocache",
+    "tests/test_func.py::RRDecoratorTest::test_decorator_typed",
+    "tests/test_func.py::RRDecoratorTest::test_decorator_unbound",
+    "tests/test_func.py::RRDecoratorTest::test_decorator_user_function",
+    "tests/test_func.py::RRDecoratorTest::test_stacked_decorators"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-30",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 6,
+   "missed": [
+    "tests/test_cachedmethod.py::CacheMethodTest::test_decorator_typed",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_multilevel_override",
+    "tests/test_cachedmethod.py::CacheMethodTest::test_nospace",
+    "tests/test_cachedmethod.py::DictMethodTest::test_decorator_typed",
+    "tests/test_cachedmethod.py::WeakRefMethodTest::test_weakref",
+    "tests/test_keys.py::CacheKeysTest::test_typedmethodkey"
+   ],
+   "extra": []
+  },
+  {
+   "id": "c-ts-31",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 14,
+   "missed": [
+    "tests/test_func.py::FIFODecoratorTest::test_decorator_typed",
+    "tests/test_func.py::FIFODecoratorTest::test_stacked_decorators",
+    "tests/test_func.py::LFUDecoratorTest::test_decorator_typed",
+    "tests/test_func.py::LFUDecoratorTest::test_stacked_decorators",
+    "tests/test_func.py::LRUDecoratorTest::test_decorator_typed",
+    "tests/test_func.py::LRUDecoratorTest::test_stacked_decorators",
+    "tests/test_func.py::RRDecoratorTest::test_decorator_typed",
+    "tests/test_func.py::RRDecoratorTest::test_stacked_decorators",
+    "tests/test_func.py::TTLDecoratorTest::test_decorator_typed",
+    "tests/test_func.py::TTLDecoratorTest::test_stacked_decorators",
+    "tests/test_keys.py::CacheKeysTest::test_typedkey"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-def-01",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-02",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-03",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-04",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-05",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-06",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-07",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-08",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-09",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-10",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-12",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-13",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-14",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-15",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-16",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-18",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-19",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-20",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-21",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-22",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-23",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-24",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-25",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-26",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-27",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-28",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-29",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-def-30",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-01",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-02",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-03",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tabulate/__init__.py::_build_line"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-04",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tabulate/__init__.py::_build_line"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-05",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tabulate/__init__.py::_build_row"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-06",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tabulate/__init__.py::_build_line"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-07",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "tabulate/__init__.py::_build_line",
+    "tabulate/__init__.py::_build_row"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-08",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-09",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tabulate/__init__.py::_build_row"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-10",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-12",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 4,
+   "expected": 3,
+   "missed": [],
+   "extra": [
+    "test/test_api.py::test_simple_separated_format_signature"
+   ]
+  },
+  {
+   "id": "t-cr-13",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-14",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-15",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-16",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-17",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-18",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "tabulate/__init__.py::_align_column"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-19",
+   "found_symbol": true,
+   "tp": 7,
+   "predicted": 7,
+   "expected": 7,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-20",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "tabulate/__init__.py::_align_column",
+    "tabulate/__init__.py::_align_column_multiline_width",
+    "tabulate/__init__.py::_multiline_width",
+    "tabulate/__init__.py::tabulate"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-21",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-22",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-23",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 6,
+   "expected": 6,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-24",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-25",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-26",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-27",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-28",
+   "found_symbol": true,
+   "tp": 8,
+   "predicted": 8,
+   "expected": 8,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-29",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-30",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 2,
+   "missed": [
+    "tabulate/__init__.py::_format_table"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-31",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-32",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-33",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-34",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "test/test_output.py::test_html",
+    "test/test_output.py::test_html_headerless",
+    "test/test_output.py::test_unsafehtml",
+    "test/test_output.py::test_unsafehtml_headerless"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-cr-35",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-36",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-37",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-38",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-cr-39",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-01",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-02",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-03",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-04",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-05",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-06",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-07",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-08",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-09",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-10",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-11",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-12",
+   "found_symbol": true,
+   "tp": 5,
+   "predicted": 5,
+   "expected": 5,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-13",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-14",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-15",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 1,
+   "missed": [
+    "tabulate/__init__.py::_visible_width"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ce-16",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-17",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-18",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 8,
+   "missed": [
+    "tabulate/__init__.py::_padboth",
+    "tabulate/__init__.py::_padleft",
+    "tabulate/__init__.py::_padnone",
+    "tabulate/__init__.py::_padright",
+    "tabulate/__init__.py::_visible_width"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ce-19",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-20",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-21",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 4,
+   "missed": [
+    "tabulate/__init__.py::_align_header"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ce-22",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-23",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-24",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 4,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-25",
+   "found_symbol": true,
+   "tp": 15,
+   "predicted": 15,
+   "expected": 16,
+   "missed": [
+    "tabulate/__init__.py::_visible_width"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ce-26",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-27",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 7,
+   "missed": [
+    "tabulate/__init__.py::_asciidoc_row",
+    "tabulate/__init__.py::_html_row_with_attrs",
+    "tabulate/__init__.py::_latex_row",
+    "tabulate/__init__.py::_mediawiki_row_with_attrs",
+    "tabulate/__init__.py::_moin_row_with_attrs",
+    "tabulate/__init__.py::_textile_row_with_attrs"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ce-28",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-29",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-30",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 6,
+   "missed": [
+    "tabulate/__init__.py::_asciidoc_row",
+    "tabulate/__init__.py::_grid_line_with_colons",
+    "tabulate/__init__.py::_html_begin_table_without_header",
+    "tabulate/__init__.py::_latex_line_begin_tabular",
+    "tabulate/__init__.py::_pipe_line_with_colons"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ce-31",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-32",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 5,
+   "missed": [
+    "tabulate/__init__.py::_append_basic_row",
+    "tabulate/__init__.py::_pad_row"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ce-33",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-34",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-35",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 0,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-36",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-37",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 3,
+   "expected": 3,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-38",
+   "found_symbol": true,
+   "tp": 2,
+   "predicted": 2,
+   "expected": 2,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ce-39",
+   "found_symbol": true,
+   "tp": 1,
+   "predicted": 1,
+   "expected": 1,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ts-01",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 7,
+   "missed": [
+    "test/test_cli.py::test_script_floatfmt_option",
+    "test/test_cli.py::test_script_format_option",
+    "test/test_cli.py::test_script_from_file_to_file",
+    "test/test_cli.py::test_script_from_file_to_stdout",
+    "test/test_cli.py::test_script_from_stdin_to_stdout",
+    "test/test_cli.py::test_script_header_option",
+    "test/test_cli.py::test_script_sep_option"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-02",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 5,
+   "missed": [
+    "test/test_output.py::test_pipe",
+    "test/test_output.py::test_pipe_headerless",
+    "test/test_regression.py::test_88_256_ANSI_color_codes",
+    "test/test_regression.py::test_ansi_color_in_table_cells",
+    "test/test_regression.py::test_empty_pipe_table_with_columns"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-03",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "test/test_output.py::test_mediawiki",
+    "test/test_output.py::test_mediawiki_headerless"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-04",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 3,
+   "missed": [
+    "test/test_output.py::test_textile",
+    "test/test_output.py::test_textile_with_center_align",
+    "test/test_output.py::test_textile_with_header"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-05",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "test/test_output.py::test_html_headerless",
+    "test/test_output.py::test_unsafehtml_headerless"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-06",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "test/test_output.py::test_moinmoin",
+    "test/test_output.py::test_moinmoin_headerless"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-07",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 6,
+   "missed": [
+    "test/test_output.py::test_latex",
+    "test/test_output.py::test_latex_booktabs",
+    "test/test_output.py::test_latex_booktabs_headerless",
+    "test/test_output.py::test_latex_headerless",
+    "test/test_output.py::test_latex_raw",
+    "test/test_regression.py::test_latex_escape_special_chars"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-08",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "test/test_output.py::test_asciidoc",
+    "test/test_output.py::test_asciidoc_headerless"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-09",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 6,
+   "missed": [
+    "test/test_output.py::test_latex",
+    "test/test_output.py::test_latex_booktabs",
+    "test/test_output.py::test_latex_booktabs_headerless",
+    "test/test_output.py::test_latex_headerless",
+    "test/test_output.py::test_latex_raw",
+    "test/test_regression.py::test_latex_escape_special_chars"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-10",
+   "found_symbol": true,
+   "tp": 8,
+   "predicted": 274,
+   "expected": 8,
+   "missed": [],
+   "extra": [
+    "test/test_api.py::test_tabulate_signature",
+    "test/test_input.py::test_dict_like",
+    "test/test_input.py::test_iterable_of_iterables",
+    "test/test_input.py::test_iterable_of_iterables_firstrow",
+    "test/test_input.py::test_iterable_of_iterables_headers",
+    "test/test_input.py::test_list_bytes",
+    "test/test_input.py::test_list_of_dicts",
+    "test/test_input.py::test_list_of_dicts_firstrow",
+    "test/test_input.py::test_list_of_dicts_keys",
+    "test/test_input.py::test_list_of_dicts_with_dict_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_list_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_missing_keys",
+    "test/test_input.py::test_list_of_lists",
+    "test/test_input.py::test_list_of_lists_firstrow",
+    "test/test_input.py::test_list_of_lists_keys",
+    "test/test_input.py::test_list_of_namedtuples",
+    "test/test_input.py::test_list_of_namedtuples_keys",
+    "test/test_input.py::test_list_of_ordereddicts",
+    "test/test_input.py::test_list_of_userdicts",
+    "test/test_input.py::test_list_of_userdicts_keys"
+   ]
+  },
+  {
+   "id": "t-ts-11",
+   "found_symbol": true,
+   "tp": 3,
+   "predicted": 4,
+   "expected": 3,
+   "missed": [],
+   "extra": [
+    "test/test_api.py::test_simple_separated_format_signature"
+   ]
+  },
+  {
+   "id": "t-ts-12",
+   "found_symbol": true,
+   "tp": 26,
+   "predicted": 274,
+   "expected": 27,
+   "missed": [
+    "test/test_internal.py::test_align_column_multiline"
+   ],
+   "extra": [
+    "test/test_api.py::test_tabulate_signature",
+    "test/test_input.py::test_dict_like",
+    "test/test_input.py::test_iterable_of_iterables",
+    "test/test_input.py::test_iterable_of_iterables_firstrow",
+    "test/test_input.py::test_iterable_of_iterables_headers",
+    "test/test_input.py::test_list_bytes",
+    "test/test_input.py::test_list_of_dicts",
+    "test/test_input.py::test_list_of_dicts_firstrow",
+    "test/test_input.py::test_list_of_dicts_keys",
+    "test/test_input.py::test_list_of_dicts_with_dict_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_list_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_missing_keys",
+    "test/test_input.py::test_list_of_lists",
+    "test/test_input.py::test_list_of_lists_firstrow",
+    "test/test_input.py::test_list_of_lists_keys",
+    "test/test_input.py::test_list_of_namedtuples",
+    "test/test_input.py::test_list_of_namedtuples_keys",
+    "test/test_input.py::test_list_of_ordereddicts",
+    "test/test_input.py::test_list_of_userdicts",
+    "test/test_input.py::test_list_of_userdicts_keys"
+   ]
+  },
+  {
+   "id": "t-ts-13",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 2,
+   "missed": [
+    "test/test_internal.py::test_align_column_none",
+    "test/test_output.py::test_unaligned_separated"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-14",
+   "found_symbol": true,
+   "tp": 78,
+   "predicted": 279,
+   "expected": 78,
+   "missed": [],
+   "extra": [
+    "test/test_api.py::test_tabulate_signature",
+    "test/test_input.py::test_dict_like",
+    "test/test_input.py::test_iterable_of_iterables",
+    "test/test_input.py::test_iterable_of_iterables_firstrow",
+    "test/test_input.py::test_iterable_of_iterables_headers",
+    "test/test_input.py::test_list_bytes",
+    "test/test_input.py::test_list_of_dicts",
+    "test/test_input.py::test_list_of_dicts_firstrow",
+    "test/test_input.py::test_list_of_dicts_keys",
+    "test/test_input.py::test_list_of_dicts_with_dict_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_list_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_missing_keys",
+    "test/test_input.py::test_list_of_lists",
+    "test/test_input.py::test_list_of_lists_firstrow",
+    "test/test_input.py::test_list_of_lists_keys",
+    "test/test_input.py::test_list_of_namedtuples",
+    "test/test_input.py::test_list_of_namedtuples_keys",
+    "test/test_input.py::test_list_of_ordereddicts",
+    "test/test_input.py::test_list_of_userdicts",
+    "test/test_input.py::test_list_of_userdicts_keys"
+   ]
+  },
+  {
+   "id": "t-ts-15",
+   "found_symbol": true,
+   "tp": 6,
+   "predicted": 274,
+   "expected": 6,
+   "missed": [],
+   "extra": [
+    "test/test_api.py::test_tabulate_signature",
+    "test/test_input.py::test_dict_like",
+    "test/test_input.py::test_iterable_of_iterables",
+    "test/test_input.py::test_iterable_of_iterables_firstrow",
+    "test/test_input.py::test_iterable_of_iterables_headers",
+    "test/test_input.py::test_list_bytes",
+    "test/test_input.py::test_list_of_dicts",
+    "test/test_input.py::test_list_of_dicts_firstrow",
+    "test/test_input.py::test_list_of_dicts_keys",
+    "test/test_input.py::test_list_of_dicts_with_dict_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_list_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_missing_keys",
+    "test/test_input.py::test_list_of_lists",
+    "test/test_input.py::test_list_of_lists_firstrow",
+    "test/test_input.py::test_list_of_lists_keys",
+    "test/test_input.py::test_list_of_namedtuples",
+    "test/test_input.py::test_list_of_namedtuples_keys",
+    "test/test_input.py::test_list_of_ordereddicts",
+    "test/test_input.py::test_list_of_userdicts",
+    "test/test_input.py::test_list_of_userdicts_keys"
+   ]
+  },
+  {
+   "id": "t-ts-16",
+   "found_symbol": true,
+   "tp": 24,
+   "predicted": 281,
+   "expected": 24,
+   "missed": [],
+   "extra": [
+    "test/test_api.py::test_tabulate_signature",
+    "test/test_input.py::test_dict_like",
+    "test/test_input.py::test_iterable_of_iterables",
+    "test/test_input.py::test_iterable_of_iterables_firstrow",
+    "test/test_input.py::test_iterable_of_iterables_headers",
+    "test/test_input.py::test_list_bytes",
+    "test/test_input.py::test_list_of_dicts",
+    "test/test_input.py::test_list_of_dicts_firstrow",
+    "test/test_input.py::test_list_of_dicts_keys",
+    "test/test_input.py::test_list_of_dicts_with_dict_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_list_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_missing_keys",
+    "test/test_input.py::test_list_of_lists",
+    "test/test_input.py::test_list_of_lists_firstrow",
+    "test/test_input.py::test_list_of_lists_keys",
+    "test/test_input.py::test_list_of_namedtuples",
+    "test/test_input.py::test_list_of_namedtuples_keys",
+    "test/test_input.py::test_list_of_ordereddicts",
+    "test/test_input.py::test_list_of_userdicts",
+    "test/test_input.py::test_list_of_userdicts_keys"
+   ]
+  },
+  {
+   "id": "t-ts-17",
+   "found_symbol": true,
+   "tp": 84,
+   "predicted": 281,
+   "expected": 84,
+   "missed": [],
+   "extra": [
+    "test/test_api.py::test_tabulate_signature",
+    "test/test_input.py::test_dict_like",
+    "test/test_input.py::test_iterable_of_iterables",
+    "test/test_input.py::test_iterable_of_iterables_firstrow",
+    "test/test_input.py::test_iterable_of_iterables_headers",
+    "test/test_input.py::test_list_bytes",
+    "test/test_input.py::test_list_of_dicts",
+    "test/test_input.py::test_list_of_dicts_firstrow",
+    "test/test_input.py::test_list_of_dicts_keys",
+    "test/test_input.py::test_list_of_dicts_with_dict_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_list_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_missing_keys",
+    "test/test_input.py::test_list_of_lists",
+    "test/test_input.py::test_list_of_lists_firstrow",
+    "test/test_input.py::test_list_of_lists_keys",
+    "test/test_input.py::test_list_of_namedtuples",
+    "test/test_input.py::test_list_of_namedtuples_keys",
+    "test/test_input.py::test_list_of_ordereddicts",
+    "test/test_input.py::test_list_of_userdicts",
+    "test/test_input.py::test_list_of_userdicts_keys"
+   ]
+  },
+  {
+   "id": "t-ts-18",
+   "found_symbol": true,
+   "tp": 77,
+   "predicted": 274,
+   "expected": 77,
+   "missed": [],
+   "extra": [
+    "test/test_api.py::test_tabulate_signature",
+    "test/test_input.py::test_dict_like",
+    "test/test_input.py::test_iterable_of_iterables",
+    "test/test_input.py::test_iterable_of_iterables_firstrow",
+    "test/test_input.py::test_iterable_of_iterables_headers",
+    "test/test_input.py::test_list_bytes",
+    "test/test_input.py::test_list_of_dicts",
+    "test/test_input.py::test_list_of_dicts_firstrow",
+    "test/test_input.py::test_list_of_dicts_keys",
+    "test/test_input.py::test_list_of_dicts_with_dict_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_list_of_headers",
+    "test/test_input.py::test_list_of_dicts_with_missing_keys",
+    "test/test_input.py::test_list_of_lists",
+    "test/test_input.py::test_list_of_lists_firstrow",
+    "test/test_input.py::test_list_of_lists_keys",
+    "test/test_input.py::test_list_of_namedtuples",
+    "test/test_input.py::test_list_of_namedtuples_keys",
+    "test/test_input.py::test_list_of_ordereddicts",
+    "test/test_input.py::test_list_of_userdicts",
+    "test/test_input.py::test_list_of_userdicts_keys"
+   ]
+  },
+  {
+   "id": "t-ts-19",
+   "found_symbol": true,
+   "tp": 4,
+   "predicted": 4,
+   "expected": 4,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "id": "t-ts-20",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 4,
+   "missed": [
+    "test/test_output.py::test_html",
+    "test/test_output.py::test_html_headerless",
+    "test/test_output.py::test_unsafehtml",
+    "test/test_output.py::test_unsafehtml_headerless"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-21",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 15,
+   "missed": [
+    "test/test_internal.py::test_wrap_text_to_colwidths",
+    "test/test_internal.py::test_wrap_text_to_numbers",
+    "test/test_internal.py::test_wrap_text_wide_chars",
+    "test/test_output.py::test_break_long_words",
+    "test/test_output.py::test_break_on_hyphens",
+    "test/test_output.py::test_maxcolwidth_honor_disable_parsenum",
+    "test/test_output.py::test_plain_maxheadercolwidths_autowraps",
+    "test/test_textwrapper.py::test_wrap_color_line_longword",
+    "test/test_textwrapper.py::test_wrap_color_line_multiple_escapes",
+    "test/test_textwrapper.py::test_wrap_datetime",
+    "test/test_textwrapper.py::test_wrap_longword_non_wide",
+    "test/test_textwrapper.py::test_wrap_mixed_string",
+    "test/test_textwrapper.py::test_wrap_multiword_non_wide",
+    "test/test_textwrapper.py::test_wrap_multiword_non_wide_with_hypens",
+    "test/test_textwrapper.py::test_wrap_wide_char_longword"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-22",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 34,
+   "missed": [
+    "test/test_internal.py::test_wrap_text_to_colwidths",
+    "test/test_internal.py::test_wrap_text_to_colwidths_colors_wide_char",
+    "test/test_internal.py::test_wrap_text_to_colwidths_multi_ansi_colors_full_cell",
+    "test/test_internal.py::test_wrap_text_to_colwidths_multi_ansi_colors_in_subset",
+    "test/test_internal.py::test_wrap_text_to_colwidths_single_ansi_colors_full_cell",
+    "test/test_internal.py::test_wrap_text_to_numbers",
+    "test/test_internal.py::test_wrap_text_wide_chars",
+    "test/test_output.py::test_break_long_words",
+    "test/test_output.py::test_break_on_hyphens",
+    "test/test_output.py::test_maxcolwidth_honor_disable_parsenum",
+    "test/test_output.py::test_maxcolwidth_pad_tailing_widths",
+    "test/test_output.py::test_maxcolwidth_single_value",
+    "test/test_output.py::test_plain_maxcolwidth_autowraps",
+    "test/test_output.py::test_plain_maxcolwidth_autowraps_wide_chars",
+    "test/test_output.py::test_plain_maxcolwidth_autowraps_with_sep",
+    "test/test_output.py::test_plain_maxheadercolwidths_autowraps",
+    "test/test_regression.py::test_empty_table_with_maxheadercolwidths",
+    "test/test_regression.py::test_maxcolwidths_accepts_list_or_tuple",
+    "test/test_regression.py::test_preserve_line_breaks_with_maxcolwidths",
+    "test/test_textwrapper.py::test_wrap_color_in_single_line"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-23",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 7,
+   "missed": [
+    "test/test_cli.py::test_script_floatfmt_option",
+    "test/test_cli.py::test_script_format_option",
+    "test/test_cli.py::test_script_from_file_to_file",
+    "test/test_cli.py::test_script_from_file_to_stdout",
+    "test/test_cli.py::test_script_from_stdin_to_stdout",
+    "test/test_cli.py::test_script_header_option",
+    "test/test_cli.py::test_script_sep_option"
+   ],
+   "extra": []
+  },
+  {
+   "id": "t-ts-24",
+   "found_symbol": true,
+   "tp": 0,
+   "predicted": 0,
+   "expected": 7,
+   "missed": [
+    "test/test_cli.py::test_script_floatfmt_option",
+    "test/test_cli.py::test_script_format_option",
+    "test/test_cli.py::test_script_from_file_to_file",
+    "test/test_cli.py::test_script_from_file_to_stdout",
+    "test/test_cli.py::test_script_from_stdin_to_stdout",
+    "test/test_cli.py::test_script_header_option",
+    "test/test_cli.py::test_script_sep_option"
+   ],
+   "extra": []
+  }
+ ],
+ "note": "Holdout v1 rescored after the pytest-id fix (inherited test methods reported under each collected subclass). That fix was found while reading this holdout's misses, so this file is NOT a blind result; holdout-blind.json is."
+}

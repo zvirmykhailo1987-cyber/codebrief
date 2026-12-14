@@ -1,0 +1,92 @@
+{
+ "simulation": "a month of a five-person team on one shared store (scripts/simulate.py)",
+ "source": "toolz (pinned corpus), package directory only",
+ "seed": 7,
+ "days": 20,
+ "machine": {
+  "python": "3.12.10",
+  "os": "Windows"
+ },
+ "initial_index": {
+  "files": 31,
+  "symbols": 517,
+  "edges": 1183,
+  "ms": 184.1
+ },
+ "edits": {
+  "add-module": 22,
+  "add-fn": 60,
+  "body": 152,
+  "delete": 7
+ },
+ "reindex_ms": {
+  "switch": {
+   "n": 100,
+   "p50": 68.4,
+   "p95": 103.4,
+   "max": 133.9
+  },
+  "edit-reindex": {
+   "n": 241,
+   "p50": 73.0,
+   "p95": 106.9,
+   "max": 163.6
+  }
+ },
+ "files_parsed_vs_reused": {
+  "switch": {
+   "parsed": 0,
+   "reused": 3800
+  },
+  "edit-reindex": {
+   "parsed": 234,
+   "reused": 8998
+  }
+ },
+ "query_ms": {
+  "impact": {
+   "n": 300,
+   "p50": 0.02,
+   "p95": 0.1,
+   "max": 0.29
+  },
+  "callers": {
+   "n": 300,
+   "p50": 0.01,
+   "p95": 0.02,
+   "max": 0.06
+  },
+  "pack": {
+   "n": 100,
+   "p50": 43.05,
+   "p95": 142.59,
+   "max": 227.6
+  },
+  "review": {
+   "n": 100,
+   "p50": 1.4,
+   "p95": 2.14,
+   "max": 4.82
+  }
+ },
+ "review_risk": {
+  "medium": 76,
+  "low": 5,
+  "high": 19
+ },
+ "incremental_equals_full_index": {
+  "checks": 85,
+  "mismatches": 0,
+  "examples": []
+ },
+ "errors": 0,
+ "cache": {
+  "blobs": 264,
+  "db_kb": 2636
+ },
+ "wall_s": 58.4,
+ "notes": [
+  "Edits are synthetic and seeded; this measures mechanics (cache reuse, consistency, latency), not usefulness.",
+  "Timings are from one machine with other work running; compare counts, not milliseconds."
+ ]
+}

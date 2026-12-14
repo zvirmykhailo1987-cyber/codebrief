@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}{{ repo }}{% endblock %}
+{% block content %}
+<div class="head">
+  <div>
+    <p class="crumbs"><a href="/">Repositories</a><span>/</span><span>{{ repo }}</span></p>
+    <h1>{{ repo }}</h1>
+    <p class="lead">Snapshot <code>{{ info.snapshot[:12] }}</code>, indexed {{ info.indexed_at | ago }}.
+      {% if info.stats.unchanged %}Nothing had changed since the previous index.{% else %}{{ info.stats.parsed | default(0) | num }} files parsed, {{ info.stats.reused | default(0) | num }} reused from the cache.{% endif %}</p>
+  </div>
+  <form class="bar" method="get" action="/r/{{ repo }}/search" role="search">
+    <label class="field">Find a symbol<input type="search" name="q" placeholder="name, Class.method or module" required></label>
+    <button class="btn primary" type="submit">{{ m.icon('search') }}Find</button>
+  </form>
+</div>
+
+<div class="grid g4">
+  <div class="card kpi"><div class="v">{{ stats.files | num }}</div><div class="l">source files{% if stats.skipped %}, {{ stats.skipped }} skipped{% endif %}</div></div>
+  <div class="card kpi"><div class="v">{{ stats.symbols | num }}</div><div class="l">functions, classes, methods ({{ stats.tests | num }} tests)</div></div>
+  <div class="card kpi"><div class="v">{{ stats.calls | num }}</div><div class="l">call edges</div></div>
+  <div class="card kpi"><div class="v accent">{{ stats.resolved | pct }}</div><div class="l">of call edges resolved (the rest are name matches)</div></div>
+</div>
+
+<section>
+  <h2>How the call edges were found</h2>
+  <p class="sub">Copper bars are resolved; grey bars are name matches, kept with lower confidence and shown dashed in the graph.</p>
+  <div class="card">
+    {% if chart.rows %}{{ m.hchart(chart.rows, chart.vmax, 'call edges', title='Call edges by how they were resolved') }}{% else %}{{ m.empty('No call edges in this repository.', 'route', '', '') }}{% endif %}
+  </div>
+</section>
+
+<section>
+  <h2>Most called symbols</h2>
+  <p class="sub">The hubs: a change here reaches the most code. "Tests" counts tests that reach the symbol through calls.</p>
+  {% if hubs %}
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Symbol</th><th>Defined at</th><th class="n">Direct callers</th><th class="n">Tests reaching it</th></tr></thead>
+      <tbody>
+      {% for h in hubs %}
+        <tr>
+          <td class="sym"><span class="kind">{{ h.n.kind }}</span> {{ m.sym(repo, h.n, true) }}</td>
+          <td class="t muted">{{ h.n.path }}:{{ h.n.line }}</td>
+          <td class="n">{{ h.callers | num }}</td>
+          <td class="n">{% if h.tests %}{{ h.tests | num }}{% else %}<span class="chip gap">{{ m.icon('alert') }}none</span>{% endif %}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}<div class="card">{{ m.empty('No functions or classes found.', 'doc', '', '') }}</div>{% endif %}
+</section>
+
+{% if errors %}
+<section>
+  <h2>Files that did not parse</h2>
+  <p class="sub">They are skipped; everything else is indexed.</p>
+  <ul class="list card">{% for path, err in errors %}<li><span class="t">{{ path }}</span><span class="small muted">{{ err }}</span></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,25 @@
+{
+  "description": "codebrief: incremental re-index at session start (project folders only); a non-blocking graph hint before Grep, Glob and Read. CODEBRIEF_HINTS=off silences the hint, CODEBRIEF_AUTO_INDEX=off the re-index. If the codebrief command is missing the hooks say so once and do nothing.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v codebrief >/dev/null 2>&1; then codebrief hook session-start; else echo '{\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"codebrief plugin: the codebrief command is not on PATH, so its hooks and MCP tools are off. Install the package (README, Install) and restart the session.\"}}'; fi",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Grep|Glob|Read",
+        "hooks": [
+          { "type": "command", "command": "command -v codebrief >/dev/null 2>&1 && codebrief hook pre-tool || true", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

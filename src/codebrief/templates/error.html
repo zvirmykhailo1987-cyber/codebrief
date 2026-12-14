@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ status }}{% endblock %}
+{% block content %}
+<div class="card" data-state="error">
+  <div class="empty">{{ m.icon('alert') }}
+    <h1>{% if status == 404 %}Not found{% elif status == 429 %}Slow down{% elif status == 413 %}Too large{% elif status == 403 %}Not allowed{% else %}Something went wrong{% endif %}</h1>
+    <p class="more">{{ detail }}</p>
+    <p class="more"><a class="btn" href="/">Back to repositories</a></p>
+  </div>
+</div>
+{% endblock %}

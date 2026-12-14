@@ -1,0 +1,58 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Mykhailo Zvir
+# Multi-repo service: the API enqueues index jobs (POST /api/jobs), workers index them, PostgreSQL keeps the
+# graph and the job state, Redis wakes the workers. Repositories to index are mounted read-only under /repos.
+#   docker compose up -d --build --scale worker=2
+#   scripts/e2e_check.py --compose   (enqueue, kill a worker mid-job, check recovery)
+name: codebrief
+
+x-app: &app
+  build: .
+  image: codebrief:local
+  read_only: true
+  tmpfs: ["/tmp:size=256m"]
+  cap_drop: ["ALL"]
+  security_opt: ["no-new-privileges:true"]
+  environment:
+    CODEBRIEF_DB: postgresql://codebrief:codebrief@postgres:5432/codebrief
+    CODEBRIEF_REDIS: redis://redis:6379/0
+    CODEBRIEF_ROOTS: /repos
+    CODEBRIEF_LEASE_S: "6"
+    CODEBRIEF_JOB_DELAY: ${CODEBRIEF_JOB_DELAY:-0}
+  volumes:
+    - ${CODEBRIEF_REPOS:-./tests/fixtures}:/repos:ro
+  depends_on:
+    postgres: { condition: service_healthy }
+    redis: { condition: service_healthy }
+
+services:
+  api:
+    <<: *app
+    ports: ["127.0.0.1:8165:8165"]
+
+  worker:
+    <<: *app
+    command: ["codebrief", "worker"]
+    healthcheck: { disable: true }
+
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: codebrief
+      POSTGRES_PASSWORD: codebrief  # local-only demo credential; the port is not published
+      POSTGRES_DB: codebrief
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U codebrief -d codebrief"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    tmpfs: ["/var/lib/postgresql/data"]
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
