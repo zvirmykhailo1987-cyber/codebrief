@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 VENV = ROOT / "evals" / ".cache" / "graphify-venv"
-PIN = "graphifyy==0.9.126"
+PIN = "graphifyy[mcp]==0.9.126"  # E5 starts its MCP server, which needs the mcp extra
 LOCK = ROOT / "evals" / "graphify.lock"
 
 
